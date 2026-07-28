@@ -261,8 +261,8 @@ export default function Home() {
             <div className="section-kicker">READY FOR TAKEOFF</div>
             <h2>共同定义绿色航空的<br />下一条价值曲线。</h2>
           </div>
-          <a className="contact-button" href="mailto:project@neam.aero">
-            <span>CONTACT PROJECT</span>
+          <a className="contact-button" href="#model">
+            <span>EXPLORE THE MODEL</span>
             <ArrowIcon />
           </a>
         </div>
