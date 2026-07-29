@@ -1,6 +1,7 @@
 import Image from "next/image";
 import AssetFlywheel, { type AssetUnit } from "./components/AssetFlywheel";
 import HeroMotion from "./components/HeroMotion";
+import SubscriptionDemo from "./components/SubscriptionDemo";
 
 const assetUnits: AssetUnit[] = [
   {
@@ -94,6 +95,8 @@ export default function Home() {
 
       <AssetFlywheel assets={assetUnits} />
 
+      <SubscriptionDemo />
+
       <section className="technology" id="technology">
         <div className="shell technology-grid">
           <div className="technology-copy">
@@ -138,7 +141,7 @@ export default function Home() {
 
       <section className="roadmap shell" id="roadmap">
         <header className="roadmap-heading">
-          <p className="statement-line">从基础设施走向全球网络</p>
+          <p className="statement-line">项目披露 / 从基础设施走向全球网络</p>
           <h2>沿着同一条跑道，逐步进入巡航。</h2>
           <p>从监管基础与核心合约，到真实资产上链，再到跨区域合规市场扩展。</p>
         </header>
@@ -153,7 +156,7 @@ export default function Home() {
           ))}
         </div>
         <p className="forecast-note">
-          路线图与周期为白皮书规划目标，不代表收益承诺。实际进度受监管、制造与市场条件影响。
+          项目披露中的阶段与周期为白皮书规划目标，不代表收益承诺。实际进度受监管、制造与市场条件影响。
         </p>
       </section>
 

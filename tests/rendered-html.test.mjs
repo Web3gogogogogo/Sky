@@ -32,6 +32,12 @@ test("server-renders the NEAM cinematic landing page", async () => {
   assert.match(html, /NEAM \| 新能源飞机 RWA 基础设施/);
   assert.match(html, /让未来航空/);
   assert.match(html, /探索资产模型/);
+  assert.match(html, /RWA认购/);
+  assert.match(html, /BSC 测试网/);
+  assert.match(html, /提交模拟认购/);
+  assert.match(html, /项目披露/);
+  assert.match(html, /我的资产/);
+  assert.match(html, /邀请中心/);
   assert.match(html, /建立信任/);
   assert.match(html, /资产上链/);
   assert.match(html, /全球扩展/);
@@ -39,19 +45,24 @@ test("server-renders the NEAM cinematic landing page", async () => {
 });
 
 test("keeps the required architecture and optimized visual assets", async () => {
-  const [page, hero, flywheel, layout] = await Promise.all([
+  const [page, hero, flywheel, subscription, layout] = await Promise.all([
     readFile(new URL("../app/page.tsx", import.meta.url), "utf8"),
     readFile(new URL("../app/components/HeroMotion.tsx", import.meta.url), "utf8"),
     readFile(new URL("../app/components/AssetFlywheel.tsx", import.meta.url), "utf8"),
+    readFile(new URL("../app/components/SubscriptionDemo.tsx", import.meta.url), "utf8"),
     readFile(new URL("../app/layout.tsx", import.meta.url), "utf8"),
   ]);
 
   assert.match(page, /<HeroMotion \/>/);
   assert.match(page, /<AssetFlywheel assets=\{assetUnits\} \/>/);
+  assert.match(page, /<SubscriptionDemo \/>/);
   assert.match(hero, /useScroll/);
   assert.match(hero, /useMotionValue/);
   assert.match(hero, /useReducedMotion/);
   assert.match(flywheel, /useScroll/);
+  assert.match(subscription, /eth_requestAccounts/);
+  assert.match(subscription, /wallet_switchEthereumChain/);
+  assert.doesNotMatch(subscription, /eth_sendTransaction|approve|transferFrom/);
   assert.match(layout, /NEAM \| 新能源飞机 RWA 基础设施/);
 
   await Promise.all([

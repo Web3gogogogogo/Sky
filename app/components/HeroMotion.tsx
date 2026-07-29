@@ -9,7 +9,7 @@ import {
   useSpring,
   useTransform,
 } from "motion/react";
-import { useRef, type PointerEvent } from "react";
+import { useEffect, useRef, useState, type PointerEvent } from "react";
 
 const aircraftVariants = {
   hidden: {
@@ -39,6 +39,7 @@ function ArrowGlyph() {
 
 export default function HeroMotion() {
   const sectionRef = useRef<HTMLElement>(null);
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
   const reducedMotion = useReducedMotion();
   const { scrollYProgress } = useScroll({
     target: sectionRef,
@@ -72,6 +73,17 @@ export default function HeroMotion() {
     pointerX.set(0);
     pointerY.set(0);
   }
+
+  useEffect(() => {
+    function handleEscape(event: KeyboardEvent) {
+      if (event.key === "Escape") setIsMenuOpen(false);
+    }
+
+    window.addEventListener("keydown", handleEscape);
+    return () => window.removeEventListener("keydown", handleEscape);
+  }, []);
+
+  const closeMenu = () => setIsMenuOpen(false);
 
   return (
     <section
@@ -107,12 +119,45 @@ export default function HeroMotion() {
           </a>
           <div className="nav-links">
             <a href="#model">资产模型</a>
+            <a href="#subscribe">RWA认购</a>
             <a href="#technology">技术底座</a>
-            <a href="#roadmap">路线图</a>
+            <a href="#roadmap">项目披露</a>
+            <button className="nav-disabled" disabled type="button">
+              我的资产 <span>暂未开放</span>
+            </button>
+            <button className="nav-disabled" disabled type="button">
+              邀请中心 <span>暂未开放</span>
+            </button>
           </div>
-          <a className="nav-cta" href="#model">
-            探索资产模型 <ArrowGlyph />
+          <a className="nav-cta" href="#subscribe">
+            立即认购 <ArrowGlyph />
           </a>
+          <button
+            aria-controls="mobile-navigation"
+            aria-expanded={isMenuOpen}
+            aria-label={isMenuOpen ? "关闭导航菜单" : "打开导航菜单"}
+            className="nav-toggle"
+            onClick={() => setIsMenuOpen((open) => !open)}
+            type="button"
+          >
+            <span />
+            <span />
+          </button>
+          <div
+            className={`mobile-navigation ${isMenuOpen ? "is-open" : ""}`}
+            id="mobile-navigation"
+          >
+            <a href="#model" onClick={closeMenu}>资产模型</a>
+            <a href="#subscribe" onClick={closeMenu}>RWA认购</a>
+            <a href="#technology" onClick={closeMenu}>技术底座</a>
+            <a href="#roadmap" onClick={closeMenu}>项目披露</a>
+            <button disabled type="button">
+              我的资产 <span>暂未开放</span>
+            </button>
+            <button disabled type="button">
+              邀请中心 <span>暂未开放</span>
+            </button>
+          </div>
         </nav>
 
         <motion.div
@@ -185,7 +230,7 @@ export default function HeroMotion() {
               探索资产模型 <ArrowGlyph />
             </a>
             <a className="button button-secondary" href="#roadmap">
-              查看路线图
+              查看项目披露
             </a>
           </motion.div>
         </motion.div>

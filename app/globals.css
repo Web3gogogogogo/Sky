@@ -40,7 +40,14 @@ a {
   -webkit-tap-highlight-color: transparent;
 }
 
-a:focus-visible {
+button {
+  color: inherit;
+  font: inherit;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
   outline: 2px solid var(--signal);
   outline-offset: 5px;
 }
@@ -131,9 +138,9 @@ a:focus-visible {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 34px;
+  gap: clamp(14px, 1.7vw, 26px);
   color: rgba(238, 241, 235, 0.72);
-  font-size: 13px;
+  font-size: 12px;
 }
 
 .nav-links a,
@@ -143,6 +150,26 @@ a:focus-visible {
 
 .nav-links a:hover {
   color: var(--signal);
+}
+
+.nav-disabled {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: rgba(238, 241, 235, 0.33);
+  cursor: not-allowed;
+}
+
+.nav-disabled span,
+.mobile-navigation button span {
+  padding: 3px 6px;
+  border: 1px solid rgba(238, 241, 235, 0.13);
+  color: rgba(238, 241, 235, 0.35);
+  font-size: 8px;
+  white-space: nowrap;
 }
 
 .nav-cta {
@@ -161,6 +188,11 @@ a:focus-visible {
   border-color: var(--signal);
   background: var(--signal);
   color: #071006;
+}
+
+.nav-toggle,
+.mobile-navigation {
+  display: none;
 }
 
 .aircraft-scroll-layer {
@@ -340,6 +372,7 @@ a:focus-visible {
 
 .manifesto h2,
 .section-heading h2,
+.subscription h2,
 .technology h2,
 .roadmap h2,
 .global-section h2 {
@@ -594,6 +627,331 @@ a:focus-visible {
 
 .flywheel-mobile {
   display: none;
+}
+
+.subscription {
+  position: relative;
+  padding: 160px 0;
+  overflow: hidden;
+  border-top: 1px solid var(--line);
+  background:
+    radial-gradient(circle at 83% 24%, rgba(180, 215, 106, 0.09), transparent 26%),
+    #050806;
+}
+
+.subscription::before {
+  content: "RWA";
+  position: absolute;
+  top: -0.18em;
+  right: -0.04em;
+  color: rgba(238, 241, 235, 0.025);
+  font-family: var(--font-geist-mono), monospace;
+  font-size: clamp(190px, 31vw, 510px);
+  font-weight: 700;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.subscription-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(440px, 0.78fr);
+  gap: clamp(70px, 9vw, 144px);
+  align-items: start;
+}
+
+.subscription-copy {
+  padding-top: 28px;
+}
+
+.subscription h2 {
+  max-width: 690px;
+}
+
+.subscription-copy > p:not(.statement-line) {
+  max-width: 600px;
+  margin: 28px 0 0;
+  color: var(--metal);
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.subscription-flags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 34px;
+}
+
+.subscription-flags span {
+  min-height: 30px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 10px;
+  border: 1px solid rgba(180, 215, 106, 0.42);
+  color: var(--signal);
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 10px;
+}
+
+.subscription-steps {
+  max-width: 600px;
+  margin: 50px 0 0;
+  border-top: 1px solid var(--line);
+}
+
+.subscription-steps div {
+  display: grid;
+  grid-template-columns: 62px 1fr;
+  gap: 16px;
+  padding: 17px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.subscription-steps dt {
+  color: var(--signal);
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 11px;
+}
+
+.subscription-steps dd {
+  margin: 0;
+  color: var(--metal);
+  font-size: 13px;
+}
+
+.subscription-console {
+  position: relative;
+  padding: 34px;
+  border: 1px solid var(--line-strong);
+  background: rgba(7, 10, 8, 0.93);
+}
+
+.subscription-console::before {
+  content: "";
+  width: 42%;
+  height: 3px;
+  position: absolute;
+  top: -1px;
+  left: -1px;
+  background: var(--signal);
+}
+
+.console-status {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-bottom: 1px solid var(--line);
+}
+
+.console-status > div {
+  min-width: 0;
+  display: grid;
+  gap: 7px;
+  padding: 0 0 22px;
+}
+
+.console-status > div + div {
+  padding-left: 22px;
+  border-left: 1px solid var(--line);
+}
+
+.console-status span,
+.subscription-form label {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.console-status strong {
+  overflow: hidden;
+  color: var(--paper);
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 12px;
+  font-weight: 560;
+  text-overflow: ellipsis;
+}
+
+.console-status strong.status-ready {
+  color: var(--signal);
+}
+
+.wallet-button,
+.demo-submit {
+  width: 100%;
+  min-height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  border: 0;
+  background: var(--signal);
+  color: #071006;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 180ms ease, background 180ms ease;
+}
+
+.wallet-button {
+  margin-top: 24px;
+}
+
+.wallet-button:hover,
+.demo-submit:hover {
+  transform: translateY(-2px);
+  background: #c4e47f;
+}
+
+.wallet-button:disabled {
+  opacity: 0.62;
+  cursor: wait;
+  transform: none;
+}
+
+.subscription-form {
+  margin-top: 34px;
+}
+
+.subscription-form label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.amount-field {
+  min-height: 62px;
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--line-strong);
+  background: #030504;
+}
+
+.amount-field:focus-within {
+  border-color: var(--signal);
+}
+
+.amount-field input {
+  min-width: 0;
+  flex: 1;
+  padding: 0 17px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--paper);
+  font: 560 22px/1 var(--font-geist-mono), monospace;
+}
+
+.amount-field input::placeholder {
+  color: #8f9891;
+}
+
+.amount-field input::-webkit-inner-spin-button,
+.amount-field input::-webkit-outer-spin-button {
+  margin: 0;
+  appearance: none;
+}
+
+.amount-field > span {
+  align-self: stretch;
+  display: grid;
+  place-items: center;
+  padding: 0 17px;
+  border-left: 1px solid var(--line);
+  color: var(--signal);
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 12px;
+}
+
+.demo-submit {
+  margin-top: 12px;
+  border: 1px solid var(--line-strong);
+  background: transparent;
+  color: var(--paper);
+}
+
+.demo-submit:hover {
+  border-color: var(--signal);
+  background: rgba(180, 215, 106, 0.08);
+  color: var(--signal);
+}
+
+.subscription-feedback {
+  min-height: 24px;
+  margin-top: 20px;
+}
+
+.subscription-error {
+  margin: 0;
+  padding: 12px 14px;
+  background: rgba(222, 120, 91, 0.11);
+  color: #f0b4a1;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.demo-receipt {
+  padding-top: 22px;
+  border-top: 1px solid var(--signal);
+}
+
+.demo-receipt > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.demo-receipt > div span {
+  color: var(--signal);
+  font-size: 12px;
+}
+
+.demo-receipt > div strong {
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 17px;
+}
+
+.demo-receipt dl {
+  margin: 20px 0 0;
+}
+
+.demo-receipt dl div {
+  display: grid;
+  grid-template-columns: 86px 1fr;
+  gap: 12px;
+  padding: 9px 0;
+  border-top: 1px solid var(--line);
+}
+
+.demo-receipt dt {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.demo-receipt dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+  color: var(--metal);
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 10px;
+  text-align: right;
+}
+
+.demo-receipt > p,
+.demo-disclaimer {
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.demo-receipt > p {
+  margin: 16px 0 0;
+  color: var(--signal);
+}
+
+.demo-disclaimer {
+  margin: 22px 0 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
 }
 
 .technology {
@@ -882,9 +1240,97 @@ a:focus-visible {
   font-size: 13px;
 }
 
-@media (max-width: 1100px) {
+@media (max-width: 1180px) {
   .shell {
     width: min(100% - 48px, 1120px);
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .nav {
+    justify-content: flex-start;
+    gap: 24px;
+  }
+
+  .nav-cta {
+    margin-left: auto;
+  }
+
+  .nav-toggle {
+    width: 42px;
+    height: 40px;
+    display: grid;
+    align-content: center;
+    gap: 7px;
+    padding: 0 10px;
+    border: 1px solid var(--line-strong);
+    background: rgba(5, 7, 6, 0.72);
+    cursor: pointer;
+  }
+
+  .nav-toggle span {
+    width: 100%;
+    height: 1px;
+    display: block;
+    background: var(--paper);
+    transition: transform 180ms ease;
+  }
+
+  .nav-toggle[aria-expanded="true"] span:first-child {
+    transform: translateY(4px) rotate(45deg);
+  }
+
+  .nav-toggle[aria-expanded="true"] span:last-child {
+    transform: translateY(-4px) rotate(-45deg);
+  }
+
+  .mobile-navigation {
+    position: absolute;
+    top: 72px;
+    right: 0;
+    left: 0;
+    display: grid;
+    padding: 18px;
+    border: 1px solid var(--line-strong);
+    background: rgba(5, 7, 6, 0.98);
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-8px);
+    visibility: hidden;
+    transition: opacity 180ms ease, transform 180ms ease, visibility 180ms ease;
+  }
+
+  .mobile-navigation.is-open {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+    visibility: visible;
+  }
+
+  .mobile-navigation a,
+  .mobile-navigation button {
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 12px;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+    background: transparent;
+    color: var(--metal);
+    font-size: 13px;
+    text-align: left;
+  }
+
+  .mobile-navigation a:hover {
+    color: var(--signal);
+  }
+
+  .mobile-navigation button:disabled {
+    color: rgba(238, 241, 235, 0.34);
+    cursor: not-allowed;
   }
 
   .aircraft-scroll-layer {
@@ -914,15 +1360,15 @@ a:focus-visible {
     grid-template-columns: 0.78fr 1.22fr;
     gap: 44px;
   }
+
+  .subscription-grid {
+    gap: 54px;
+  }
 }
 
 @media (max-width: 900px) {
   .hero-sequence {
     min-height: 138dvh;
-  }
-
-  .nav-links {
-    display: none;
   }
 
   .aircraft-scroll-layer {
@@ -942,6 +1388,7 @@ a:focus-visible {
   }
 
   .manifesto,
+  .subscription,
   .technology,
   .roadmap {
     padding-top: 112px;
@@ -949,6 +1396,7 @@ a:focus-visible {
   }
 
   .manifesto-grid,
+  .subscription-grid,
   .technology-grid,
   .roadmap-heading,
   .global-content {
@@ -956,8 +1404,13 @@ a:focus-visible {
   }
 
   .manifesto-grid,
+  .subscription-grid,
   .technology-grid {
     gap: 58px;
+  }
+
+  .subscription-copy {
+    padding-top: 0;
   }
 
   .roadmap-heading .statement-line {
@@ -1061,6 +1514,14 @@ a:focus-visible {
     display: none;
   }
 
+  .nav {
+    justify-content: space-between;
+  }
+
+  .mobile-navigation {
+    top: 66px;
+  }
+
   .hero-sequence {
     min-height: 132dvh;
   }
@@ -1137,6 +1598,7 @@ a:focus-visible {
   }
 
   .manifesto,
+  .subscription,
   .technology,
   .roadmap {
     padding-top: 88px;
@@ -1150,6 +1612,7 @@ a:focus-visible {
 
   .manifesto h2,
   .section-heading h2,
+  .subscription h2,
   .technology h2,
   .roadmap h2,
   .global-section h2 {
@@ -1173,6 +1636,20 @@ a:focus-visible {
   .flywheel-mobile {
     padding-top: 88px;
     padding-bottom: 94px;
+  }
+
+  .subscription-console {
+    padding: 24px 20px;
+  }
+
+  .subscription-steps {
+    margin-top: 38px;
+  }
+
+  .demo-receipt > div {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
   }
 
   .mobile-naec {
