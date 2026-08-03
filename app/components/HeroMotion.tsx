@@ -10,6 +10,7 @@ import {
   useTransform,
 } from "motion/react";
 import { useEffect, useRef, useState, type PointerEvent } from "react";
+import { localeOptions, useLocale, type Locale } from "./LocaleProvider";
 
 const aircraftVariants = {
   hidden: {
@@ -40,6 +41,8 @@ function ArrowGlyph() {
 export default function HeroMotion() {
   const sectionRef = useRef<HTMLElement>(null);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [openPanel, setOpenPanel] = useState<string | null>(null);
+  const { locale, setLocale, t } = useLocale();
   const reducedMotion = useReducedMotion();
   const { scrollYProgress } = useScroll({
     target: sectionRef,
@@ -112,26 +115,37 @@ export default function HeroMotion() {
         <div aria-hidden="true" className="hero-atmosphere" />
         <div aria-hidden="true" className="site-grain" />
 
-        <nav aria-label="主导航" className="nav shell">
-          <a className="brand" href="#top">
-            <span className="brand-mark">N</span>
-            <span>NEAM</span>
-          </a>
-          <div className="nav-links">
-            <a href="#model">资产模型</a>
-            <a href="#subscribe">RWA认购</a>
-            <a href="#technology">技术底座</a>
-            <a href="#roadmap">项目披露</a>
-            <button className="nav-disabled" disabled type="button">
-              我的资产 <span>暂未开放</span>
-            </button>
-            <button className="nav-disabled" disabled type="button">
-              邀请中心 <span>暂未开放</span>
-            </button>
+        <header className="site-header">
+        <nav aria-label="Primary navigation" className="nav shell">
+          <a className="brand" href="#top" aria-label="NEAM home"><span className="brand-mark">N</span><span>NEAM</span></a>
+          <div className="nav-groups" onMouseLeave={() => setOpenPanel(null)}>
+            {[
+              ["product", t("nav.product"), t("nav.productDesc"), [["#product", t("nav.product")]]],
+              ["assets", t("nav.assets"), t("nav.assetDesc"), [["#model", t("nav.model")], ["#subscribe", t("nav.subscribe")]]],
+              ["platform", t("nav.platform"), t("nav.platformDesc"), [["#technology", t("nav.technology")], ["#roadmap", t("nav.roadmap")]]],
+            ].map(([id, label, description, links]) => (
+              <div className="nav-group" key={id as string}>
+                <button aria-expanded={openPanel === id} className="nav-group-trigger" onClick={() => setOpenPanel(openPanel === id ? null : id as string)} onFocus={() => setOpenPanel(id as string)} onMouseEnter={() => setOpenPanel(id as string)} type="button">
+                  {label as string}<span aria-hidden="true">⌄</span>
+                </button>
+                <div className={`nav-panel ${openPanel === id ? "is-open" : ""}`}>
+                  <p>{description as string}</p>
+                  <div>{(links as string[][]).map(([href, text]) => <a href={href} key={href} onClick={() => setOpenPanel(null)}>{text}<ArrowGlyph /></a>)}</div>
+                </div>
+              </div>
+            ))}
           </div>
-          <a className="nav-cta" href="#subscribe">
-            立即认购 <ArrowGlyph />
-          </a>
+          <div className="nav-actions">
+            <div className="language-menu">
+              <button aria-expanded={openPanel === "language"} aria-label={t("nav.language")} className="language-trigger" onClick={() => setOpenPanel(openPanel === "language" ? null : "language")} type="button">
+                <span aria-hidden="true">◎</span>{localeOptions.find((item) => item.code === locale)?.short}<span aria-hidden="true">⌄</span>
+              </button>
+              <div className={`language-panel ${openPanel === "language" ? "is-open" : ""}`} role="menu">
+                {localeOptions.map((item) => <button aria-current={locale === item.code ? "true" : undefined} key={item.code} onClick={() => { setLocale(item.code); setOpenPanel(null); }} role="menuitem" type="button"><span>{item.short}</span>{item.label}<i aria-hidden="true">{locale === item.code ? "●" : ""}</i></button>)}
+              </div>
+            </div>
+            <a className="nav-cta" href="#subscribe">{t("nav.cta")} <ArrowGlyph /></a>
+          </div>
           <button
             aria-controls="mobile-navigation"
             aria-expanded={isMenuOpen}
@@ -147,18 +161,22 @@ export default function HeroMotion() {
             className={`mobile-navigation ${isMenuOpen ? "is-open" : ""}`}
             id="mobile-navigation"
           >
-            <a href="#model" onClick={closeMenu}>资产模型</a>
-            <a href="#subscribe" onClick={closeMenu}>RWA认购</a>
-            <a href="#technology" onClick={closeMenu}>技术底座</a>
-            <a href="#roadmap" onClick={closeMenu}>项目披露</a>
-            <button disabled type="button">
-              我的资产 <span>暂未开放</span>
-            </button>
-            <button disabled type="button">
-              邀请中心 <span>暂未开放</span>
-            </button>
+            <a href="#product" onClick={closeMenu}>{t("nav.product")}</a>
+            <a href="#model" onClick={closeMenu}>{t("nav.model")}</a>
+            <a href="#subscribe" onClick={closeMenu}>{t("nav.subscribe")}</a>
+            <a href="#technology" onClick={closeMenu}>{t("nav.technology")}</a>
+            <a href="#roadmap" onClick={closeMenu}>{t("nav.roadmap")}</a>
+            <div className="mobile-language" aria-label={t("nav.language")}>{localeOptions.map((item) => <button aria-current={locale === item.code ? "true" : undefined} key={item.code} onClick={() => setLocale(item.code as Locale)} type="button">{item.short}</button>)}</div>
+            <button disabled type="button">{t("nav.mine")} <span>{t("nav.soon")}</span></button>
+            <button disabled type="button">{t("nav.invite")} <span>{t("nav.soon")}</span></button>
           </div>
         </nav>
+        <div className="subnav shell" aria-label="Section navigation">
+          <span>NEAM RWA</span>
+          <a href="#product">{t("nav.product")}</a><a href="#model">{t("nav.model")}</a><a href="#subscribe">{t("nav.subscribe")}</a><a href="#technology">{t("nav.technology")}</a><a href="#roadmap">{t("nav.roadmap")}</a>
+          <button className="subnav-disabled" disabled type="button">{t("nav.mine")} · {t("nav.soon")}</button>
+        </div>
+        </header>
 
         <motion.div
           aria-hidden="true"
@@ -213,12 +231,12 @@ export default function HeroMotion() {
         >
           <p className="hero-label">NEW ENERGY AIRCRAFT / REAL WORLD ASSETS</p>
           <h1>
-            让未来航空
+            {t("hero.title1")}
             <br />
-            成为<span>可验证资产</span>
+            <span>{t("hero.title2")}</span>
           </h1>
           <p className="hero-copy">
-            以新能源飞机制造为真实价值锚，将绿色电力、分布式算力、碳减排量与订单收益权带入链上。
+            {t("hero.copy")}
           </p>
           <motion.div
             animate={reducedMotion ? undefined : { opacity: 1, y: 0 }}
@@ -227,10 +245,10 @@ export default function HeroMotion() {
             transition={{ duration: 0.65, delay: 2.1, ease: [0.2, 0.8, 0.2, 1] }}
           >
             <a className="button button-primary" href="#model">
-              探索资产模型 <ArrowGlyph />
+              {t("hero.explore")} <ArrowGlyph />
             </a>
             <a className="button button-secondary" href="#roadmap">
-              查看项目披露
+              {t("hero.disclosure")}
             </a>
           </motion.div>
         </motion.div>
@@ -239,7 +257,7 @@ export default function HeroMotion() {
           className="hero-transition shell"
           style={reducedMotion ? undefined : { opacity: transitionOpacity, y: transitionY }}
         >
-          <p>制造业的每一份真实价值，都应拥有可验证、可审计、可连接的数字坐标。</p>
+          <p>{t("hero.transition")}</p>
         </motion.div>
       </div>
     </section>

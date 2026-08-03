@@ -8,6 +8,7 @@ import {
   useTransform,
 } from "motion/react";
 import { useRef } from "react";
+import { useLocale } from "./LocaleProvider";
 
 export type AssetUnit = {
   symbol: string;
@@ -27,6 +28,7 @@ function FlywheelNode({
   progress: MotionValue<number>;
   reducedMotion: boolean | null;
 }) {
+  const { t } = useLocale();
   const start = index * 0.235;
   const fadeIn = index === 0 ? 0 : start - 0.07;
   const activeStart = index === 0 ? 0.001 : start;
@@ -54,11 +56,11 @@ function FlywheelNode({
         <h3>{asset.name}</h3>
         <dl>
           <div>
-            <dt>资产单位</dt>
+            <dt>{t("model.unit")}</dt>
             <dd>{asset.unit}</dd>
           </div>
           <div>
-            <dt>核心用途</dt>
+            <dt>{t("model.use")}</dt>
             <dd>{asset.detail}</dd>
           </div>
         </dl>
@@ -68,6 +70,7 @@ function FlywheelNode({
 }
 
 export default function AssetFlywheel({ assets }: { assets: AssetUnit[] }) {
+  const { t } = useLocale();
   const sectionRef = useRef<HTMLElement>(null);
   const reducedMotion = useReducedMotion();
   const { scrollYProgress } = useScroll({
@@ -84,12 +87,10 @@ export default function AssetFlywheel({ assets }: { assets: AssetUnit[] }) {
           <div className="section-heading flywheel-heading">
             <p className="section-label">RWA ENGINE</p>
             <h2>
-              四种实体资产，
-              <br />
-              汇入一个协调层。
+              {t("model.title")}
             </h2>
             <p>
-              NAEC 连接能源、算力、碳与订单，让实体资产在同一透明系统中完成验证、协调与流通。
+              {t("model.copy")}
             </p>
           </div>
 
@@ -103,9 +104,9 @@ export default function AssetFlywheel({ assets }: { assets: AssetUnit[] }) {
               className="flywheel-center"
               style={reducedMotion ? undefined : { scale: centerScale }}
             >
-              <span>协调层</span>
+              <span>{t("model.layer")}</span>
               <strong>NAEC</strong>
-              <small>治理 / 质押 / 连接</small>
+              <small>{t("model.actions")}</small>
             </motion.div>
             {assets.map((asset, index) => (
               <FlywheelNode
@@ -124,16 +125,14 @@ export default function AssetFlywheel({ assets }: { assets: AssetUnit[] }) {
         <div className="section-heading">
           <p className="section-label">RWA ENGINE</p>
           <h2>
-            四种实体资产，
-            <br />
-            汇入一个协调层。
+            {t("model.title")}
           </h2>
-          <p>NAEC 连接能源、算力、碳与订单，形成统一的验证与价值协调层。</p>
+          <p>{t("model.copy")}</p>
         </div>
         <div className="mobile-naec">
-          <span>协调层</span>
+          <span>{t("model.layer")}</span>
           <strong>NAEC</strong>
-          <small>治理 / 质押 / 连接</small>
+          <small>{t("model.actions")}</small>
         </div>
         <div className="mobile-assets">
           {assets.map((asset) => (
@@ -144,11 +143,11 @@ export default function AssetFlywheel({ assets }: { assets: AssetUnit[] }) {
               </div>
               <dl>
                 <div>
-                  <dt>资产单位</dt>
+                  <dt>{t("model.unit")}</dt>
                   <dd>{asset.unit}</dd>
                 </div>
                 <div>
-                  <dt>核心用途</dt>
+                  <dt>{t("model.use")}</dt>
                   <dd>{asset.detail}</dd>
                 </div>
               </dl>

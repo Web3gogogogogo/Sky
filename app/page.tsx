@@ -1,7 +1,10 @@
+"use client";
+
 import Image from "next/image";
 import AssetFlywheel, { type AssetUnit } from "./components/AssetFlywheel";
 import HeroMotion from "./components/HeroMotion";
 import SubscriptionDemo from "./components/SubscriptionDemo";
+import { useLocale } from "./components/LocaleProvider";
 
 const assetUnits: AssetUnit[] = [
   {
@@ -56,24 +59,43 @@ const hubs = [
 ];
 
 export default function Home() {
+  const { t } = useLocale();
   return (
     <main>
       <HeroMotion />
 
+      <section className="product-overview" id="product">
+        <div className="shell product-overview-grid">
+          <header>
+            <p className="statement-line">{t("product.eyebrow")}</p>
+            <h2>{t("product.title")}</h2>
+            <p>{t("product.copy")}</p>
+          </header>
+          <div className="product-pillars">
+            {[
+              ["01", "product.manufacturing", "product.manufacturingCopy"],
+              ["02", "product.verification", "product.verificationCopy"],
+              ["03", "product.liquidity", "product.liquidityCopy"],
+            ].map(([number, title, copy]) => (
+              <article key={number}><span>{number}</span><div><h3>{t(title)}</h3><p>{t(copy)}</p></div></article>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="manifesto">
         <div className="shell manifesto-grid">
           <div>
-            <p className="manifesto-lead">真实制造，真实资产，真实验证。</p>
+            <p className="manifesto-lead">{t("manifesto.lead")}</p>
             <h2>
-              这不是一枚关于飞机的代币。
+              {t("manifesto.title")}
               <br />
-              这是制造业价值的<span>新坐标系。</span>
+              <span>{t("manifesto.titleAccent")}</span>
             </h2>
           </div>
           <div className="manifesto-copy">
             <p>
-              传统数字化解决效率，Web3 解决信任与资本。NEAM
-              让每一次发电、每一份减排与每一笔订单都成为可编程、可审计、可跨境连接的资产。
+              {t("manifesto.copy")}
             </p>
             <div className="project-facts">
               <div>
@@ -100,12 +122,9 @@ export default function Home() {
       <section className="technology" id="technology">
         <div className="shell technology-grid">
           <div className="technology-copy">
-            <p className="statement-line">从零部件到整机</p>
-            <h2>为飞机制造建立可验证的碳 DNA。</h2>
-            <p>
-              飞机制造分子级碳 DNA 协议为零部件建立链上身份。IoT
-              数据经可信执行环境、时序哈希与零知识证明校验，构成全生命周期碳账本。
-            </p>
+            <p className="statement-line">{t("tech.eyebrow")}</p>
+            <h2>{t("tech.title")}</h2>
+            <p>{t("tech.copy")}</p>
             <div className="technology-notes">
               <div>
                 <strong>身份</strong>
@@ -141,9 +160,9 @@ export default function Home() {
 
       <section className="roadmap shell" id="roadmap">
         <header className="roadmap-heading">
-          <p className="statement-line">项目披露 / 从基础设施走向全球网络</p>
-          <h2>沿着同一条跑道，逐步进入巡航。</h2>
-          <p>从监管基础与核心合约，到真实资产上链，再到跨区域合规市场扩展。</p>
+          <p className="statement-line">{t("roadmap.eyebrow")}</p>
+          <h2>{t("roadmap.title")}</h2>
+          <p>{t("roadmap.copy")}</p>
         </header>
 
         <div className="runway">
@@ -172,11 +191,9 @@ export default function Home() {
         <div aria-hidden="true" className="global-overlay" />
         <div className="shell global-content">
           <div>
-            <p className="statement-line">全球资本连接</p>
-            <h2>生于新兴市场，连接全球资本。</h2>
-            <p>
-              以巴基斯坦制造能力为资产源头，连接亚太与中东的合规通道，让可验证航空资产进入更广阔的市场。
-            </p>
+            <p className="statement-line">{t("global.eyebrow")}</p>
+            <h2>{t("global.title")}</h2>
+            <p>{t("global.copy")}</p>
           </div>
           <div className="hubs" aria-label="全球市场枢纽">
             {hubs.map(([city, role]) => (
@@ -191,9 +208,9 @@ export default function Home() {
 
       <section className="contact" id="contact">
         <div className="shell contact-inner">
-          <p>NEAM 将新能源飞机制造、可信数据与全球资本连接为可验证的 RWA 基础设施。</p>
+          <p>{t("contact")}</p>
           <a href="#top">
-            返回顶部 <span aria-hidden="true">↑</span>
+            {t("back")} <span aria-hidden="true">↑</span>
           </a>
         </div>
       </section>
