@@ -23,6 +23,7 @@ type DemoReceipt = {
   amount: string;
   createdAt: string;
   id: string;
+  token: "USDT" | "BNB";
   wallet: string;
 };
 
@@ -53,6 +54,7 @@ function messageForProviderError(error: unknown) {
 export default function SubscriptionDemo() {
   const [account, setAccount] = useState("");
   const [amount, setAmount] = useState("");
+  const [paymentToken, setPaymentToken] = useState<"USDT" | "BNB">("USDT");
   const [chainId, setChainId] = useState("");
   const [error, setError] = useState("");
   const [isConnecting, setIsConnecting] = useState(false);
@@ -162,7 +164,7 @@ export default function SubscriptionDemo() {
 
     const numericAmount = Number(amount);
     if (!Number.isFinite(numericAmount) || numericAmount <= 0) {
-      setError("請輸入大於 0 的 USDT 認購金額。");
+      setError(`請輸入大於 0 的 ${paymentToken} 認購金額。`);
       return;
     }
 
@@ -195,6 +197,7 @@ export default function SubscriptionDemo() {
         timeStyle: "short",
       }).format(new Date()),
       id: `NEAM-DEMO-${Date.now().toString(36).toUpperCase()}`,
+      token: paymentToken,
       wallet: account,
     });
   }
@@ -206,13 +209,14 @@ export default function SubscriptionDemo() {
           <p className="statement-line">RWA SUBSCRIPTION DEMO</p>
           <h2>連接測試錢包，預演認購路徑。</h2>
           <p>
-            使用 BSC 測試網錢包體驗 USDT 認購流程。目前版本僅驗證產品互動，不呼叫代幣授權、
+            使用 BSC 測試網錢包體驗 USDT 或 BNB 認購流程。目前版本僅驗證產品互動，不呼叫代幣授權、
             轉帳或認購合約。
           </p>
 
           <div className="subscription-flags" aria-label="演示環境">
             <span>BSC 測試網</span>
             <span>USDT</span>
+            <span>BNB</span>
             <span>演示模式</span>
           </div>
 
@@ -227,7 +231,7 @@ export default function SubscriptionDemo() {
             </div>
             <div>
               <dt>03</dt>
-              <dd>輸入金額並產生本機模擬結果</dd>
+              <dd>選擇 USDT 或 BNB，輸入金額並產生本機模擬結果</dd>
             </div>
           </dl>
         </div>
@@ -257,6 +261,28 @@ export default function SubscriptionDemo() {
           </button>
 
           <form className="subscription-form" onSubmit={handleSubmit}>
+            <fieldset className="token-selector">
+              <legend>選擇認購幣種</legend>
+              <div>
+                {(["USDT", "BNB"] as const).map((token) => (
+                  <button
+                    aria-pressed={paymentToken === token}
+                    key={token}
+                    onClick={() => {
+                      setPaymentToken(token);
+                      setAmount("");
+                      setError("");
+                      setReceipt(null);
+                    }}
+                    type="button"
+                  >
+                    <span>{token === "USDT" ? "₮" : "◆"}</span>
+                    <strong>{token}</strong>
+                    <small>{token === "USDT" ? "穩定幣" : "BNB Chain 原生資產"}</small>
+                  </button>
+                ))}
+              </div>
+            </fieldset>
             <label htmlFor="subscription-amount">模擬認購金額</label>
             <div className="amount-field">
               <input
@@ -269,12 +295,12 @@ export default function SubscriptionDemo() {
                   setError("");
                   setReceipt(null);
                 }}
-                placeholder="例如 1,000"
+                placeholder={paymentToken === "USDT" ? "例如 1,000" : "例如 0.25"}
                 step="any"
                 type="number"
                 value={amount}
               />
-              <span>USDT</span>
+              <span>{paymentToken}</span>
             </div>
             <button className="demo-submit" type="submit">
               提交模擬認購
@@ -288,7 +314,7 @@ export default function SubscriptionDemo() {
               <div className="demo-receipt">
                 <div>
                   <span>模擬提交成功</span>
-                  <strong>{receipt.amount} USDT</strong>
+                  <strong>{receipt.amount} {receipt.token}</strong>
                 </div>
                 <dl>
                   <div>
