@@ -149,7 +149,7 @@ export default function HeroMotion() {
           <button
             aria-controls="mobile-navigation"
             aria-expanded={isMenuOpen}
-            aria-label={isMenuOpen ? "关闭导航菜单" : "打开导航菜单"}
+            aria-label={isMenuOpen ? "關閉導航選單" : "開啟導航選單"}
             className="nav-toggle"
             onClick={() => setIsMenuOpen((open) => !open)}
             type="button"

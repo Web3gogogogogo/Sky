@@ -5,7 +5,6 @@ import { createContext, useContext, useEffect, useMemo, useState, type ReactNode
 export type Locale = "zh-CN" | "en" | "zh-Hant" | "ko" | "ja" | "vi" | "ur";
 
 export const localeOptions: { code: Locale; label: string; short: string }[] = [
-  { code: "zh-CN", label: "简体中文", short: "简" },
   { code: "en", label: "English", short: "EN" },
   { code: "zh-Hant", label: "繁體中文", short: "繁" },
   { code: "ko", label: "한국어", short: "KO" },
@@ -84,7 +83,7 @@ type LocaleContextValue = { locale: Locale; setLocale: (locale: Locale) => void;
 const LocaleContext = createContext<LocaleContextValue | null>(null);
 
 export function LocaleProvider({ children }: { children: ReactNode }) {
-  const [locale, setLocaleState] = useState<Locale>("zh-CN");
+  const [locale, setLocaleState] = useState<Locale>("zh-Hant");
 
   useEffect(() => {
     const saved = window.localStorage.getItem("neam-locale") as Locale | null;
@@ -101,7 +100,7 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
     document.documentElement.dir = locale === "ur" ? "rtl" : "ltr";
   }, [locale]);
 
-  const value = useMemo(() => ({ locale, setLocale, t: (key: string) => messages[locale][key] ?? messages["zh-CN"][key] ?? key }), [locale]);
+  const value = useMemo(() => ({ locale, setLocale, t: (key: string) => messages[locale][key] ?? messages["zh-Hant"][key] ?? key }), [locale]);
   return <LocaleContext.Provider value={value}>{children}</LocaleContext.Provider>;
 }
 

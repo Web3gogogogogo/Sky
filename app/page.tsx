@@ -9,27 +9,27 @@ import { useLocale } from "./components/LocaleProvider";
 const assetUnits: AssetUnit[] = [
   {
     symbol: "PWR",
-    name: "绿电权益",
+    name: "綠電權益",
     unit: "1 kWh",
-    detail: "锚定可验证绿色电力生产权，连接制造、VPP 与链上能源市场。",
+    detail: "錨定可驗證綠色電力生產權，連接製造、VPP 與鏈上能源市場。",
   },
   {
     symbol: "COMP",
-    name: "算力期货",
+    name: "算力期貨",
     unit: "GPU / ASIC",
-    detail: "将闲置清洁能源转化为可计量算力，协调能源供给与计算需求。",
+    detail: "將閒置清潔能源轉化為可計量算力，協調能源供給與計算需求。",
   },
   {
     symbol: "CARB",
-    name: "碳资产",
+    name: "碳資產",
     unit: "1 tCO₂e",
-    detail: "锚定核证减排量，为飞机制造建立可追溯、可交易的碳账本。",
+    detail: "錨定核證減排量，為飛機製造建立可追溯、可交易的碳帳本。",
   },
   {
     symbol: "ORDR",
-    name: "订单收益权",
+    name: "訂單收益權",
     unit: "Aircraft RWA",
-    detail: "锚定飞机销售合同收益，支持合规融资与透明分配。",
+    detail: "錨定飛機銷售合約收益，支持合規融資與透明分配。",
   },
 ];
 
@@ -37,25 +37,25 @@ const milestones = [
   {
     time: "M1-M6",
     title: "建立信任",
-    detail: "搭建核心合约与合规基础，完成 NAEC 初始生态建设。",
+    detail: "搭建核心合約與合規基礎，完成 NAEC 初始生態建設。",
   },
   {
     time: "M7-M18",
-    title: "资产上链",
-    detail: "推动订单、绿电、碳信用与算力资产进入可验证系统。",
+    title: "資產上鏈",
+    detail: "推動訂單、綠電、碳信用與算力資產進入可驗證系統。",
   },
   {
     time: "M19-M36",
-    title: "全球扩展",
-    detail: "连接跨区域合规市场，逐步形成生态自持续能力。",
+    title: "全球擴展",
+    detail: "連接跨區域合規市場，逐步形成生態自持續能力。",
   },
 ];
 
 const hubs = [
-  ["PAKISTAN", "制造与资产源头"],
-  ["SINGAPORE", "亚太合规连接"],
-  ["HONG KONG", "国际资本通道"],
-  ["DUBAI", "中东市场枢纽"],
+  ["PAKISTAN", "製造與資產源頭"],
+  ["SINGAPORE", "亞太合規連接"],
+  ["HONG KONG", "國際資本通道"],
+  ["DUBAI", "中東市場樞紐"],
 ];
 
 export default function Home() {
@@ -99,15 +99,15 @@ export default function Home() {
             </p>
             <div className="project-facts">
               <div>
-                <span>资产与生态代币</span>
+                <span>資產與生態代幣</span>
                 <strong>5</strong>
               </div>
               <div>
-                <span>核心技术方向</span>
+                <span>核心技術方向</span>
                 <strong>6</strong>
               </div>
               <div>
-                <span>规划落地周期</span>
+                <span>規劃落地週期</span>
                 <strong>36M</strong>
               </div>
             </div>
@@ -128,22 +128,22 @@ export default function Home() {
             <div className="technology-notes">
               <div>
                 <strong>身份</strong>
-                <span>零部件级链上身份</span>
+                <span>零部件級鏈上身份</span>
               </div>
               <div>
-                <strong>验证</strong>
-                <span>生产数据多层校验</span>
+                <strong>驗證</strong>
+                <span>生產數據多層校驗</span>
               </div>
               <div>
-                <strong>合规</strong>
-                <span>CBAM 数据接口</span>
+                <strong>合規</strong>
+                <span>CBAM 數據介面</span>
               </div>
             </div>
           </div>
 
           <figure className="industrial-figure">
             <Image
-              alt="新能源飞机碳纤维部件与传感追踪细节"
+              alt="新能源飛機碳纖維部件與感測追蹤細節"
               height={1050}
               sizes="(max-width: 900px) 100vw, 58vw"
               src="/neam-carbon-dna.webp"
@@ -152,7 +152,7 @@ export default function Home() {
             />
             <figcaption>
               <span>材料身份</span>
-              <strong>链上可验证</strong>
+              <strong>鏈上可驗證</strong>
             </figcaption>
           </figure>
         </div>
@@ -175,7 +175,7 @@ export default function Home() {
           ))}
         </div>
         <p className="forecast-note">
-          项目披露中的阶段与周期为白皮书规划目标，不代表收益承诺。实际进度受监管、制造与市场条件影响。
+          項目披露中的階段與週期為白皮書規劃目標，不代表收益承諾。實際進度受監管、製造與市場條件影響。
         </p>
       </section>
 
@@ -195,7 +195,7 @@ export default function Home() {
             <h2>{t("global.title")}</h2>
             <p>{t("global.copy")}</p>
           </div>
-          <div className="hubs" aria-label="全球市场枢纽">
+          <div className="hubs" aria-label="全球市場樞紐">
             {hubs.map(([city, role]) => (
               <div key={city}>
                 <strong>{city}</strong>

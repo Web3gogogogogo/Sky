@@ -19,8 +19,8 @@ export async function generateMetadata(): Promise<Metadata> {
   const host = requestHeaders.get("host") ?? "localhost:3000";
   const protocol = requestHeaders.get("x-forwarded-proto") ?? (host.startsWith("localhost") ? "http" : "https");
   const origin = `${protocol}://${host}`;
-  const title = "NEAM | 新能源飞机 RWA 基础设施";
-  const description = "连接新能源飞机制造、可信数据与全球资本的 RWA 基础设施。";
+  const title = "NEAM | 新能源飛機 RWA 基礎設施";
+  const description = "連接新能源飛機製造、可信數據與全球資本的 RWA 基礎設施。";
 
   return {
     title,
@@ -33,7 +33,7 @@ export async function generateMetadata(): Promise<Metadata> {
       description,
       type: "website",
       url: origin,
-      images: [{ url: `${origin}/og.png`, width: 1200, height: 630, alt: "NEAM 新能源飞机 RWA 基础设施" }],
+      images: [{ url: `${origin}/og.png`, width: 1200, height: 630, alt: "NEAM 新能源飛機 RWA 基礎設施" }],
     },
     twitter: {
       card: "summary_large_image",
@@ -48,7 +48,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="zh-CN">
+    <html lang="zh-Hant">
       <body className={`${geistSans.variable} ${geistMono.variable}`}><LocaleProvider>{children}</LocaleProvider></body>
     </html>
   );

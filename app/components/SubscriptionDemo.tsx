@@ -40,14 +40,14 @@ function messageForProviderError(error: unknown) {
   const providerError = error as ProviderError;
 
   if (providerError.code === 4001) {
-    return "你已取消钱包操作，可在准备好后重新连接。";
+    return "你已取消錢包操作，可在準備好後重新連接。";
   }
 
   if (providerError.code === 4902) {
-    return "钱包尚未添加 BSC 测试网，请先在钱包中添加后重试。";
+    return "錢包尚未新增 BSC 測試網，請先在錢包中新增後重試。";
   }
 
-  return providerError.message || "钱包连接失败，请检查钱包状态后重试。";
+  return providerError.message || "錢包連接失敗，請檢查錢包狀態後重試。";
 }
 
 export default function SubscriptionDemo() {
@@ -60,7 +60,7 @@ export default function SubscriptionDemo() {
 
   const isCorrectNetwork = chainId.toLowerCase() === BSC_TESTNET_CHAIN_ID;
   const formattedAccount = useMemo(
-    () => (account ? compactAddress(account) : "尚未连接"),
+    () => (account ? compactAddress(account) : "尚未連接"),
     [account],
   );
 
@@ -72,7 +72,7 @@ export default function SubscriptionDemo() {
       const accounts = Array.isArray(args[0]) ? (args[0] as string[]) : [];
       setAccount(accounts[0] ?? "");
       setReceipt(null);
-      setError(accounts.length ? "" : "钱包已断开，请重新连接。");
+      setError(accounts.length ? "" : "錢包已斷開，請重新連接。");
     };
 
     const handleChainChanged = (...args: unknown[]) => {
@@ -82,7 +82,7 @@ export default function SubscriptionDemo() {
       setError(
         nextChainId.toLowerCase() === BSC_TESTNET_CHAIN_ID
           ? ""
-          : "当前网络不是 BSC 测试网，请切换后继续。",
+          : "目前網路不是 BSC 測試網，請切換後繼續。",
       );
     };
 
@@ -125,7 +125,7 @@ export default function SubscriptionDemo() {
     setReceipt(null);
 
     if (!provider) {
-      setError("未检测到浏览器钱包，请安装支持 EIP-1193 的钱包后重试。");
+      setError("未偵測到瀏覽器錢包，請安裝支援 EIP-1193 的錢包後重試。");
       return;
     }
 
@@ -135,13 +135,13 @@ export default function SubscriptionDemo() {
       const connectedAccount =
         Array.isArray(accounts) && typeof accounts[0] === "string" ? accounts[0] : "";
       if (!connectedAccount) {
-        throw new Error("钱包未返回可用账户。");
+        throw new Error("錢包未傳回可用帳戶。");
       }
 
       setAccount(connectedAccount);
       const currentChainId = await provider.request({ method: "eth_chainId" });
       if (typeof currentChainId !== "string") {
-        throw new Error("无法读取钱包网络。");
+        throw new Error("無法讀取錢包網路。");
       }
 
       setChainId(currentChainId);
@@ -162,19 +162,19 @@ export default function SubscriptionDemo() {
 
     const numericAmount = Number(amount);
     if (!Number.isFinite(numericAmount) || numericAmount <= 0) {
-      setError("请输入大于 0 的 USDT 认购金额。");
+      setError("請輸入大於 0 的 USDT 認購金額。");
       return;
     }
 
     if (!account) {
-      setError("请先连接钱包，再提交模拟认购。");
+      setError("請先連接錢包，再提交模擬認購。");
       return;
     }
 
     if (!isCorrectNetwork) {
       const provider = window.ethereum;
       if (!provider) {
-        setError("未检测到浏览器钱包，无法切换至 BSC 测试网。");
+        setError("未偵測到瀏覽器錢包，無法切換至 BSC 測試網。");
         return;
       }
 
@@ -190,7 +190,7 @@ export default function SubscriptionDemo() {
       amount: numericAmount.toLocaleString("en-US", {
         maximumFractionDigits: 6,
       }),
-      createdAt: new Intl.DateTimeFormat("zh-CN", {
+      createdAt: new Intl.DateTimeFormat("zh-Hant", {
         dateStyle: "medium",
         timeStyle: "short",
       }).format(new Date()),
@@ -204,14 +204,14 @@ export default function SubscriptionDemo() {
       <div className="shell subscription-grid">
         <div className="subscription-copy">
           <p className="statement-line">RWA SUBSCRIPTION DEMO</p>
-          <h2>连接测试钱包，预演认购路径。</h2>
+          <h2>連接測試錢包，預演認購路徑。</h2>
           <p>
-            使用 BSC 测试网钱包体验 USDT 认购流程。当前版本仅验证产品交互，不调用代币授权、
-            转账或认购合约。
+            使用 BSC 測試網錢包體驗 USDT 認購流程。目前版本僅驗證產品互動，不呼叫代幣授權、
+            轉帳或認購合約。
           </p>
 
-          <div className="subscription-flags" aria-label="演示环境">
-            <span>BSC 测试网</span>
+          <div className="subscription-flags" aria-label="演示環境">
+            <span>BSC 測試網</span>
             <span>USDT</span>
             <span>演示模式</span>
           </div>
@@ -219,15 +219,15 @@ export default function SubscriptionDemo() {
           <dl className="subscription-steps">
             <div>
               <dt>01</dt>
-              <dd>连接支持 EIP-1193 的浏览器钱包</dd>
+              <dd>連接支援 EIP-1193 的瀏覽器錢包</dd>
             </div>
             <div>
               <dt>02</dt>
-              <dd>确认并切换至 BSC 测试网</dd>
+              <dd>確認並切換至 BSC 測試網</dd>
             </div>
             <div>
               <dt>03</dt>
-              <dd>输入金额并生成本地模拟结果</dd>
+              <dd>輸入金額並產生本機模擬結果</dd>
             </div>
           </dl>
         </div>
@@ -235,13 +235,13 @@ export default function SubscriptionDemo() {
         <div className="subscription-console">
           <div className="console-status">
             <div>
-              <span>钱包</span>
+              <span>錢包</span>
               <strong title={account || undefined}>{formattedAccount}</strong>
             </div>
             <div>
-              <span>网络</span>
+              <span>網路</span>
               <strong className={isCorrectNetwork ? "status-ready" : undefined}>
-                {isCorrectNetwork ? "BSC 测试网" : chainId ? "需要切换" : "等待连接"}
+                {isCorrectNetwork ? "BSC 測試網" : chainId ? "需要切換" : "等待連接"}
               </strong>
             </div>
           </div>
@@ -252,12 +252,12 @@ export default function SubscriptionDemo() {
             onClick={connectWallet}
             type="button"
           >
-            {isConnecting ? "正在连接…" : account ? "重新连接钱包" : "连接钱包"}
+            {isConnecting ? "正在連接…" : account ? "重新連接錢包" : "連接錢包"}
             <span aria-hidden="true">↗</span>
           </button>
 
           <form className="subscription-form" onSubmit={handleSubmit}>
-            <label htmlFor="subscription-amount">模拟认购金额</label>
+            <label htmlFor="subscription-amount">模擬認購金額</label>
             <div className="amount-field">
               <input
                 autoComplete="off"
@@ -277,7 +277,7 @@ export default function SubscriptionDemo() {
               <span>USDT</span>
             </div>
             <button className="demo-submit" type="submit">
-              提交模拟认购
+              提交模擬認購
               <span aria-hidden="true">→</span>
             </button>
           </form>
@@ -287,30 +287,30 @@ export default function SubscriptionDemo() {
             {receipt ? (
               <div className="demo-receipt">
                 <div>
-                  <span>模拟提交成功</span>
+                  <span>模擬提交成功</span>
                   <strong>{receipt.amount} USDT</strong>
                 </div>
                 <dl>
                   <div>
-                    <dt>演示编号</dt>
+                    <dt>演示編號</dt>
                     <dd>{receipt.id}</dd>
                   </div>
                   <div>
-                    <dt>钱包</dt>
+                    <dt>錢包</dt>
                     <dd>{compactAddress(receipt.wallet)}</dd>
                   </div>
                   <div>
-                    <dt>时间</dt>
+                    <dt>時間</dt>
                     <dd>{receipt.createdAt}</dd>
                   </div>
                 </dl>
-                <p>未产生链上交易、扣款或真实资产。</p>
+                <p>未產生鏈上交易、扣款或真實資產。</p>
               </div>
             ) : null}
           </div>
 
           <p className="demo-disclaimer">
-            演示结果仅保存在当前页面，刷新后清空，不构成投资邀约或收益承诺。
+            演示結果僅保存在目前頁面，重新整理後清空，不構成投資邀約或收益承諾。
           </p>
         </div>
       </div>
