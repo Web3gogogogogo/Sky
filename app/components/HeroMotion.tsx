@@ -171,11 +171,6 @@ export default function HeroMotion() {
             <button disabled type="button">{t("nav.invite")} <span>{t("nav.soon")}</span></button>
           </div>
         </nav>
-        <div className="subnav shell" aria-label="Section navigation">
-          <span>NEAM RWA</span>
-          <a href="#product">{t("nav.product")}</a><a href="#model">{t("nav.model")}</a><a href="#subscribe">{t("nav.subscribe")}</a><a href="#technology">{t("nav.technology")}</a><a href="#roadmap">{t("nav.roadmap")}</a>
-          <button className="subnav-disabled" disabled type="button">{t("nav.mine")} · {t("nav.soon")}</button>
-        </div>
         </header>
 
         <motion.div
