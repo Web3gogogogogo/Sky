@@ -5,6 +5,7 @@ import AssetFlywheel, { type AssetUnit } from "./components/AssetFlywheel";
 import HeroMotion from "./components/HeroMotion";
 import SubscriptionDemo from "./components/SubscriptionDemo";
 import { useLocale } from "./components/LocaleProvider";
+import CommunityFooter from "./components/CommunityFooter";
 
 const assetUnits: AssetUnit[] = [
   {
@@ -214,6 +215,7 @@ export default function Home() {
           </a>
         </div>
       </section>
+      <CommunityFooter />
     </main>
   );
 }
