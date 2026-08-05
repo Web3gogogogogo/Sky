@@ -8,11 +8,12 @@ import {
   useScroll,
   useSpring,
   useTransform,
+  type Variants,
 } from "motion/react";
 import { useEffect, useRef, useState, type PointerEvent } from "react";
 import { localeOptions, useLocale, type Locale } from "./LocaleProvider";
 
-const aircraftVariants = {
+const aircraftVariants: Variants = {
   hidden: {
     opacity: 0,
     x: "48vw",
