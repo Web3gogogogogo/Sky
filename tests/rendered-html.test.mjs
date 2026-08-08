@@ -41,19 +41,24 @@ test("server-renders the SkyHorizon Initiative cinematic landing page", async ()
   assert.match(html, /建立信任/);
   assert.match(html, /資產上鏈/);
   assert.match(html, /全球擴展/);
+  assert.match(html, /從水面起航，讓下一代航空進入真實世界/);
+  assert.match(html, /REAL-WORLD AIRCRAFT \/ AMPHIBIOUS PLATFORM/);
   assert.doesNotMatch(html, /99\.98%|THE THESIS|LIVE ASSET TELEMETRY/);
 });
 
 test("keeps the required architecture, brand boundary and optimized visual assets", async () => {
-  const [page, hero, flywheel, subscription, layout] = await Promise.all([
+  const [page, hero, amphibious, flywheel, subscription, layout, locales] = await Promise.all([
     readFile(new URL("../app/page.tsx", import.meta.url), "utf8"),
     readFile(new URL("../app/components/HeroMotion.tsx", import.meta.url), "utf8"),
+    readFile(new URL("../app/components/AmphibiousShowcase.tsx", import.meta.url), "utf8"),
     readFile(new URL("../app/components/AssetFlywheel.tsx", import.meta.url), "utf8"),
     readFile(new URL("../app/components/SubscriptionDemo.tsx", import.meta.url), "utf8"),
     readFile(new URL("../app/layout.tsx", import.meta.url), "utf8"),
+    readFile(new URL("../app/components/LocaleProvider.tsx", import.meta.url), "utf8"),
   ]);
 
   assert.match(page, /<HeroMotion \/>/);
+  assert.match(page, /<AmphibiousShowcase \/>/);
   assert.match(page, /<AssetFlywheel assets=\{assetUnits\} \/>/);
   assert.match(page, /<SubscriptionDemo \/>/);
   assert.match(hero, /useScroll/);
@@ -61,6 +66,11 @@ test("keeps the required architecture, brand boundary and optimized visual asset
   assert.match(hero, /useReducedMotion/);
   assert.match(hero, /SkyHorizon Initiative home/);
   assert.match(hero, /skyhorizon-logo\.png/);
+  assert.match(amphibious, /useReducedMotion/);
+  assert.match(amphibious, /useScroll/);
+  assert.match(amphibious, /skyhorizon-amphibious-flight\.webp/);
+  assert.match(amphibious, /skyhorizon-amphibious-detail\.webp/);
+  assert.equal((locales.match(/"flight\.title"/g) ?? []).length, 7);
   assert.match(flywheel, /useScroll/);
   assert.match(subscription, /eth_requestAccounts/);
   assert.match(subscription, /wallet_switchEthereumChain/);
@@ -75,6 +85,8 @@ test("keeps the required architecture, brand boundary and optimized visual asset
     access(new URL("../public/neam-carbon-dna.webp", import.meta.url)),
     access(new URL("../public/neam-global-routes.webp", import.meta.url)),
     access(new URL("../public/skyhorizon-logo.png", import.meta.url)),
+    access(new URL("../public/skyhorizon-amphibious-flight.webp", import.meta.url)),
+    access(new URL("../public/skyhorizon-amphibious-detail.webp", import.meta.url)),
     access(new URL("../public/favicon.png", import.meta.url)),
     access(new URL("../public/og.png", import.meta.url)),
   ]);

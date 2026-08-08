@@ -6,6 +6,7 @@ import HeroMotion from "./components/HeroMotion";
 import SubscriptionDemo from "./components/SubscriptionDemo";
 import { useLocale } from "./components/LocaleProvider";
 import CommunityFooter from "./components/CommunityFooter";
+import AmphibiousShowcase from "./components/AmphibiousShowcase";
 
 const assetUnits: AssetUnit[] = [
   {
@@ -83,6 +84,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <AmphibiousShowcase />
 
       <section className="manifesto">
         <div className="shell manifesto-grid">
