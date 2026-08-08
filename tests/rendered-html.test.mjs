@@ -23,28 +23,28 @@ async function render() {
   );
 }
 
-test("server-renders the NEAM cinematic landing page", async () => {
+test("server-renders the SkyHorizon Initiative cinematic landing page", async () => {
   const response = await render();
   assert.equal(response.status, 200);
   assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
 
   const html = await response.text();
-  assert.match(html, /NEAM \| 新能源飞机 RWA 基础设施/);
-  assert.match(html, /让未来航空/);
-  assert.match(html, /探索资产模型/);
-  assert.match(html, /RWA认购/);
-  assert.match(html, /BSC 测试网/);
-  assert.match(html, /提交模拟认购/);
-  assert.match(html, /项目披露/);
-  assert.match(html, /我的资产/);
-  assert.match(html, /邀请中心/);
+  assert.match(html, /SkyHorizon Initiative \| NEAM RWA 基礎設施/);
+  assert.match(html, /讓未來航空/);
+  assert.match(html, /探索資產模型/);
+  assert.match(html, /RWA 認購/);
+  assert.match(html, /BSC 測試網/);
+  assert.match(html, /提交模擬認購/);
+  assert.match(html, /項目披露/);
+  assert.match(html, /我的資產/);
+  assert.match(html, /邀請中心/);
   assert.match(html, /建立信任/);
-  assert.match(html, /资产上链/);
-  assert.match(html, /全球扩展/);
+  assert.match(html, /資產上鏈/);
+  assert.match(html, /全球擴展/);
   assert.doesNotMatch(html, /99\.98%|THE THESIS|LIVE ASSET TELEMETRY/);
 });
 
-test("keeps the required architecture and optimized visual assets", async () => {
+test("keeps the required architecture, brand boundary and optimized visual assets", async () => {
   const [page, hero, flywheel, subscription, layout] = await Promise.all([
     readFile(new URL("../app/page.tsx", import.meta.url), "utf8"),
     readFile(new URL("../app/components/HeroMotion.tsx", import.meta.url), "utf8"),
@@ -59,16 +59,23 @@ test("keeps the required architecture and optimized visual assets", async () => 
   assert.match(hero, /useScroll/);
   assert.match(hero, /useMotionValue/);
   assert.match(hero, /useReducedMotion/);
+  assert.match(hero, /SkyHorizon Initiative home/);
+  assert.match(hero, /skyhorizon-logo\.png/);
   assert.match(flywheel, /useScroll/);
   assert.match(subscription, /eth_requestAccounts/);
   assert.match(subscription, /wallet_switchEthereumChain/);
   assert.doesNotMatch(subscription, /eth_sendTransaction|approve|transferFrom/);
-  assert.match(layout, /NEAM \| 新能源飞机 RWA 基础设施/);
+  assert.match(layout, /SkyHorizon Initiative \| NEAM RWA 基礎設施/);
+  assert.match(subscription, /NEAM-DEMO-/);
+  assert.doesNotMatch(layout, /const title = "NEAM \|/);
 
   await Promise.all([
     access(new URL("../public/neam-aircraft-cutout.webp", import.meta.url)),
     access(new URL("../public/neam-cloud-flight.webp", import.meta.url)),
     access(new URL("../public/neam-carbon-dna.webp", import.meta.url)),
     access(new URL("../public/neam-global-routes.webp", import.meta.url)),
+    access(new URL("../public/skyhorizon-logo.png", import.meta.url)),
+    access(new URL("../public/favicon.png", import.meta.url)),
+    access(new URL("../public/og.png", import.meta.url)),
   ]);
 });

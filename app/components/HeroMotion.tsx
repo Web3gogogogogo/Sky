@@ -118,7 +118,18 @@ export default function HeroMotion() {
 
         <header className="site-header">
         <nav aria-label="Primary navigation" className="nav shell">
-          <a className="brand" href="#top" aria-label="NEAM home"><span className="brand-mark">N</span><span>NEAM</span></a>
+          <a className="brand" href="#top" aria-label="SkyHorizon Initiative home">
+            <Image
+              alt=""
+              className="brand-logo"
+              height={40}
+              priority
+              src="/skyhorizon-logo.png"
+              unoptimized
+              width={69}
+            />
+            <span className="brand-name">SkyHorizon Initiative</span>
+          </a>
           <div className="nav-groups" onMouseLeave={() => setOpenPanel(null)}>
             {[
               ["product", t("nav.product"), t("nav.productDesc"), [["#product", t("nav.product")]]],

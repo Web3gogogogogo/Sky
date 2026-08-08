@@ -19,21 +19,21 @@ export async function generateMetadata(): Promise<Metadata> {
   const host = requestHeaders.get("host") ?? "localhost:3000";
   const protocol = requestHeaders.get("x-forwarded-proto") ?? (host.startsWith("localhost") ? "http" : "https");
   const origin = `${protocol}://${host}`;
-  const title = "NEAM | 新能源飛機 RWA 基礎設施";
-  const description = "連接新能源飛機製造、可信數據與全球資本的 RWA 基礎設施。";
+  const title = "SkyHorizon Initiative | NEAM RWA 基礎設施";
+  const description = "SkyHorizon Initiative 連接新能源飛機製造、可信數據與全球資本，NEAM 為生態代幣。";
 
   return {
     title,
     description,
     icons: {
-      icon: "/favicon.svg",
+      icon: "/favicon.png",
     },
     openGraph: {
       title,
       description,
       type: "website",
       url: origin,
-      images: [{ url: `${origin}/og.png`, width: 1200, height: 630, alt: "NEAM 新能源飛機 RWA 基礎設施" }],
+      images: [{ url: `${origin}/og.png`, width: 1200, height: 630, alt: "SkyHorizon Initiative · NEAM 新能源飛機 RWA 基礎設施" }],
     },
     twitter: {
       card: "summary_large_image",
