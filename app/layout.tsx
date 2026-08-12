@@ -19,8 +19,8 @@ export async function generateMetadata(): Promise<Metadata> {
   const host = requestHeaders.get("host") ?? "localhost:3000";
   const protocol = requestHeaders.get("x-forwarded-proto") ?? (host.startsWith("localhost") ? "http" : "https");
   const origin = `${protocol}://${host}`;
-  const title = "SkyHorizon Initiative | NEAM RWA 基礎設施";
-  const description = "SkyHorizon Initiative 連接新能源飛機製造、可信數據與全球資本，NEAM 為生態代幣。";
+  const title = "SkyHorizon Initiative | NAEC 治理入口與新能源航空 RWA 生態";
+  const description = "以真實新能源航空製造為基礎，以 NAEC 建立首期治理入口，四大 RWA 方向為有條件啟動的後續研究模組。";
 
   return {
     title,
@@ -33,7 +33,7 @@ export async function generateMetadata(): Promise<Metadata> {
       description,
       type: "website",
       url: origin,
-      images: [{ url: `${origin}/og.png`, width: 1200, height: 630, alt: "SkyHorizon Initiative · NEAM 新能源飛機 RWA 基礎設施" }],
+      images: [{ url: `${origin}/og.png`, width: 1200, height: 630, alt: "SkyHorizon Initiative · NAEC 首期治理入口" }],
     },
     twitter: {
       card: "summary_large_image",

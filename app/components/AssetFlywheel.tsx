@@ -9,13 +9,7 @@ import {
 } from "motion/react";
 import { useRef } from "react";
 import { useLocale } from "./LocaleProvider";
-
-export type AssetUnit = {
-  symbol: string;
-  name: string;
-  unit: string;
-  detail: string;
-};
+import { homeV2, type V2Module } from "../content/v2";
 
 function FlywheelNode({
   asset,
@@ -23,7 +17,7 @@ function FlywheelNode({
   progress,
   reducedMotion,
 }: {
-  asset: AssetUnit;
+  asset: V2Module;
   index: number;
   progress: MotionValue<number>;
   reducedMotion: boolean | null;
@@ -53,6 +47,7 @@ function FlywheelNode({
         style={reducedMotion ? { opacity: 1, y: 0 } : { opacity: detailOpacity, y: detailY }}
       >
         <div className="asset-code">{asset.symbol}</div>
+        <span className="research-status">{asset.status}</span>
         <h3>{asset.name}</h3>
         <dl>
           <div>
@@ -69,8 +64,10 @@ function FlywheelNode({
   );
 }
 
-export default function AssetFlywheel({ assets }: { assets: AssetUnit[] }) {
-  const { t } = useLocale();
+export default function AssetFlywheel() {
+  const { locale, t } = useLocale();
+  const content = homeV2[locale].modules;
+  const assets = content.items;
   const sectionRef = useRef<HTMLElement>(null);
   const reducedMotion = useReducedMotion();
   const { scrollYProgress } = useScroll({
@@ -85,12 +82,12 @@ export default function AssetFlywheel({ assets }: { assets: AssetUnit[] }) {
       <div className="flywheel-desktop">
         <div className="flywheel-sticky shell">
           <div className="section-heading flywheel-heading">
-            <p className="section-label">RWA ENGINE</p>
+            <p className="section-label">{content.eyebrow}</p>
             <h2>
-              {t("model.title")}
+              {content.title}
             </h2>
             <p>
-              {t("model.copy")}
+              {content.copy}
             </p>
           </div>
 
@@ -104,9 +101,9 @@ export default function AssetFlywheel({ assets }: { assets: AssetUnit[] }) {
               className="flywheel-center"
               style={reducedMotion ? undefined : { scale: centerScale }}
             >
-              <span>{t("model.layer")}</span>
+              <span>{content.center}</span>
               <strong>NAEC</strong>
-              <small>{t("model.actions")}</small>
+              <small>{content.action}</small>
             </motion.div>
             {assets.map((asset, index) => (
               <FlywheelNode
@@ -118,21 +115,22 @@ export default function AssetFlywheel({ assets }: { assets: AssetUnit[] }) {
               />
             ))}
           </div>
+          <p className="model-notice">{content.notice}</p>
         </div>
       </div>
 
       <div className="flywheel-mobile shell">
         <div className="section-heading">
-          <p className="section-label">RWA ENGINE</p>
+          <p className="section-label">{content.eyebrow}</p>
           <h2>
-            {t("model.title")}
+            {content.title}
           </h2>
-          <p>{t("model.copy")}</p>
+          <p>{content.copy}</p>
         </div>
         <div className="mobile-naec">
-          <span>{t("model.layer")}</span>
+          <span>{content.center}</span>
           <strong>NAEC</strong>
-          <small>{t("model.actions")}</small>
+          <small>{content.action}</small>
         </div>
         <div className="mobile-assets">
           {assets.map((asset) => (
@@ -141,6 +139,7 @@ export default function AssetFlywheel({ assets }: { assets: AssetUnit[] }) {
                 <strong>{asset.symbol}</strong>
                 <span>{asset.name}</span>
               </div>
+              <p className="research-status">{asset.status}</p>
               <dl>
                 <div>
                   <dt>{t("model.unit")}</dt>
@@ -154,6 +153,7 @@ export default function AssetFlywheel({ assets }: { assets: AssetUnit[] }) {
             </article>
           ))}
         </div>
+        <p className="model-notice">{content.notice}</p>
       </div>
     </section>
   );

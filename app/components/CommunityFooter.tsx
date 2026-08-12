@@ -53,7 +53,7 @@ export default function CommunityFooter() {
       <div aria-live="polite" className={`community-notice ${notice ? "is-visible" : ""}`}>
         <span aria-hidden="true">●</span>{notice}
       </div>
-      <div className="shell footer-signature"><span>SkyHorizon Initiative</span><span>NEAM / NEW ENERGY AIRCRAFT / REAL WORLD ASSETS</span><span>© 2026</span></div>
+      <div className="shell footer-signature"><span>SkyHorizon Initiative</span><span>NAEC ECOSYSTEM GOVERNANCE</span><span>© 2026</span></div>
     </footer>
   );
 }
