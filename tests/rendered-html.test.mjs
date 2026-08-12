@@ -37,6 +37,13 @@ test("server-renders the SkyHorizon Initiative cinematic landing page", async ()
   assert.match(html, /提交模擬認購/);
   assert.match(html, /首期唯一代幣/);
   assert.match(html, /研究模組 \/ 尚未發行/);
+  assert.match(html, /class="global-header/);
+  assert.match(html, /href="#product"/);
+  assert.match(html, /href="#naec"/);
+  assert.match(html, /href="#model"/);
+  assert.match(html, /href="#technology"/);
+  assert.match(html, /href="#subscribe"/);
+  assert.match(html, /購買 NAEC/);
   assert.match(html, /發行準備/);
   assert.match(html, /首次認購/);
   assert.match(html, /生態驗證/);
@@ -59,12 +66,16 @@ test("server-renders the public Whitepaper V2.0 summary", async () => {
   assert.match(html, /NAEC 代幣經濟/);
   assert.match(html, /後續研究模組/);
   assert.match(html, /風險披露/);
+  assert.match(html, /class="global-header/);
+  assert.match(html, /href="\/#product"/);
+  assert.match(html, /href="\/#subscribe"/);
 });
 
 test("keeps the required architecture, brand boundary and optimized visual assets", async () => {
-  const [page, hero, amphibious, flywheel, subscription, layout, locales, v2, whitepaper] = await Promise.all([
+  const [page, hero, header, amphibious, flywheel, subscription, layout, locales, v2, whitepaper] = await Promise.all([
     readFile(new URL("../app/page.tsx", import.meta.url), "utf8"),
     readFile(new URL("../app/components/HeroMotion.tsx", import.meta.url), "utf8"),
+    readFile(new URL("../app/components/SiteHeader.tsx", import.meta.url), "utf8"),
     readFile(new URL("../app/components/AmphibiousShowcase.tsx", import.meta.url), "utf8"),
     readFile(new URL("../app/components/AssetFlywheel.tsx", import.meta.url), "utf8"),
     readFile(new URL("../app/components/SubscriptionDemo.tsx", import.meta.url), "utf8"),
@@ -81,8 +92,14 @@ test("keeps the required architecture, brand boundary and optimized visual asset
   assert.match(hero, /useScroll/);
   assert.match(hero, /useMotionValue/);
   assert.match(hero, /useReducedMotion/);
-  assert.match(hero, /SkyHorizon Initiative home/);
-  assert.match(hero, /skyhorizon-logo\.png/);
+  assert.doesNotMatch(hero, /className="site-header"/);
+  assert.match(header, /SkyHorizon Initiative home/);
+  assert.match(header, /skyhorizon-logo\.png/);
+  assert.match(header, /IntersectionObserver/);
+  assert.match(header, /window\.scrollY > 48/);
+  assert.match(header, /document\.body\.style\.overflow = "hidden"/);
+  assert.match(header, /event\.key === "Escape"/);
+  assert.match(header, /event\.key !== "Tab"/);
   assert.match(amphibious, /useReducedMotion/);
   assert.match(amphibious, /useScroll/);
   assert.match(amphibious, /skyhorizon-amphibious-flight\.webp/);
@@ -101,7 +118,10 @@ test("keeps the required architecture, brand boundary and optimized visual asset
   assert.equal((v2.match(/\n    hero: \{ label:/g) ?? []).length, 7);
   assert.match(v2, /Research module \/ Not issued/);
   assert.match(whitepaper, /\/whitepaper|whitepaper-page/);
-  assert.doesNotMatch(`${page}${hero}${subscription}${layout}${locales}${v2}${whitepaper}`, new RegExp(["N", "EAM"].join(""), "i"));
+  assert.doesNotMatch(whitepaper, /whitepaper-header/);
+  assert.match(layout, /<SiteHeader \/>/);
+  assert.equal((locales.match(/"nav\.primaryLabel"/g) ?? []).length, 7);
+  assert.doesNotMatch(`${page}${hero}${header}${subscription}${layout}${locales}${v2}${whitepaper}`, new RegExp(["N", "EAM"].join(""), "i"));
 
   await Promise.all([
     access(new URL("../public/skyhorizon-aircraft-cutout.webp", import.meta.url)),

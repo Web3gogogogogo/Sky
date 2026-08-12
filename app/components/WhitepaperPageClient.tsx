@@ -1,7 +1,7 @@
 "use client";
 
-import Image from "next/image";
-import { localeOptions, useLocale } from "./LocaleProvider";
+import Link from "next/link";
+import { useLocale } from "./LocaleProvider";
 import { whitepaperV2 } from "../content/v2";
 
 const allocation = [
@@ -15,20 +15,10 @@ const allocation = [
 const burnPath = [10, 8.55, 7.32, 6.26, 5.36, 4.58, 3.92, 3.35, 2.87, 2.46, 2.1];
 
 export default function WhitepaperPageClient() {
-  const { locale, setLocale } = useLocale();
+  const { locale } = useLocale();
   const content = whitepaperV2[locale];
   return (
     <main className="whitepaper-page">
-      <header className="whitepaper-header">
-        <a className="brand" href="/" aria-label="SkyHorizon Initiative home">
-          <Image alt="" height={40} priority src="/skyhorizon-logo.png" unoptimized width={69} />
-          <span className="brand-name">SkyHorizon Initiative</span>
-        </a>
-        <div className="whitepaper-languages" aria-label="Language">
-          {localeOptions.map((item) => <button aria-current={locale === item.code ? "true" : undefined} key={item.code} onClick={() => setLocale(item.code)} type="button">{item.short}</button>)}
-        </div>
-      </header>
-
       <section className="whitepaper-hero">
         <div className="whitepaper-hero-glow" aria-hidden="true" />
         <div>
@@ -68,7 +58,7 @@ export default function WhitepaperPageClient() {
           </section>
 
           <div className="whitepaper-notice"><strong>IMPORTANT</strong><p>{content.notice}</p></div>
-          <a className="whitepaper-back" href="/">← {content.back}</a>
+          <Link className="whitepaper-back" href="/">← {content.back}</Link>
         </article>
       </div>
     </main>

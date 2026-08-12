@@ -10,8 +10,8 @@ import {
   useTransform,
   type Variants,
 } from "motion/react";
-import { useEffect, useRef, useState, type PointerEvent } from "react";
-import { localeOptions, useLocale, type Locale } from "./LocaleProvider";
+import { useRef, type PointerEvent } from "react";
+import { useLocale } from "./LocaleProvider";
 import { homeV2 } from "../content/v2";
 
 const aircraftVariants: Variants = {
@@ -42,9 +42,7 @@ function ArrowGlyph() {
 
 export default function HeroMotion() {
   const sectionRef = useRef<HTMLElement>(null);
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [openPanel, setOpenPanel] = useState<string | null>(null);
-  const { locale, setLocale, t } = useLocale();
+  const { locale } = useLocale();
   const content = homeV2[locale];
   const reducedMotion = useReducedMotion();
   const { scrollYProgress } = useScroll({
@@ -80,17 +78,6 @@ export default function HeroMotion() {
     pointerY.set(0);
   }
 
-  useEffect(() => {
-    function handleEscape(event: KeyboardEvent) {
-      if (event.key === "Escape") setIsMenuOpen(false);
-    }
-
-    window.addEventListener("keydown", handleEscape);
-    return () => window.removeEventListener("keydown", handleEscape);
-  }, []);
-
-  const closeMenu = () => setIsMenuOpen(false);
-
   return (
     <section
       className="hero-sequence"
@@ -117,76 +104,6 @@ export default function HeroMotion() {
         </motion.div>
         <div aria-hidden="true" className="hero-atmosphere" />
         <div aria-hidden="true" className="site-grain" />
-
-        <header className="site-header">
-        <nav aria-label="Primary navigation" className="nav shell">
-          <a className="brand" href="#top" aria-label="SkyHorizon Initiative home">
-            <Image
-              alt=""
-              className="brand-logo"
-              height={40}
-              priority
-              src="/skyhorizon-logo.png"
-              unoptimized
-              width={69}
-            />
-            <span className="brand-name">SkyHorizon Initiative</span>
-          </a>
-          <div className="nav-groups" onMouseLeave={() => setOpenPanel(null)}>
-            {[
-              ["product", t("nav.product"), t("nav.productDesc"), [["#product", t("nav.product")]]],
-              ["assets", t("nav.assets"), t("nav.assetDesc"), [["#model", t("nav.model")], ["#subscribe", t("nav.subscribe")]]],
-              ["platform", t("nav.platform"), t("nav.platformDesc"), [["#technology", t("nav.technology")], ["/whitepaper", content.hero.secondary]]],
-            ].map(([id, label, description, links]) => (
-              <div className="nav-group" key={id as string}>
-                <button aria-expanded={openPanel === id} className="nav-group-trigger" onClick={() => setOpenPanel(openPanel === id ? null : id as string)} onFocus={() => setOpenPanel(id as string)} onMouseEnter={() => setOpenPanel(id as string)} type="button">
-                  {label as string}<span aria-hidden="true">⌄</span>
-                </button>
-                <div className={`nav-panel ${openPanel === id ? "is-open" : ""}`}>
-                  <p>{description as string}</p>
-                  <div>{(links as string[][]).map(([href, text]) => <a href={href} key={href} onClick={() => setOpenPanel(null)}>{text}<ArrowGlyph /></a>)}</div>
-                </div>
-              </div>
-            ))}
-          </div>
-          <div className="nav-actions">
-            <div className="language-menu">
-              <button aria-expanded={openPanel === "language"} aria-label={t("nav.language")} className="language-trigger" onClick={() => setOpenPanel(openPanel === "language" ? null : "language")} type="button">
-                <span aria-hidden="true">◎</span>{localeOptions.find((item) => item.code === locale)?.short}<span aria-hidden="true">⌄</span>
-              </button>
-              <div className={`language-panel ${openPanel === "language" ? "is-open" : ""}`} role="menu">
-                {localeOptions.map((item) => <button aria-current={locale === item.code ? "true" : undefined} key={item.code} onClick={() => { setLocale(item.code); setOpenPanel(null); }} role="menuitem" type="button"><span>{item.short}</span>{item.label}<i aria-hidden="true">{locale === item.code ? "●" : ""}</i></button>)}
-              </div>
-            </div>
-            <a className="nav-cta" href="#subscribe">{t("nav.cta")} <ArrowGlyph /></a>
-          </div>
-          <button
-            aria-controls="mobile-navigation"
-            aria-expanded={isMenuOpen}
-            aria-label={isMenuOpen ? "關閉導航選單" : "開啟導航選單"}
-            className="nav-toggle"
-            onClick={() => setIsMenuOpen((open) => !open)}
-            type="button"
-          >
-            <span />
-            <span />
-          </button>
-          <div
-            className={`mobile-navigation ${isMenuOpen ? "is-open" : ""}`}
-            id="mobile-navigation"
-          >
-            <a href="#product" onClick={closeMenu}>{t("nav.product")}</a>
-            <a href="#model" onClick={closeMenu}>{t("nav.model")}</a>
-            <a href="#subscribe" onClick={closeMenu}>{t("nav.subscribe")}</a>
-            <a href="#technology" onClick={closeMenu}>{t("nav.technology")}</a>
-            <a href="#roadmap" onClick={closeMenu}>{t("nav.roadmap")}</a>
-            <a href="/whitepaper" onClick={closeMenu}>{content.hero.secondary}</a>
-            <div className="mobile-language" aria-label={t("nav.language")}>{localeOptions.map((item) => <button aria-current={locale === item.code ? "true" : undefined} key={item.code} onClick={() => setLocale(item.code as Locale)} type="button">{item.short}</button>)}</div>
-            <button disabled type="button">{t("nav.mine")} <span>{t("nav.soon")}</span></button>
-            <button disabled type="button">{t("nav.invite")} <span>{t("nav.soon")}</span></button>
-          </div>
-        </nav>
-        </header>
 
         <motion.div
           aria-hidden="true"

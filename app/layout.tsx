@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { headers } from "next/headers";
 import { LocaleProvider } from "./components/LocaleProvider";
+import SiteHeader from "./components/SiteHeader";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -49,7 +50,7 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="zh-Hant">
-      <body className={`${geistSans.variable} ${geistMono.variable}`}><LocaleProvider>{children}</LocaleProvider></body>
+      <body className={`${geistSans.variable} ${geistMono.variable}`}><LocaleProvider><SiteHeader />{children}</LocaleProvider></body>
     </html>
   );
 }
