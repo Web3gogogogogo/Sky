@@ -1,0 +1,1071 @@
+{
+  "metaTitle": "SkyHorizon Initiative WHITE PAPER",
+  "metaDescription": "SkyHorizon Initiative Aviation Manufacturing RWA Digital Asset Ecosystem Complete White Paper.",
+  "eyebrow": "SKYHORIZON INITIATIVE / WEB3 WHITEPAPER",
+  "title": "Aviation manufacturing RWA digital asset ecology based on BSC main chain",
+  "intro": "SkyHorizon Initiative takes new energy aircraft manufacturing as its industrial foundation, establishes governance and value portals with NAEC, and promotes four major entity asset research modules when technology, compliance and community governance conditions mature.",
+  "coverFacts": [
+    "Initial token: NAEC (New Aero Energy Coin, governance entrance)",
+    "Follow-up research modules: PWR / COMP / CARB / ORDR",
+    "Issuing entity: SkyHorizon Aviation Limited (BVI)",
+    "Legal structure: BVI token issuing entity + Pakistani manufacturing company + Hong Kong operating company"
+  ],
+  "notice": "Important statement: This white paper is for informational purposes only and does not constitute an offer or invitation for any securities, investments or financial products. Token-related content is subject to the laws and regulations of various jurisdictions. Investors should evaluate the risks themselves and consult professional legal and financial advisors before participating. The financial forecasts set forth herein are estimates in nature and actual results may differ materially.",
+  "labels": {
+    "contents": "Chapter navigation",
+    "progress": "reading progress",
+    "openFigure": "Zoom in to view chart",
+    "closeFigure": "Close chart",
+    "tableScroll": "The table can be scrolled horizontally",
+    "back": "Return to home page",
+    "top": "Back to top",
+    "important": "Important statement"
+  },
+  "sections": [
+    {
+      "id": "project",
+      "title": "Project introduction",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "project-01",
+          "text": "who we are"
+        },
+        {
+          "type": "paragraph",
+          "text": "SkyHorizon Initiative (SkyHorizon Initiative) is an entity manufacturing enterprise with Pakistan as its manufacturing base, new energy aircraft as its core product, and providing next-generation green aviation solutions to emerging markets around the world. We take electric, hybrid and hydrogen fuel aircraft as our core product lines, covering regional short-distance electric aircraft, hybrid medium-sized aircraft and hydrogen fuel cell wide-body aircraft, aiming to become the most competitive new energy aviation manufacturer in South Asia and along the \"Belt and Road\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "A more important step is that we are not satisfied with just building airplanes. SkyHorizon Initiative will use the Web3 digital infrastructure built on the BSC main chain to plan the four core physical assets under the project - new energy power assets, distributed computing assets, carbon emission rights assets, and aircraft order income rights assets - into tokenizable and on-chain digital assets to build a self-consistent, verifiable, closed-loop physical industry digital ecosystem with real value. Our goal is not to build another encryption project, but to upgrade a real-life new energy aircraft manufacturing company into a global manufacturing platform with a diverse digital asset ecosystem through Web3 technology."
+        },
+        {
+          "type": "paragraph",
+          "text": "The digitalization process of SkyHorizon Initiative is carried out in stages and prudently. The core of this white paper is to build a governance and value portal around the first phase of governance token NAEC. The four major modules of new energy power assets - PWR, distributed computing power assets - COMP, carbon emission rights assets - CARB, and aircraft order income rights assets - ORDR are the follow-up research modules. They will only be gradually launched after the technology and compliance conditions are mature and confirmed by the community governance process. We hope to exchange the minimum first-phase complexity for the greatest long-term certainty, so that participants can clearly know: what you hold in the first phase is NAEC, while other modules are forward value options based on the real industry of SkyHorizon Initiative."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "project-02",
+          "text": "The core of the first phase: NAEC governance token"
+        },
+        {
+          "type": "paragraph",
+          "text": "NAEC (New Aero Energy Coin) is the only token issued in the first phase of SkyHorizon Initiative, and it is also the governance entrance and value hub of the entire ecosystem."
+        },
+        {
+          "type": "paragraph",
+          "text": "During the initial phase, NAEC will undertake three core functions:"
+        },
+        {
+          "type": "listItem",
+          "text": "First, as a suggestive voting voucher for community governance, it allows early participants to exercise the right to make suggestions on the direction of ecological development;"
+        },
+        {
+          "type": "listItem",
+          "text": "Secondly, as an aggregation carrier of ecological value, the agreed proportion of the project’s real business income will be used to repurchase and destroy NAEC to provide long-term value support for currency holders;"
+        },
+        {
+          "type": "listItem",
+          "text": "Third, as a priority participation voucher for subsequent research modules, when PWR, COMP, CARB, and ORDR are launched one after another, NAEC holders will receive priority subscription and early incentive qualifications."
+        },
+        {
+          "type": "paragraph",
+          "text": "We position NAEC as a \"governance portal\" rather than a \"functional token\", which is carefully considered. The first phase will not over-promise, add complex functions, or force listing on the exchange, but will focus on one thing: making NAEC a stable starting point with real industry endorsement, a clear deflation path, and a sense of governance participation. This kind of restraint is exactly our responsible attitude towards the participants."
+        },
+        {
+          "type": "figure",
+          "src": "/whitepaper/rwa-ecosystem.webp",
+          "title": "Four major real asset research modules",
+          "caption": "PWR, COMP, CARB and ORDR are driven by real-world assets and use compliance and community governance as common boundaries.",
+          "alt": "Four major real asset research modules"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "project-03",
+          "text": "strategic value proposition"
+        },
+        {
+          "type": "paragraph",
+          "text": "The global aviation industry is undergoing a once-in-a-century energy transformation, and behind this transformation lies a capital misallocation dilemma that has not yet been effectively resolved: the traditional financial system is unable to support the financing needs of new energy aviation manufacturing. It usually takes 5 to 8 years from the start of design to the delivery of the first aircraft, while the longest loan cycle of traditional banks is only 5 years, and the funding cycle is severely mismatched; the core assets of new energy aircraft manufacturing are intellectual property, proprietary technology and pre-production orders. Traditional banks cannot evaluate and do not accept such intangible assets as collateral; in emerging markets such as Pakistan, the credit rating of local manufacturing companies in the international capital market is usually lower than investment grade, and financing costs are as high as 15% to 22%, severely compressing profit margins."
+        },
+        {
+          "type": "paragraph",
+          "text": "This is exactly the core problem that SkyHorizon Initiative Web3 digital upgrade solution aims to solve. But we have chosen a more robust path: first use NAEC to establish community consensus and governance portals, let real industry value become the underlying support of the token, and then gradually release the value of the research module when conditions are mature."
+        },
+        {
+          "type": "paragraph",
+          "text": "We believe that Web3 technology provides a realistic and feasible path to break the financing dilemma of new energy aviation manufacturing, and prudent and transparent phased advancement is the prerequisite for this path to be successful."
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "title": "Market opportunities and strategic location selection",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "market-01",
+          "text": "A century-old transformation window for the global new energy aviation industry"
+        },
+        {
+          "type": "paragraph",
+          "text": "The aviation industry is one of the most difficult areas to reduce global carbon emissions, accounting for approximately 2.5% of total global greenhouse gas emissions. If high-altitude radiative forcing effects are included, the actual climate impact is equivalent to 3.5% of global carbon emissions from human activities. The International Civil Aviation Organization (ICAO) has clearly required the global aviation industry to achieve net-zero carbon emissions by 2050, which means that in the next 27 years, the global aircraft manufacturing industry must complete a complete switch from fossil fuel-driven to new energy-driven."
+        },
+        {
+          "type": "paragraph",
+          "text": "This switch is happening at an accelerated pace. The global electric aircraft and hydrogen aircraft market size will be approximately US$8.2 billion in 2025, and is expected to reach US$38 billion by 2035, with a compound annual growth rate of approximately 16.5%, much higher than the 4.2% average growth rate of traditional aviation manufacturing. Broken down, regional short-haul electric aircraft (19 seats and below) are the main force in the current market, and are also the main battlefield for us to enter first; hybrid medium-sized aircraft (20 to 100 seats) are the main growth window from 2028 to 2032; hydrogen-powered wide-body aircraft (more than 100 seats) are the long-term track after 2033; electric vertical takeoff and landing (eVTOL, 4 to 9 Block) has entered the commercialization stage and will continue to increase in volume from 2025 to 2032."
+        },
+        {
+          "type": "paragraph",
+          "text": "In this market expansion, global emerging markets are generally considered to be the regions with the largest incremental demand. The aviation infrastructure in South Asia, Southeast Asia, the Middle East and Africa is highly insufficient, and there is a natural strong demand for low-cost, low-maintenance, short-range new energy aircraft. However, the local manufacturing capacity in these regions is almost zero, and they are completely dependent on imported supplies from Europe, the United States and China, and the mismatch between supply and demand is serious. We have identified this gap and, using Pakistan as a fulcrum, provide locally manufactured new energy aviation solutions to the entire emerging market."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "market-02",
+          "text": "Pakistan’s strategic advantage portfolio"
+        },
+        {
+          "type": "paragraph",
+          "text": "Among many emerging markets, Pakistan has a unique set of strategic advantages for new energy aviation manufacturing projects that are seriously underestimated by the global capital market. Understanding these advantages is a key prerequisite for understanding why Pakistan was chosen for this project."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "market-03",
+          "text": "New energy resource endowment"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pakistan has one of the best natural conditions for new energy in South Asia. The average annual solar radiation duration in Sindh and Punjab provinces exceeds 5.5 hours per day, reaching the level of Saudi Arabia and much higher than the 3.1 hours in Germany; the average annual wind speed in the Thar Desert and southwestern coastal areas reaches 7 to 9 meters per second, meeting the minimum threshold for commercial wind power. The government has launched more than 17GW of new energy power generation projects under the CPEC framework, and power infrastructure is being rapidly improved. This means that we can build a large-scale new energy self-power generation system in Pakistan at an energy cost of approximately US$0.03 to US$0.05 per kilowatt hour, providing highly competitive green and cheap power for manufacturing and computing power businesses."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "market-04",
+          "text": "Labor and manufacturing cost advantages"
+        },
+        {
+          "type": "paragraph",
+          "text": "With a population of over 230 million and a median age of just 22.8 years, Pakistan has one of the youngest large labor markets in the world. Industrial centers such as Karachi and Lahore have complete metal processing and precision manufacturing industry chains. The labor costs of aluminum alloy forming, composite material lamination, precision machining and other processes required for aviation manufacturing are about 15% to 20% of the same technical level in Europe, and 30% to 40% lower than in coastal areas of China. This allows us to maintain significant unit cost advantages while maintaining manufacturing quality."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "market-05",
+          "text": "CPEC strategic integration opportunities"
+        },
+        {
+          "type": "paragraph",
+          "text": "As the flagship project of the \"One Belt, One Road\" initiative, the China-Pakistan Economic Corridor has invested a total of approximately US$65 billion in infrastructure construction funds in Pakistan, covering roads, railways, ports, electric power and industrial parks. With the help of the CPEC framework, we can enjoy priority rights in capacity transfer cooperation with Chinese manufacturing enterprises, preferential loan channels from the Export-Import Bank of China and the China Development Bank, legal protection under the \"One Belt, One Road\" investment protection agreement, and qualifications for the pilot program of RMB digital cross-border payment channels. In terms of energy synergy, green power certificates can be interchanged with traditional power certificates in CPEC power projects, increasing the overall green power ratio; in terms of manufacturing synergy, we are seeking AVIC and COMAC as technology transfer partners; in terms of digital infrastructure, the CPEC optical fiber backbone network can significantly reduce the network cost of on-chain data services."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "market-06",
+          "text": "Strategic Transformation of the Regulatory Environment"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Securities and Exchange Commission of Pakistan (SECP) issued the \"Digital Asset Supervision Guidelines\" in 2024, which for the first time provided a clear regulatory framework for token issuance, digital asset transactions and blockchain businesses, making Pakistan one of the markets with the clearest supervision of digital assets in South Asia and providing a policy basis for this project to legally carry out tokenization activities in Pakistan. The Electric Power Regulatory Authority (NEPRA) has provided a clear licensing path for renewable energy self-consumption and electricity sales, supporting virtual power plants to be connected to the national grid. We plan to apply for regulatory sandbox qualifications from SECP in the first month of the project launch, invite SECP members to join the project advisory committee, and provide complete legal opinions to ensure compliance first."
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "title": "Technology and product architecture",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "technology-01",
+          "text": "BSC single chain core architecture"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "technology-02",
+          "text": "High throughput and low cost of BSC main chain"
+        },
+        {
+          "type": "paragraph",
+          "text": "SkyHorizon Initiative chooses BSC (BNB Smart Chain) as the only underlying public chain, and all token contracts and business logic are deployed on the BSC main network. We deliberately do not adopt multi-chain or two-layer expansion solutions. The reason is very straightforward: in the first phase, a single main chain can minimize system complexity and security risks, allowing the issuance, subscription, governance, and destruction of NAEC to operate in a clear and auditable environment. BSC is fully compatible with Ethereum EVM, has a block generation time of about 3 seconds, extremely low gas fees and a mature ecosystem. It has one of the world's largest encryption user bases and a complete tool chain, providing NAEC with natural participant access capabilities."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gas fees are designed to be user-friendly, and regular transfer fees on the BSC mainnet are stable below $0.01. We have fully adapted the account abstraction (EIP-4337). Users do not need to pay for gas during subscription and governance operations. Gas fees are subsidized by the project through Paymaster, which greatly reduces the entry threshold for ordinary participants. When subsequent research modules are gradually implemented and the community governance process confirms that expansion is necessary, we will evaluate the possibility of multi-chain deployment after full demonstration, but that is not part of the first phase of planning."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "technology-03",
+          "text": "Fixed version security system for smart contracts"
+        },
+        {
+          "type": "paragraph",
+          "text": "All core smart contracts of SkyHorizon Initiative adopt a fixed version design - once the contract is deployed, it is completely locked and cannot be upgraded, replaced or tampered with. We voluntarily gave up flexibility solutions such as \"upgradeable agents\" because we believe that \"immutability\" itself is the highest level of security commitment for contracts that carry participants' funds. Upgradeable contracts mean that the project team may modify the logic at any time, while fixed contracts remove this power from the project team, making the code rules a rigid constraint that no one can unilaterally change."
+        },
+        {
+          "type": "paragraph",
+          "text": "To ensure the absolute reliability of fixed version contracts, we have established a security system that far exceeds industry standards: the contract standard library is based on OpenZeppelin Contracts v5. The compilation is manually tuned to reduce on-chain interaction costs; Gnosis Safe 4-of-7 threshold multi-signature is used for fund management and control, and any fund transfer requires signature confirmation from at least 4 of 7 institutional nodes; monitoring and alarming is connected to OpenZeppelin Defender, which automatically monitors abnormal transactions and provides real-time alarms."
+        },
+        {
+          "type": "paragraph",
+          "text": "All core contracts will pass three rounds of independent audits - Trail of Bits, CertiK, and PeckShield - before they go online. They can only be deployed with zero High and Critical vulnerabilities and will be supported by a $1 million bug bounty program. Since the contract is fixed and cannot be upgraded, we have taken auditing and verification to the extreme: once deployed, this contract will run in an immutable manner for a long time, which is the basis for participants' trust."
+        },
+        {
+          "type": "figure",
+          "src": "/whitepaper/contract-security.webp",
+          "title": "BSC fixed version smart contract security system",
+          "caption": "Using BSC as the bottom layer, it combines account abstraction, formal verification, multi-signature, monitoring, independent auditing and bug bounty.",
+          "alt": "BSC fixed version smart contract security system"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "technology-04",
+          "text": "IoT data collection and on-chain certificate storage"
+        },
+        {
+          "type": "paragraph",
+          "text": "The IoT layer is the source of value for the digitalization of SkyHorizon Initiative's physical assets. Its data quality directly determines the credibility of future research modules such as PWR and CARB. We have designed a seven-step standardized data uploading process to ensure that every link from the sensor to the chain is traceable and cannot be tampered with."
+        },
+        {
+          "type": "step",
+          "text": "In the first step, the factory deployed more than 500 industrial-grade smart meters (accuracy plus or minus 0.5%, compliant with IEC 62053 standards) to collect power generation and consumption data every 5 seconds, and the SCADA system summarized them to the local data center."
+        },
+        {
+          "type": "step",
+          "text": "In the second step, the data center performs outlier filtering on the original data—data with deviations exceeding plus or minus 15% are eliminated and alarmed—at the same time, unit conversion and time zone alignment are completed, and a standardized JSON data package is generated."
+        },
+        {
+          "type": "step",
+          "text": "In the third step, the data packet enters the Trusted Execution Environment (TEE) based on Intel SGX. The TEE internally generates a timing hash (SHA-256) and signs it with the device private key to generate an unforgeable data certificate."
+        },
+        {
+          "type": "step",
+          "text": "In the fourth step, the original data package is uploaded to IPFS to obtain the content hash (CID), and is backed up to the project's private storage."
+        },
+        {
+          "type": "step",
+          "text": "In the fifth step, the Chainlink external adapter node (3 independent nodes) reads the TEE signature data, performs off-chain aggregation to obtain the median, and forms an Oracle report."
+        },
+        {
+          "type": "step",
+          "text": "In the sixth step, the Oracle contract writes the aggregation results and IPFS-CID hash to the BSC chain as the data base for subsequent research modules."
+        },
+        {
+          "type": "step",
+          "text": "In the seventh step, regulatory agencies and third-party audit agencies can query the original data with CID through the open API and independently compare and verify it with the records on the chain."
+        },
+        {
+          "type": "figure",
+          "src": "/whitepaper/iot-pipeline.webp",
+          "title": "IoT data seven-step uploading process",
+          "caption": "From smart meters, SCADA cleaning, TEE signatures, IPFS storage, Oracle aggregation to BSC certification and auditing APIs.",
+          "alt": "IoT data seven-step uploading process"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "technology-05",
+          "text": "Manufacturing systems integrated with blockchain"
+        },
+        {
+          "type": "paragraph",
+          "text": "The project uses a domestic MES system, interfaces with the AVIC MES platform API, and integrates with the blockchain application layer through a standardized Webhook event interface. Key integration points include: manufacturing milestone Oracle updates are triggered when production work orders are completed; part carbon DNA records are generated when quality inspection results are uploaded, and the aircraft-level carbon ledger is updated; material consumption records update the supply chain carbon footprint. The entire integration adopts an event-driven asynchronous architecture. The MES system does not need to wait for blockchain confirmation immediately, avoiding interruption of the manufacturing process due to congestion on the chain. This design allows the blockchain to become the \"value recording layer\" of the manufacturing process rather than a \"process blocking point\", which is a key engineering choice for the implementation of industrial scenarios."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "technology-06",
+          "text": "Molecular-scale carbon DNA protocol for aircraft manufacturing"
+        },
+        {
+          "type": "paragraph",
+          "text": "We assign each critical structural part of each aircraft - titanium fasteners, carbon fiber skins, engine pylons, etc. - a unique on-chain \"carbon DNA\" identification number, based on deterministic DID generation of the part's serial number. Carbon DNA records the carbon emission contribution of parts in the entire process from raw material smelting, forming processing to final assembly and installation, forming a part-level unforgeable carbon ledger. Future aircraft buyers or regulators can scan the QR code of any part to instantly obtain the complete carbon history of the part, directly generate EU CBAM compliance declaration data, and provide high-end ESG purchasing customers with a quantifiable green premium basis. This protocol provides critical underlying data capabilities for CARB research modules."
+        }
+      ]
+    },
+    {
+      "id": "naec",
+      "title": "NAEC Token Economics and Ecological Planning",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "naec-01",
+          "text": "Ecological Overview"
+        },
+        {
+          "type": "paragraph",
+          "text": "The digital asset ecology of SkyHorizon Initiative is centered on the initial token NAEC, and the four major research modules of PWR, COMP, CARB, and ORDR are extended in the future. In the first phase, participants hold NAEC, which anchors the governance rights and value aggregation rights of the entire ecosystem, while the four major research modules are forward value options based on SkyHorizon Initiative’s real industrial assets. We hope that participants can clearly understand: What you get in the first phase is a governance entrance with real manufacturing business endorsement and a clear deflation path, rather than a bunch of immature functional promises."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "naec-02",
+          "text": "NAEC Governance Token"
+        },
+        {
+          "type": "paragraph",
+          "text": "NAEC (New Aero Energy Coin) is the only token issued in the first phase of SkyHorizon Initiative. It is issued on the BSC main network. The total number of issuances at creation is 1 billion and will never be issued again. It will gradually deflate to a final supply of 210 million through a systematic destruction mechanism in at least 10 years. NAEC holders enjoy three core rights and interests: suggestive governance voting, ecological value dividend expectations, and priority participation in follow-up research modules. The value of NAEC comes from the real business of the entire ecosystem: the agreed proportion of the real business income of the project will be used to repurchase and destroy NAEC, providing long-term support for the token price."
+        },
+        {
+          "type": "paragraph",
+          "text": "The token economic model predicts that NAEC will follow an exponential decay deflation curve, deflating from the creation of 1 billion coins to 210 million coins in 10 years, and a total of 790 million coins will be permanently destroyed, accounting for 79% of the total supply. Deflation is not linear, but naturally decays as the circulation decreases - in the first three years of the business ramp-up period, an average of about 110 to 150 million coins are destroyed annually, in the mid-term business scale-up period, an average of about 0.7 to 90 million coins are burned annually, and in the later period, when the final state is approaching, an average of about 0.35 to 50 million coins are destroyed. By the end of the third year, the remaining supply of NAEC was approximately 626 million, and the pledge lock-up rate was approximately 22%, providing strong support for the token price."
+        },
+        {
+          "type": "figure",
+          "src": "/whitepaper/naec-burn-path.webp",
+          "title": "NAEC’s ten-year deflation and business buyback and destruction path",
+          "caption": "It is planned to gradually deflate the genesis supply from 1 billion coins to 210 million coins, and the repurchase and destruction will be supported by real business income.",
+          "alt": "NAEC’s ten-year deflation and business buyback and destruction path"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "naec-03",
+          "text": "Token distribution mechanism"
+        },
+        {
+          "type": "paragraph",
+          "text": "The total issued amount of NAEC is 1 billion, which is generated once and distributed according to the following proportions, and will never be issued again. The distribution plan deliberately deletes the public DEX market-making commitment in the first phase, and transfers the relevant shares to the ecological reserve. The timing of activation will be decided by community governance after the ecological verification stage, as shown in the table below."
+        },
+        {
+          "type": "table",
+          "caption": "NAEC Token Distribution",
+          "headers": [
+            "Assign object",
+            "Proportion",
+            "Quantity (100 million pieces)",
+            "Instructions for use"
+          ],
+          "rows": [
+            [
+              "Community contributor incentives",
+              "40%",
+              "4.00",
+              "Contains staking incentives and community member rewards, released in stages"
+            ],
+            [
+              "Ecological Cooperation Fund",
+              "20%",
+              "2.00",
+              "Reserved for strategic partner introduction and ecological expansion"
+            ],
+            [
+              "Core project team",
+              "10%",
+              "1.00",
+              "Released linearly over 3 years, tied to the long-term development of the project"
+            ],
+            [
+              "initial public subscription",
+              "20%",
+              "2.00",
+              "In the first subscription stage, you can subscribe through the project DApp on the chain."
+            ],
+            [
+              "Ecological reserves and liquidity",
+              "10%",
+              "1.00",
+              "After ecological verification, community governance will decide the timing of activation."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "naec-04",
+          "text": "NAEC issuance and deflation mechanism"
+        },
+        {
+          "type": "paragraph",
+          "text": "NAEC is issued for creation. A total of 1 billion pieces are generated at one time and released according to the allocation table. There will never be any more issuance, and the supply will only decrease but not increase. The token issuance of the four major research modules all follows the principle of \"real asset-driven casting\" and is only generated based on the confirmation or output of the anchored physical assets after the module is implemented:"
+        },
+        {
+          "type": "paragraph",
+          "text": "PWR is minted according to the amount of green electricity generated and destroyed when consumed."
+        },
+        {
+          "type": "paragraph",
+          "text": "COMP is minted according to the computing power capacity and has an annual upper limit."
+        },
+        {
+          "type": "paragraph",
+          "text": "CARB is minted at Certified Emission Reductions and destroyed when carbon is offset,"
+        },
+        {
+          "type": "paragraph",
+          "text": "ORDR is issued under an aircraft sales contract."
+        },
+        {
+          "type": "paragraph",
+          "text": "These mechanisms exist in a research form in the first phase and will not officially take effect until the module is launched."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "naec-05",
+          "text": "Token Burns and the 10-Year Path of Deflation"
+        },
+        {
+          "type": "paragraph",
+          "text": "NAEC’s deflation goal is: from the creation of 1 billion coins to systematic destruction for at least 10 years, it will gradually converge to the final supply of 210 million coins, and a total of 790 million coins will be permanently destroyed."
+        },
+        {
+          "type": "paragraph",
+          "text": "We have designed five destruction engines to ensure that the deflation goal is achievable, verifiable, and irreversible. In the first phase, Engine 1 and Engine 2 are the main driving forces, and the other engines will be started one after another as the research modules are gradually implemented."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "naec-06",
+          "text": "Five engines of destruction"
+        },
+        {
+          "type": "paragraph",
+          "text": "Engine 1, on-chain transaction fee destruction (main engine, contributes about 50% of the destruction amount). 50% of NAEC related transaction fees within the ecosystem will be automatically destroyed NAEC. As the ecological activity increases, the amount of transaction destruction increases, forming a positive feedback that \"the more prosperous the ecology is, the more accelerated deflation will be.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Engine 2: Net business income is repurchased and destroyed (contribution is about 35%). The agreed proportion of net income from the real business of the project (manufacturing and sales, electricity, computing power, carbon credits, etc.) is repurchased and destroyed on a quarterly basis. NAEC is repurchased and executed through the time-weighted average price (TWAP) on the chain. The results and transaction hash are publicly available. This is the core support for NAEC’s long-term value."
+        },
+        {
+          "type": "paragraph",
+          "text": "Engine three, ORDR issuance and milestone destruction (effective after the research module is launched, expected contribution is about 8%). After the ORDR module is launched, 10,000 NAEC will be destroyed for every main ORDR NFT issued, and an additional 5,000 NAEC will be destroyed when the aircraft delivery milestone is reached."
+        },
+        {
+          "type": "paragraph",
+          "text": "Engine four, CARB carbon offset destruction (effective after the research module is launched, expected contribution is about 5%). After the CARB module is implemented, 100 NAEC per ton of carbon offsets will be burned, and an additional 50 NAEC per ton will be burned when creating carbon tax credits."
+        },
+        {
+          "type": "paragraph",
+          "text": "Engine five, governance penalty destruction (contribution about 2%). The pledges of malicious proposals will be destroyed, and the forfeited tokens of violating nodes will be destroyed. Although this engine is small in scale, it strengthens the seriousness of governance and the scarcity of tokens."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "naec-07",
+          "text": "Ten-year deflation path"
+        },
+        {
+          "type": "paragraph",
+          "text": "The supply of NAEC follows an exponential decay curve, from the creation of 1 billion coins to 210 million coins after 10 years of deflation. The annual supply and destruction amount are as shown in the table below. The destruction amount will naturally decay as the circulation decreases, ensuring that the deflation process is smooth and controllable."
+        },
+        {
+          "type": "table",
+          "caption": "NAEC ten-year deflation path",
+          "headers": [
+            "annual",
+            "Supply at the beginning of the year (100 million pieces)",
+            "Annual destruction amount (100 million pieces)",
+            "Year-end supply (100 million coins)",
+            "Cumulative destruction ratio"
+          ],
+          "rows": [
+            [
+              "Year 1",
+              "10.00",
+              "1.45",
+              "8.55",
+              "14.5%"
+            ],
+            [
+              "Year 2",
+              "8.55",
+              "1.24",
+              "7.32",
+              "26.8%"
+            ],
+            [
+              "Year 3",
+              "7.32",
+              "1.06",
+              "6.26",
+              "37.4%"
+            ],
+            [
+              "4th year",
+              "6.26",
+              "0.91",
+              "5.36",
+              "46.5%"
+            ],
+            [
+              "Year 5",
+              "5.36",
+              "0.77",
+              "4.58",
+              "54.2%"
+            ],
+            [
+              "Year 6",
+              "4.58",
+              "0.66",
+              "3.92",
+              "60.8%"
+            ],
+            [
+              "Year 7",
+              "3.92",
+              "0.57",
+              "3.35",
+              "66.5%"
+            ],
+            [
+              "Year 8",
+              "3.35",
+              "0.49",
+              "2.87",
+              "71.3%"
+            ],
+            [
+              "Year 9",
+              "2.87",
+              "0.41",
+              "2.46",
+              "75.4%"
+            ],
+            [
+              "Year 10",
+              "2.46",
+              "0.36",
+              "2.10",
+              "79.0%"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In terms of deflation governance guarantees, the annual deflation target is written into the smart contract, and the community audits the destruction execution status every quarter and announces it to all holders. If the actual burning is lower than the target curve, the community can propose to increase the business repurchase ratio through advisory voting to accelerate deflation; if the actual burning is higher than the target curve, the community can propose to reduce the fee burning ratio to prevent excessive deflation from damaging ecological liquidity. The final adjustment is prudently implemented by the core team in conjunction with community suggestions to ensure that deflation always advances along the target curve, neither lagging nor advancing aggressively."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "naec-08",
+          "text": "Detailed description of the four follow-up research modules"
+        },
+        {
+          "type": "paragraph",
+          "text": "The four major research modules are the core carrier of SkyHorizon Initiative's forward value, each of which corresponds to a type of real and verifiable physical assets. They exist in the form of research in the first phase, and will be officially launched only when the technical infrastructure and regulatory conditions are mature and confirmed by the community governance process."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "naec-09",
+          "text": "PWR · Green Power Asset Research Module"
+        },
+        {
+          "type": "paragraph",
+          "text": "PWR strictly follows the anchoring relationship of \"1 PWR = 1 degree of green power production right\". The minting of PWR is completely driven by verifiable green power generation data on the chain: IoT sensors instantly collect the power generation data of photovoltaic inverters and wind power PPA, and write it to the BSC chain after TEE signature and Oracle aggregation. One PWR is minted for every 1 kilowatt hour of power generation. By the M36 target, we plan to have 50MW solar photovoltaic installed capacity, 20MW wind power PPA agreement power, 5MW hydrogen energy storage system and 30MWh lithium battery energy storage system. These dispersed new energy power generation assets will be aggregated into on-chain virtual power plants. The module is expected to be launched as a pilot after the first phase of ecological verification is completed, and the implementation pace will be subject to the announcement at that time."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "naec-10",
+          "text": "COMP · Computing Power Asset Research Module"
+        },
+        {
+          "type": "paragraph",
+          "text": "COMP anchors the right to use GPU, ASIC, and FPGA computing power. We deploy multiple types of computing power nodes in the manufacturing base, which not only serve internal needs such as aircraft CFD simulation design and AI visual quality inspection, but also provide computing power services to the outside world. The target node scale to M36 includes 500 NVIDIA H100/H200 GPU nodes, 200 A100 nodes, 300 ASIC mining machines, 50 FPGA nodes and 100 edge computing nodes. The COMP module will explore the standardized tokenization path for computing power usage rights. It is currently in the research stage, and the pace of implementation depends on the construction progress of computing power infrastructure and the verification of market demand."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "naec-11",
+          "text": "CARB · Carbon Asset Research Module"
+        },
+        {
+          "type": "paragraph",
+          "text": "CARB anchors one ton of third-party verified CO2 emission reductions and strictly follows the Verra VCS v4.5 and Gold Standard GS4GGs methodologies. The minting process is divided into three steps: data collection, quarterly verification, and token minting. Each carbon credit can withstand independent audit. With Verra VCS certification, the project is expected to generate approximately 40,000 carbon credits each year. The CARB module is currently in the research stage and will be launched after the carbon footprint tracking system is completed and verified by a third party."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "naec-12",
+          "text": "ORDR · Aircraft order revenue rights research module"
+        },
+        {
+          "type": "paragraph",
+          "text": "ORDR anchors the income rights of aircraft sales contracts and is the most imaginative module of SkyHorizon Initiative in the future. We plan to tokenize future accounts receivable of aircraft sales contracts into RWA tokens. Each contract corresponds to a main ORDR NFT, which can be fragmented into sub-tokens, allowing global investors to participate in the revenue sharing of real aircraft manufacturing projects with a low threshold. It should be emphasized that ORDR is not issued in the first phase, nor is it used as a subscription asset in the first phase. Its launch path is: after the technology and compliance conditions mature, it will be directly subscribed on the chain through the project DApp, and then it will be listed and circulated on global compliance exchanges at a later stage. The official launch of this module will be subject to further announcement at that time."
+        },
+        {
+          "type": "figure",
+          "src": "/whitepaper/asset-loop.webp",
+          "title": "Digital asset ecological closed loop",
+          "caption": "Green electricity, computing power, carbon assets, order income rights and governance portals together form a verifiable value cycle.",
+          "alt": "Digital asset ecological closed loop"
+        }
+      ]
+    },
+    {
+      "id": "carbon",
+      "title": "Carbon Neutrality and Carbon Assets Research Module",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "carbon-01",
+          "text": "Full life cycle carbon footprint tracking"
+        },
+        {
+          "type": "paragraph",
+          "text": "We upgrade carbon asset management from a traditional compliance burden to a core business value center. Through blockchain technology, we transform the carbon emission reduction results of the entire life cycle of aircraft manufacturing into verifiable, tradable, and pledgeable digital assets, realizing an innovative business model of \"aircraft manufacturing is the generation of carbon assets\". This ability is the value base of the CARB research module."
+        },
+        {
+          "type": "paragraph",
+          "text": "Our carbon footprint tracking covers the complete life cycle of an aircraft from raw materials to delivery and test flight. During the raw material procurement stage, the production and transportation emissions of aluminum alloy, carbon fiber, and titanium alloy are recorded through the supplier's EPD environmental product declaration and logistics tracking Oracle. Each batch is calculated upon arrival. A single aircraft emits approximately 85 tons of carbon dioxide equivalent at this stage. During the manufacturing and processing stage, emissions from machine tool electricity consumption, VOC spraying, and air-conditioning refrigerant are collected in real time every 5 minutes by the factory's smart meters and gas sensors (TVOC monitoring). Each machine is approximately 120 tons. The fuel consumption of the engine test bench during the parts testing phase is recorded by flow meters, combustion analyzers and exhaust gas monitoring. Each unit is about 30 tons. During the final assembly stage of the complete machine, the comprehensive energy consumption of the AGV transportation and assembly lines in the factory is recorded for each shift through the AGV system API and energy consumption monitoring system. A single unit is approximately 25 tons. The test flight fuel consumption during the delivery test flight stage (electric models use electricity for charging) is recorded by the flight data recorder, which is about 15 tons per aircraft."
+        },
+        {
+          "type": "paragraph",
+          "text": "The most critical emission reduction comes from the new energy power deduction link. The emission reductions achieved by replacing fossil energy with photovoltaics and wind power are accumulated instantly by multiplying the IoT power generation by the NEPRA grid emission factor (0.478 kilograms of carbon dioxide equivalent per kilowatt-hour). The green electricity deduction contribution of a single aircraft is approximately minus 180 tons. Combining all stages, under all-green electricity manufacturing conditions, the net carbon emissions during the manufacturing stage of each NEAM-E19 electric aircraft are about 95 tons of carbon dioxide equivalent, compared with about 275 tons for traditional grid manufacturing - this is a 65% carbon emission reduction result."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "carbon-02",
+          "text": "Three-step verification of carbon credit generation"
+        },
+        {
+          "type": "paragraph",
+          "text": "The carbon credit casting of the CARB research module will strictly follow the three-step standardized process of \"data collection - quarterly verification - token casting\" to ensure that each carbon credit can withstand independent audits. In the first step, the IoT sensor network collects all carbon source data in real time, once every 5 minutes. The data is signed by TEE and uploaded to the chain to store the hash value. IPFS stores the original data for independent access by the audit agency. In the second step, SGS or Bureau Veritas (choose one of the two for cross-verification) remotely accesses the on-chain certificate data and IPFS original files every quarter, checks the actual emission reduction calculation, issues a verification statement, uploads the verification report PDF to IPFS, and uploads the hash to the chain to complete dual certificate storage. In the third step, the casting contract reads the hash of the verification report on the chain, verifies the validity of the signature, and mints it at a ratio of 1 ton equal to 1 coin."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "carbon-03",
+          "text": "International carbon market access path"
+        },
+        {
+          "type": "paragraph",
+          "text": "We have planned five access paths to the international carbon market for the CARB module, which will be promoted in stages according to priority, and will be gradually implemented after the official launch of the research module. The highest priority Toucan Protocol basic carbon pool and Verra Registry registration will be completed first; it will then be connected to the Gold Standard market to obtain SDG common revenue bonus; in the mid-term, it will be connected to the OIC Islamic countries carbon market and the Pakistan NCCP voluntary carbon market. The advancement rhythm of these paths is consistent with the overall implementation plan of the CARB module."
+        }
+      ]
+    },
+    {
+      "id": "energy-compute",
+      "title": "Energy and computing power collaborative research module",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "energy-compute-01",
+          "text": "Collaborative closed-loop business logic"
+        },
+        {
+          "type": "paragraph",
+          "text": "Energy-computing power collaborative closed loop is one of the most imaginative future directions of SkyHorizon Initiative. While meeting the electricity needs of aircraft manufacturing, we can intelligently transform redundant green power into computing service revenue, forming a unique competitive advantage of \"self-subsidizing manufacturing costs.\" This closed loop gives green power assets an additional high-value-added outlet besides “selling to the grid”—converting them into computing services. The two research modules PWR and COMP are the tokenized carriers of this closed loop, and they will be gradually launched after the first phase of ecological verification."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "energy-compute-02",
+          "text": "On-chain implementation of virtual power plant VPP"
+        },
+        {
+          "type": "paragraph",
+          "text": "We plan to aggregate all decentralized new energy power generation assets - photovoltaic, wind power PPA, energy storage - into an on-chain virtual power plant to achieve automated dispatch, revenue distribution and grid services through smart contracts. At the asset aggregation layer, more than 500 photovoltaic inverters, 30MWh energy storage systems and wind power PPA power are aggregated to the data center through SCADA, and then written to the BSC chain through Oracle. The scheduling priority follows the principle of \"manufacturing electricity first, computing power nodes second, and power grid sales surplus\". In terms of grid interaction, we applied for NEPRA VPP frequency regulation service qualifications and participated in day-ahead and real-time power market bidding. This capability provides a solid physics foundation for the PWR research module."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "energy-compute-03",
+          "text": "Four value circulation paths"
+        },
+        {
+          "type": "paragraph",
+          "text": "The energy-computing power collaborative closed loop contains four intertwined value circulation paths. Path A is the electricity value flow: new energy power generation mints PWR tokens, and the electricity is liquidated in the trading market or earned through VPP. Path B is the computing power value stream: green electricity drives the operation of GPU and ASIC nodes, and COMP tokens represent the right to use computing power. Path C is the carbon value stream: Green electricity replaces fossil energy to mint CARB tokens and realize them in the international carbon market. Path D is the manufacturing value stream: computing power supports aircraft CFD simulation design, improving manufacturing efficiency, and more aircraft deliveries bring more orders, ultimately promoting the growth of NAEC's ecological value. These four paths will form a complete value closed loop after the research module is implemented, and NAEC serves as the governance entrance throughout."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "energy-compute-04",
+          "text": "The financial future of collaborative closed-loop"
+        },
+        {
+          "type": "paragraph",
+          "text": "Based on the above-mentioned synergy mechanism, the energy and computing power business is expected to contribute considerable incremental revenue in the long term of the project. These proceeds will be repurchased and destroyed in accordance with the agreed ratio, forming a positive cycle of \"real business growth - implementation of research modules - NAEC deflation acceleration\". It should be noted that these data are long-term planning goals, and their realization is highly dependent on the implementation progress and market conditions of the four major research modules, and does not constitute a commitment to short-term returns."
+        }
+      ]
+    },
+    {
+      "id": "ecosystem",
+      "title": "Ecological Cooperation Plan",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "ecosystem-01",
+          "text": "Manufacturing and technology partners"
+        },
+        {
+          "type": "paragraph",
+          "text": "We will establish technology transfer and production capacity cooperation with aviation manufacturing companies such as AVIC and COMAC, and enjoy the legal protection of the Bilateral Investment Protection Agreement (BIT) under the CPEC framework. By connecting with the API of the AVIC MES platform, our manufacturing execution system can directly connect to the mature aviation manufacturing process database, significantly shortening the production line ramp-up cycle. We will also collaborate with financial institutions to develop supply chain financial services such as green credit and financial leasing, and build a digital operation and maintenance platform that includes intelligent monitoring systems, battery health assessment algorithms, and predictive maintenance mechanisms to form an ecological closed loop of aviation manufacturing services with unified technical standards and efficient resource allocation."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "ecosystem-02",
+          "text": "Blockchain Infrastructure Partner"
+        },
+        {
+          "type": "paragraph",
+          "text": "We have established technical cooperation with core blockchain infrastructure parties such as BNB Chain Foundation and Chainlink to ensure the stability and security of the BSC single-chain architecture. The Chainlink oracle network builds a hybrid smart contract system for us to ensure that IoT data such as renewable energy power generation and energy storage equipment operating status can achieve trustworthy verification on the chain. We integrate with distributed storage protocols such as IPFS and Arweave to achieve permanent storage of key audit files and original data. These infrastructure partners provide a solid technical base for SkyHorizon Initiative's fixed version contracts and on-chain certificate storage."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "ecosystem-03",
+          "text": "Carbon trading ecological co-construction"
+        },
+        {
+          "type": "paragraph",
+          "text": "We have established data exchange bridges with international certified emission reduction organizations such as Verra and Gold Standard, and planned carbon credit encapsulation protocols for CARB research modules. An enterprise-level carbon account system is built through DID, which supports users to pledge carbon points to participate in ecological incentives and realize the two-way exchange of environmental rights and financial instruments on the chain. We are also cooperating with Toucan Protocol to plan the liquidity of the carbon pool on the chain, and connecting with the Shenzhen Carbon Emissions Exchange and the European Energy Exchange (EEX) to the global carbon trading market, laying the foundation for the long-term implementation of the CARB module."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "ecosystem-04",
+          "text": "Computing power and AI ecological cooperation"
+        },
+        {
+          "type": "paragraph",
+          "text": "We work with GPU suppliers, AI model developers, and scientific research institutions to build a computing power service ecosystem and plan a standardized transaction path for computing power usage rights for COMP research modules. External computing power leasing targets three major scenarios: AI inference, large model training outsourcing, and cooperation with scientific research institutions. We plan to set up a developer support fund to encourage third parties to build derivative applications such as computing power scheduling optimization and ZK proof generation acceleration based on COMP, so as to cultivate an ecosystem for the long-term implementation of research modules."
+        }
+      ]
+    },
+    {
+      "id": "governance",
+      "title": "community governance",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "governance-01",
+          "text": "Governance Positioning: Suggestive Voting and Result Display"
+        },
+        {
+          "type": "paragraph",
+          "text": "SkyHorizon Initiative's community governance adopts a \"suggestive voting + result display\" model rather than fully automated on-chain execution. We deliberately do not allow governance voting to directly trigger the automatic execution of smart contracts. The reason is: in the first phase, the ecosystem is still in its early stages. Major decisions require sufficient professional argumentation and prudent judgment. Fully automated governance is easily swayed by short-term emotions or malicious manipulation. Therefore, the results of the community voting will serve as an important reference for the decision-making of the project team. The core team will carefully implement it based on professional opinions and compliance requirements, and the implementation results will be publicly announced to the entire community. This model not only retains the community’s sense of participation and voice, but also maintains the bottom line of professionalism and robustness in decision-making."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "governance-02",
+          "text": "right to propose"
+        },
+        {
+          "type": "paragraph",
+          "text": "Community members holding NAEC are eligible to submit ecological improvement proposals. The scope of the proposals covers key issues such as revenue distribution ratio suggestions, cooperation project introduction suggestions, research module launch timing suggestions, and ecological resource allocation strategy suggestions. Proposals must pass preliminary review before entering the voting stage. All valid proposals must include technical feasibility analysis and economic model calculations, and be published on the governance platform after formal review by the community administrator. The proposal is not enforceable, but serves as a vehicle for expressing the collective opinions of the community for decision-making reference by the project team."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "governance-03",
+          "text": "voting mechanism"
+        },
+        {
+          "type": "paragraph",
+          "text": "We adopt a dynamic weighted voting mechanism, where the voting weight is equal to the number of tokens multiplied by the staking length coefficient - tokens pledged for more than 180 days can receive 1.5 times the voting weight to incentivize long-term holders to participate in governance. The voting period is fixed at 7 days. After the voting ends, the results will be publicly displayed on the governance platform, including participation, approval rate and community opinion distribution. The core team will give written implementation opinions or reasons for suspension of each high-vote proposal to ensure that \"every vote has a response.\" This mechanism allows community opinions to truly influence the direction of decision-making, while avoiding irreversible risks caused by automatic execution on the chain."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "governance-04",
+          "text": "Governance treasury"
+        },
+        {
+          "type": "paragraph",
+          "text": "The agreed share of the platform's ecological revenue will be injected into the governance treasury regularly. Community members can make suggestions on the direction of fund use through suggestive voting. Fund use applications are carefully implemented by the core team based on community opinions and compliance review, and treasury usage reports are regularly released to the entire community and are subject to the supervision of all holders. The existence of the governance vault enables the SkyHorizon Initiative ecosystem to have the ability to evolve itself - when the community identifies new market opportunities or risks, it can guide the project team to mobilize resources to respond through suggestive voting, and the final execution of the decision is always subject to dual checks of professionalism and compliance."
+        }
+      ]
+    },
+    {
+      "id": "roadmap",
+      "title": "Project Roadmap",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "roadmap-01",
+          "text": "Four-phase master plan"
+        },
+        {
+          "type": "paragraph",
+          "text": "SkyHorizon Initiative adopts a prudent four-stage advancement path. Each stage has clear goals and boundaries, and will never blindly expand when conditions are not mature. These four stages are: issuance preparation, first subscription, ecological verification, and condition expansion."
+        },
+        {
+          "type": "paragraph",
+          "text": "The first phase is the issuance preparation phase. The core is to complete the underlying security and compliance construction, including the development of BSC fixed version smart contracts and three rounds of audits, formal verification, compliance application and SECP sandbox qualifications, NAEC genesis issuance, and technical preparations for project DApp and wallet docking. This stage will not be sold to the public, but will only lay a solid foundation for safety and compliance for the first subscription."
+        },
+        {
+          "type": "paragraph",
+          "text": "The second stage is the initial subscription stage, the core of which is NAEC’s first public subscription. Participants subscribe directly on the chain through the project DApp, which supports USDT and BNB payments, and the tokens are immediately received after subscription. This stage focuses on the cold start of the community and the construction of early participants. It does not commit to public DEX launch and liquidity market making, allowing NAEC to complete the first step of value discovery in a controlled environment."
+        },
+        {
+          "type": "paragraph",
+          "text": "The third stage is the ecological verification stage, the core of which is the actual operation verification of NAEC governance and deflation mechanism. Suggestive voting governance is online, the business repurchase and destruction mechanism is launched, and the four major research modules (PWR, COMP, CARB, ORDR) enter R&D and pilot. This stage is a true test of the entire economic model. Only when the core mechanism is verified to be effective will the project be qualified for further expansion."
+        },
+        {
+          "type": "paragraph",
+          "text": "The fourth stage is the condition expansion stage. The core is to gradually release the value of the research module after the aforementioned conditions mature. PWR, COMP, CARB, and ORDR will be implemented one after another after the technical and compliance conditions mature and are confirmed by the community governance process. ORDR will be directly subscribed on the chain through the project DApp and will be listed on global compliance exchanges at a later stage. This phase is open and its pace is determined by both actual conditions and community consensus."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "roadmap-02",
+          "text": "key milestones"
+        },
+        {
+          "type": "paragraph",
+          "text": "We set key milestones corresponding to each stage. Core deliverables in the release preparation phase include:"
+        },
+        {
+          "type": "paragraph",
+          "text": "BSC fixed version smart contract deployment and audit passed (zero High/Critical vulnerabilities), Certora formal verification completed, SECP sandbox approval letter and compliance legal opinion, NAEC genesis issuance, project DApp and mainstream wallets (BSC compatible wallets such as MetaMask, Trust Wallet, etc.) completed."
+        },
+        {
+          "type": "paragraph",
+          "text": "The core delivery of the first subscription phase includes: the opening of the project DApp subscription channel, the integration of USDT and BNB payment, the verification of the instant subscription mechanism, and the establishment of the first batch of community participants."
+        },
+        {
+          "type": "paragraph",
+          "text": "The core delivery of the ecological verification phase includes: the launch of suggestive voting governance, the execution and public announcement of the first business buyback and destruction, and the technical prototypes and pilots of the four major research modules."
+        },
+        {
+          "type": "paragraph",
+          "text": "The core delivery of the conditional expansion stage includes: the successive implementation of research modules, the subscription of ORDR through the DApp chain, and the listing of compliant exchanges when conditions are mature."
+        },
+        {
+          "type": "paragraph",
+          "text": "We don't skip security audits, compliance approvals, or mechanism verification just to meet deadlines. If the conditions at a certain stage are not met, we will take the initiative to postpone it until the conditions are mature. This \"condition-driven\" rather than \"time-driven\" promotion method is our most solemn commitment to participants."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "roadmap-03",
+          "text": "Team resource planning"
+        },
+        {
+          "type": "paragraph",
+          "text": "The team size gradually expands through the four stages, starting from the core technical team in the release preparation stage to forming a complete technology, compliance, product and community matrix in the conditional expansion stage. The blockchain and smart contract team focuses on the security and stability of the BSC fixed version contract; the back-end infrastructure team ensures the reliable operation of DApps and data services; the industrial IoT and manufacturing digitalization team promotes the uploading of physical asset data to the chain; the financial compliance and legal team ensures that every step is in compliance with local regulations; the product and community team is responsible for participant experience and community building."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "roadmap-04",
+          "text": "phased budget"
+        },
+        {
+          "type": "paragraph",
+          "text": "Budget allocation follows the principle of \"security and compliance first\". Contract audits and compliance applications in the issuance preparation stage account for the highest proportion, followed by DApp development and payment integration in the first subscription stage, followed by mechanism operation and research module development in the ecological verification stage, and module implementation and market expansion in the conditional expansion stage as long-term investments. The specific budget will be dynamically adjusted based on the actual progress of each stage, and will be disclosed to the community through governance reports."
+        }
+      ]
+    },
+    {
+      "id": "compliance",
+      "title": "Compliance framework design",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "compliance-01",
+          "text": "Overview of legal structure"
+        },
+        {
+          "type": "paragraph",
+          "text": "We have established a three-place legal structure of the BVI token issuance entity, a Pakistani manufacturing company, and a Hong Kong operating company to achieve a clear separation of asset isolation, entity operations, and profit collection."
+        },
+        {
+          "type": "paragraph",
+          "text": "As the issuer of tokens and the transferee of accounts receivable, the BVI entity (SkyHorizon Aviation Limited) relies on the mature offshore legal system and VASP regulatory framework of the British Virgin Islands to achieve true asset sales isolation, so that investors’ on-chain rights and interests are not damaged by the operating risks of Pakistani manufacturing entities;"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pakistan Manufacturing Company (NEAM Manufacturing Pvt. Ltd.) is responsible for aircraft manufacturing operations and sales contract signing, is regulated by SECP Company Law and PCAA, and implements CPEC Special Economic Zone tax dividends;"
+        },
+        {
+          "type": "paragraph",
+          "text": "As the overall project operation, international settlement and profit collection hub, the Hong Kong operating company (SkyHorizon Operations HK Ltd.) takes advantage of Hong Kong's simple tax system (profits tax 16.5%), no foreign exchange controls and status as an international financial center to coordinate the compliant allocation of funds between BVI issuers and Pakistani manufacturing companies."
+        },
+        {
+          "type": "paragraph",
+          "text": "The funds follow the closed-loop flow of \"investor - BVI entity (token financing) - Hong Kong operating company (fund allocation) - Pakistan manufacturing company (manufacturing investment) - aircraft sales receipts - Hong Kong operating company (profit collection) - BVI entity (token dividend) - investor\", and every link is witnessed by independent law firms and audit institutions. This structure ensures that no matter what political or regulatory fluctuations occur in Pakistan, investors’ interests in on-chain assets are independently protected by BVI offshore legal entities."
+        },
+        {
+          "type": "figure",
+          "src": "/whitepaper/legal-structure.webp",
+          "title": "Legal structure and asset transfer among the three places",
+          "caption": "The BVI issuing entity, the Pakistani manufacturing layer and the Hong Kong operation layer divide their labor, and connect the assets on the chain with the compliance market through contractual relationships.",
+          "alt": "Legal structure and asset transfer among the three places"
+        }
+      ]
+    },
+    {
+      "id": "risk",
+      "title": "Risk analysis and response",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "risk-01",
+          "text": "Core risks and mitigation measures"
+        },
+        {
+          "type": "paragraph",
+          "text": "We are honest about the various risks faced by the project and design specific mitigation measures for each type of risk. In terms of regulatory policy risks, if SECP suddenly bans the issuance of digital assets or Pakistan implements a comprehensive ban on cryptocurrencies, we will respond by segregating offshore assets of BVI entities, activating Hong Kong's backup operating structure within 48 hours, continuing to communicate with SECP senior management, and applying for sandbox qualifications on the first day. In terms of smart contract security risks, if a major vulnerability is attacked and results in a loss of funds, we will respond through three rounds of independent audits (Trail of Bits, CertiK, PeckShield), Certora formal verification, a $1 million bug bounty, and Nexus Mutual on-chain insurance. Since the contract adopts a fixed version design, it cannot be tampered with once deployed, which mechanically eliminates the risk of \"the project party making malicious modifications to the contract later.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "In terms of FATF compliance risks, if Pakistan returns to the FATF gray list and international counterparties refuse transactions, we will respond through a full set of AML/KYC systems, Chainalysis and Elliptic dual-platform on-chain monitoring, proactive reporting to FMU, and offshore asset isolation protection. In terms of Oracle data manipulation risks, if IoT data is tampered with and false data is uploaded to the chain, we will deal with it through 3-node Oracle consensus, TEE hardware anti-tampering, plus or minus 15% anomaly filtering, and regular random spot checks by third parties. In terms of the risk of foreign exchange control escalation, if SBP comprehensively tightens foreign exchange outflows and causes cross-border token funds to be blocked, we will respond through a three-tiered foreign exchange response plan and asset offshoring. In terms of manufacturing schedule delay risks, if aircraft production delays affect the pace of research module implementation, we will clearly disclose the delay risks in relevant documents and use a \"condition-driven\" advancement method to ensure that the module will only be implemented when conditions are mature."
+        },
+        {
+          "type": "paragraph",
+          "text": "In terms of research module implementation risks, PWR, COMP, CARB, and ORDR are follow-up research modules, and their implementation is uncertain. We manage this risk by clearly marking the nature of our research, making no initial commitments, and confirming launch timing through community governance procedures. Participants should fully understand that the initial holdings are NAEC governance tokens, and the value release of the research module is forward and conditional, and does not constitute any revenue commitment."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "risk-02",
+          "text": "expected business value"
+        },
+        {
+          "type": "paragraph",
+          "text": "The commercial value of SkyHorizon Initiative is based on the real new energy aircraft manufacturing business."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the first phase, NAEC’s value support comes from the repurchase and destruction commitment of the project manufacturing business and the community’s governance participation. With the ecological verification and condition expansion, the four major research modules will gradually release value, forming a positive cycle of \"physical business growth-research module implementation-NAEC deflation acceleration\". It needs to be emphasized that we do not make any commitment to short-term returns, but focus on building a long-term sustainable digital asset ecosystem with real industry backing. Any revenue expectations should be based on the real business progress of the project and community consensus."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "FAQ",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "faq-01",
+          "text": "1. How to participate in NAEC subscription? What kind of wallet do I need to prepare?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Participating in NAEC’s first subscription is easy. You only need to prepare a wallet that is compatible with the BSC chain, such as MetaMask (Little Fox Wallet) or Trust Wallet, and add the BSC Mainnet (BNB Smart Chain) to the wallet. When you are ready, open the SkyHorizon Initiative project DApp, connect your wallet, and enter the subscription page. The entire process does not require registering an account or submitting complex information (except for basic KYC). The wallet is your identity and asset portal. If you are not familiar with wallet operations, the DApp provides detailed novice guidance to teach you step by step."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "faq-02",
+          "text": "2. What payment methods are supported? Can I subscribe with USDT or BNB?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Yes. NAEC’s first subscription supports two payment methods, USDT and BNB, both of which are completed on the BSC main network. You only need to ensure that you have enough USDT or BNB in ​​your wallet (and a small amount of BNB as on-chain handling fees, which can be subsidized by the project team), select the payment method on the DApp subscription page, enter the subscription amount, and confirm the transaction. The subscription price and exchange rate will be displayed instantly on the subscription page, making them open and transparent."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "faq-03",
+          "text": "3. When will the tokens arrive after subscription?"
+        },
+        {
+          "type": "paragraph",
+          "text": "NAEC adopts an instant payment mechanism. When you complete and confirm the subscription transaction in the DApp, the smart contract will immediately send the corresponding NAEC to your wallet address, which can usually be seen in the wallet within a few seconds. The entire process is completely automated on the chain, with no manual review, no waiting, and no delays or freezes. You can check your subscription transaction records and token arrival status at any time on the BSC blockchain browser (BscScan), and everything is public and verifiable."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "faq-04",
+          "text": "4. Will NAEC be listed on the exchange? When can I trade?"
+        },
+        {
+          "type": "paragraph",
+          "text": "In the first phase, we expect to launch the world’s top 10 CEXs in 6 to 9 months, including at least one leading trading platform. The specific launch time will depend on project progress, compliance review and exchange schedule. The team will promptly synchronize the latest developments through official channels. Before its official launch, NAEC can only be subscribed through the official DApp. Please be sure to participate through the link published on the official website and beware of phishing websites and fake trading pairs."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "faq-05",
+          "text": "5. Can PWR, COMP, CARB and ORDR be purchased now?"
+        },
+        {
+          "type": "paragraph",
+          "text": "No. PWR, COMP, CARB, and ORDR are the four major follow-up research modules. Only NAEC governance tokens are issued in this issue. These four modules have completed technical solution design and compliance path demonstration, but will not be issued in the first phase, nor will they be used as subscription assets in the first phase. Only when the technical infrastructure and regulatory conditions corresponding to the module are mature and confirmed by the community governance process will it be gradually launched. Among them, ORDR will be directly subscribed on the chain through the project DApp, and will be listed on global compliance exchanges at a later stage. As an NAEC holder, you will receive priority access to these research modules when they launch."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "faq-06",
+          "text": "6. What are the risks of participating? How should I view these risks?"
+        },
+        {
+          "type": "paragraph",
+          "text": "We must be honest about the risks."
+        },
+        {
+          "type": "listItem",
+          "text": "First, regulatory policy risks: regulatory policies for digital assets in various jurisdictions may change, which may affect the issuance and circulation of tokens."
+        },
+        {
+          "type": "listItem",
+          "text": "Second, project execution risks: New energy aircraft manufacturing is a complex physical industry with multiple uncertainties such as schedule, cost, and market."
+        },
+        {
+          "type": "paragraph",
+          "text": "Please be sure to only participate with funds that you can afford to lose, and fully understand the project and seek professional advice before participating. What we promise is transparency, prudence and real industry endorsement, not a guarantee of income."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "faq-07",
+          "text": "7. How does the project protect the safety of my assets?"
+        },
+        {
+          "type": "paragraph",
+          "text": "We ensure the security of participants’ assets from two levels: legal structure and technical structure. At the legal level, the BVI issuer realizes real sale isolation, the Hong Kong operating company coordinates the allocation of funds, the assets are not damaged by the operating risks of the Pakistani manufacturing company, and the rights and interests of commercial contracts are protected through arbitration by the Hong Kong International Arbitration Center (HKIAC). At the technical level, all core contracts adopt a fixed version design and cannot be tampered with or upgraded once deployed, which mechanically eliminates the possibility of \"late modification of the contract by the project team to do evil\"; the contract must pass three rounds of independent audits of Trail of Bits, CertiK, and PeckShield and formal verification by Certora before going online; Gnosis Safe 4-of-7 threshold multi-signature is used for fund control; it is equipped with a USD 1 million bug bounty and Nexus Mutual on-chain insurance. Your tokens are always in your own wallet, and you control the private key, which the project cannot touch."
+        }
+      ]
+    },
+    {
+      "id": "patents",
+      "title": "Appendix: Six core patent innovations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This project focuses on the real value closed loop of \"physical industry + Web3\" and lays out six core patent innovations, covering the six major directions of energy management, financial derivatives, data traceability, data integrity, encrypted asset compliance and sovereign credit digitization. These innovations provide a technical moat for the long-term implementation of the four major research modules."
+        },
+        {
+          "type": "listItem",
+          "text": "One, Green Power Self-certified Burning Mechanism (GPAPB), classification number G06Q50/06 energy management blockchain. Green electricity consumption triggers three-step atomic operations of green electricity certificate destruction, carbon certificate casting, and order certificate attribute update. It cannot be forged and is the basis for carbon neutrality certification standards and green premium pricing in the manufacturing industry."
+        },
+        {
+          "type": "listItem",
+          "text": "Second, computing power-power dual-asset linked futures (CPLF), classification numbers USPTO 705/35 and 705/37 financial derivatives. A single contract realizes real-time automatic hedging between power futures and computing power futures, hedging energy-computing power fluctuation risks and improving node utilization."
+        },
+        {
+          "type": "listItem",
+          "text": "Third, the Aircraft Manufacturing Molecular Carbon DNA Protocol (AMCDP), classification number G06F16/23 blockchain data traceability. Part-level on-chain carbon DNA identity plus full life cycle carbon ledger plus CBAM automatic declaration form an export compliance moat and the basis for ESG premium pricing."
+        },
+        {
+          "type": "listItem",
+          "text": "Fourth, Cross-Layer Data Invariance Verification Protocol (CLDIP), classification number G06F21/64 data integrity protection. TEE trusted execution plus timing hash chain plus zero-knowledge proof triple anti-tampering mechanism enables IoT data to reach the highest level of credibility and can replace some third-party audits."
+        },
+        {
+          "type": "listItem",
+          "text": "Fifth, Islamic compliance income rights token (Sukuk-DRT), classification number G06Q40/02 crypto asset compliance. Musharakah structure encoding plus on-chain Sharia compliance checker plus Waqf auto-transfer, exclusive access to the $2.8 trillion Islamic capital market, replicable to other RWA projects."
+        },
+        {
+          "type": "listItem",
+          "text": "Sixth, Sovereign Manufacturing Bond On-Chain Protocol (SMBTP), classification number G06Q40/06 Digitization of sovereign credit. The government's sovereign guarantee letter is converted into an on-chain sovereign credit enhancement certificate, which is attached to the credit enhancement of RWA tokens, reduces financing costs, and can be extended to more than 17 \"Belt and Road\" countries."
+        }
+      ]
+    }
+  ]
+}

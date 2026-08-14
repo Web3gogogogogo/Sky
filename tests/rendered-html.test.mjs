@@ -32,7 +32,7 @@ test("server-renders the SkyHorizon Initiative cinematic landing page", async ()
   assert.match(html, /SkyHorizon Initiative \| NAEC 治理入口與新能源航空 RWA 生態/);
   assert.match(html, /讓真實航空製造/);
   assert.match(html, /了解 NAEC/);
-  assert.match(html, /查看白皮書摘要/);
+  assert.match(html, /查看白皮書/);
   assert.match(html, /BSC 測試網/);
   assert.match(html, /提交模擬認購/);
   assert.match(html, /首期唯一代幣/);
@@ -55,17 +55,22 @@ test("server-renders the SkyHorizon Initiative cinematic landing page", async ()
   assert.doesNotMatch(html, /99\.98%|THE THESIS|LIVE ASSET TELEMETRY/);
 });
 
-test("server-renders the public Whitepaper V2.0 summary", async () => {
+test("server-renders the complete public whitepaper", async () => {
   const response = await render("/whitepaper");
   assert.equal(response.status, 200);
   const html = await response.text();
-  assert.match(html, /SkyHorizon Initiative 白皮書摘要 \| NAEC/);
-  assert.match(html, /PUBLIC WHITEPAPER SUMMARY/);
-  assert.match(html, /真實製造，是數位價值的第一層共識/);
-  assert.match(html, /Whitepaper V2\.0 · August 2026/);
-  assert.match(html, /NAEC 代幣經濟/);
-  assert.match(html, /後續研究模組/);
-  assert.match(html, /風險披露/);
+  assert.match(html, /SkyHorizon Initiative 白皮書 \| 航空製造 RWA 生態/);
+  assert.match(html, /SKYHORIZON INITIATIVE \/ WEB3 WHITEPAPER/);
+  assert.match(html, /基於 BSC 主鏈的航空製造 RWA 數字資產生態/);
+  assert.match(html, /NAEC 代幣經濟與生態規劃/);
+  assert.match(html, /碳中和與碳資產研究模組/);
+  assert.match(html, /能源與算力協同研究模組/);
+  assert.match(html, /附錄：六大核心專利創新/);
+  assert.match(html, /NAEC 代幣分配/);
+  assert.match(html, /NAEC 十年通縮路徑/);
+  assert.equal((html.match(/class="whitepaper-figure"/g) ?? []).length, 6);
+  assert.equal((html.match(/data-whitepaper-section="true"/g) ?? []).length, 13);
+  assert.doesNotMatch(html, /Whitepaper V[12]\.0|SK-202608|機密檔/);
   assert.match(html, /class="global-header/);
   assert.match(html, /href="\/#product"/);
   assert.match(html, /href="\/#subscribe"/);
@@ -114,10 +119,12 @@ test("keeps the required architecture, brand boundary and optimized visual asset
   );
   assert.match(layout, /SkyHorizon Initiative \| NAEC 治理入口與新能源航空 RWA 生態/);
   assert.match(subscription, /SKY-DEMO-/);
-  assert.equal((v2.match(/metaTitle: "/g) ?? []).length, 7);
   assert.equal((v2.match(/\n    hero: \{ label:/g) ?? []).length, 7);
   assert.match(v2, /Research module \/ Not issued/);
   assert.match(whitepaper, /\/whitepaper|whitepaper-page/);
+  assert.match(whitepaper, /IntersectionObserver/);
+  assert.match(whitepaper, /showModal/);
+  assert.match(whitepaper, /whitepaper-section-select/);
   assert.doesNotMatch(whitepaper, /whitepaper-header/);
   assert.match(layout, /<SiteHeader \/>/);
   assert.equal((locales.match(/"nav\.primaryLabel"/g) ?? []).length, 7);
@@ -133,5 +140,20 @@ test("keeps the required architecture, brand boundary and optimized visual asset
     access(new URL("../public/skyhorizon-amphibious-detail.webp", import.meta.url)),
     access(new URL("../public/favicon.png", import.meta.url)),
     access(new URL("../public/og.png", import.meta.url)),
+    access(new URL("../public/whitepaper/rwa-ecosystem.webp", import.meta.url)),
+    access(new URL("../public/whitepaper/contract-security.webp", import.meta.url)),
+    access(new URL("../public/whitepaper/iot-pipeline.webp", import.meta.url)),
+    access(new URL("../public/whitepaper/naec-burn-path.webp", import.meta.url)),
+    access(new URL("../public/whitepaper/asset-loop.webp", import.meta.url)),
+    access(new URL("../public/whitepaper/legal-structure.webp", import.meta.url)),
   ]);
+
+  const localeFiles = ["zh-CN", "zh-Hant", "en", "ko", "ja", "vi", "ur"];
+  for (const locale of localeFiles) {
+    const document = JSON.parse(await readFile(new URL(`../app/content/whitepaper/locales/${locale}.json`, import.meta.url), "utf8"));
+    assert.equal(document.sections.length, 13);
+    assert.equal(document.sections.flatMap((section) => section.blocks).filter((block) => block.type === "figure").length, 6);
+    assert.equal(document.sections.flatMap((section) => section.blocks).filter((block) => block.type === "table").length, 2);
+    assert.doesNotMatch(JSON.stringify(document), /Whitepaper V[12]\.0|SK-202608|機密檔/);
+  }
 });

@@ -1,0 +1,1071 @@
+{
+  "metaTitle": "GIẤY TRẮNG SKYHORIZONITIATIVEX",
+  "metaDescription": "Sách trắng hoàn chỉnh về Hệ sinh thái tài sản kỹ thuật số RWA của SKYHORIZONITIATIVEX Sản xuất Hàng không.",
+  "eyebrow": "SÁNG KIẾN SKYHORIZON / GIẤY TRẮNG WEB3",
+  "title": "Hệ sinh thái tài sản kỹ thuật số RWA sản xuất hàng không dựa trên chuỗi chính BSC",
+  "intro": "SkyHorizon Initiative lấy sản xuất máy bay sử dụng năng lượng mới làm nền tảng công nghiệp, thiết lập các cổng thông tin quản trị và giá trị với NAEC, đồng thời thúc đẩy bốn mô-đun nghiên cứu tài sản thực thể chính khi các điều kiện về công nghệ, tuân thủ và quản trị cộng đồng trưởng thành.",
+  "coverFacts": [
+    "Mã thông báo ban đầu: NAEC (Đồng tiền năng lượng hàng không mới, lối vào quản trị)",
+    "Các module nghiên cứu tiếp theo: PWR / COMP / CARB / ORDR",
+    "Đơn vị phát hành: SkyHorizon Aviation Limited (BVI)",
+    "Cơ cấu pháp lý: Đơn vị phát hành token BVI + công ty sản xuất Pakistan + công ty điều hành Hồng Kông"
+  ],
+  "notice": "Tuyên bố quan trọng: Sách trắng này chỉ nhằm mục đích cung cấp thông tin và không cấu thành lời đề nghị hay lời mời tham gia bất kỳ chứng khoán, khoản đầu tư hoặc sản phẩm tài chính nào. Nội dung liên quan đến mã thông báo phải tuân theo luật pháp và quy định của các khu vực pháp lý khác nhau. Nhà đầu tư nên tự đánh giá rủi ro và tham khảo ý kiến ​​của các cố vấn pháp lý và tài chính chuyên nghiệp trước khi tham gia. Các dự báo tài chính được nêu ở đây về bản chất là ước tính và kết quả thực tế có thể khác nhau về mặt vật chất.",
+  "labels": {
+    "contents": "Điều hướng chương",
+    "progress": "tiến độ đọc",
+    "openFigure": "Phóng to để xem biểu đồ",
+    "closeFigure": "Đóng biểu đồ",
+    "tableScroll": "Bảng có thể được cuộn theo chiều ngang",
+    "back": "Trở về trang chủ",
+    "top": "Quay lại đầu trang",
+    "important": "Tuyên bố quan trọng"
+  },
+  "sections": [
+    {
+      "id": "project",
+      "title": "Giới thiệu dự án",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "project-01",
+          "text": "chúng tôi là ai"
+        },
+        {
+          "type": "paragraph",
+          "text": "SKYHORIZONITIATIVEX (SkyHorizon Initiative) là một doanh nghiệp sản xuất thực thể lấy Pakistan làm cơ sở sản xuất, sản phẩm cốt lõi là máy bay năng lượng mới và cung cấp các giải pháp hàng không xanh thế hệ tiếp theo cho các thị trường mới nổi trên toàn thế giới. Chúng tôi lấy máy bay chạy bằng điện, hybrid và nhiên liệu hydro làm dòng sản phẩm cốt lõi của mình, bao gồm máy bay điện khoảng cách ngắn, máy bay cỡ trung hybrid và máy bay thân rộng dùng pin nhiên liệu hydro, nhằm mục đích trở thành nhà sản xuất hàng không năng lượng mới cạnh tranh nhất ở Nam Á và dọc theo \"Vành đai và Con đường\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "Một bước quan trọng hơn là chúng tôi không hài lòng với việc chỉ chế tạo máy bay. SkyHorizon Initiative sẽ sử dụng cơ sở hạ tầng kỹ thuật số Web3 được xây dựng trên chuỗi chính BSC để lập kế hoạch cho bốn tài sản vật chất cốt lõi trong dự án - tài sản năng lượng năng lượng mới, tài sản điện toán phân tán, tài sản quyền phát thải carbon và tài sản quyền thu nhập đặt hàng máy bay - thành tài sản kỹ thuật số có thể mã hóa và trên chuỗi để xây dựng một hệ sinh thái kỹ thuật số công nghiệp vật lý vòng lặp khép kín, có thể kiểm chứng và nhất quán với giá trị thực. Mục tiêu của chúng tôi không phải là xây dựng một dự án mã hóa khác mà là nâng cấp một công ty sản xuất máy bay năng lượng mới ngoài đời thực thành một nền tảng sản xuất toàn cầu với hệ sinh thái tài sản kỹ thuật số đa dạng thông qua công nghệ Web3."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quá trình số hóa SkyHorizon Initiative được thực hiện theo từng giai đoạn một cách thận trọng. Cốt lõi của sách trắng này là xây dựng một cổng thông tin quản trị và giá trị xung quanh giai đoạn đầu tiên của mã thông báo quản trị NAEC. Bốn mô-đun chính của tài sản năng lượng năng lượng mới - PWR, tài sản năng lượng tính toán phân tán - COMP, tài sản quyền phát thải carbon - CARB và tài sản quyền thu nhập đặt hàng máy bay - ORDR là các mô-đun nghiên cứu tiếp theo. Chúng sẽ chỉ được triển khai dần dần sau khi công nghệ và các điều kiện tuân thủ đã hoàn thiện và được xác nhận bởi quy trình quản trị cộng đồng. Chúng tôi hy vọng trao đổi độ phức tạp tối thiểu của giai đoạn đầu để có được sự chắc chắn lâu dài nhất, để người tham gia có thể biết rõ: những gì bạn nắm giữ trong giai đoạn đầu tiên là NAEC, trong khi các mô-đun khác là các tùy chọn giá trị chuyển tiếp dựa trên ngành thực tế của SkyHorizon Initiative."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "project-02",
+          "text": "Cốt lõi của giai đoạn đầu tiên: Token quản trị NAEC"
+        },
+        {
+          "type": "paragraph",
+          "text": "NAEC (New Aero Energy Coin) là token duy nhất được phát hành trong giai đoạn đầu tiên của SkyHorizon Initiative, đồng thời nó cũng là lối vào quản trị và trung tâm giá trị của toàn bộ hệ sinh thái."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong giai đoạn đầu, NAEC sẽ đảm nhận ba chức năng cốt lõi:"
+        },
+        {
+          "type": "listItem",
+          "text": "Đầu tiên, như một phiếu biểu quyết mang tính gợi ý về quản trị cộng đồng, nó cho phép những người tham gia sớm thực hiện quyền đưa ra đề xuất về hướng phát triển sinh thái;"
+        },
+        {
+          "type": "listItem",
+          "text": "Thứ hai, với tư cách là người mang lại giá trị sinh thái tổng hợp, tỷ lệ thu nhập kinh doanh thực tế đã thỏa thuận của dự án sẽ được sử dụng để mua lại và phá hủy NAEC nhằm cung cấp hỗ trợ giá trị lâu dài cho những người nắm giữ tiền tệ;"
+        },
+        {
+          "type": "listItem",
+          "text": "Thứ ba, với tư cách là chứng từ tham gia ưu tiên cho các mô-đun nghiên cứu tiếp theo, khi PWR, COMP, CARB và ORDR lần lượt được tung ra, chủ sở hữu NAEC sẽ nhận được đăng ký ưu tiên và bằng cấp khuyến khích sớm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chúng tôi định vị NAEC là một \"cổng quản trị\" chứ không phải là \"mã thông báo chức năng\" được xem xét cẩn thận. Giai đoạn đầu tiên sẽ không hứa hẹn quá mức, bổ sung các chức năng phức tạp hoặc buộc phải niêm yết trên sàn giao dịch mà sẽ tập trung vào một điều: biến NAEC trở thành điểm khởi đầu ổn định với sự chứng thực thực sự của ngành, lộ trình giảm phát rõ ràng và ý thức tham gia quản trị. Kiểu kiềm chế này chính xác là thái độ có trách nhiệm của chúng tôi đối với những người tham gia."
+        },
+        {
+          "type": "figure",
+          "src": "/whitepaper/rwa-ecosystem.webp",
+          "title": "Bốn mô-đun nghiên cứu tài sản thực chính",
+          "caption": "PWR, COMP, CARB và ORDR được điều khiển bởi các tài sản trong thế giới thực và sử dụng sự tuân thủ và quản trị cộng đồng làm ranh giới chung.",
+          "alt": "Bốn mô-đun nghiên cứu tài sản thực chính"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "project-03",
+          "text": "đề xuất giá trị chiến lược"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngành hàng không toàn cầu đang trải qua quá trình chuyển đổi năng lượng kéo dài một thế kỷ và đằng sau sự chuyển đổi này là một vấn đề nan giải về phân bổ vốn chưa được giải quyết một cách hiệu quả: hệ thống tài chính truyền thống không thể hỗ trợ nhu cầu tài chính cho sản xuất hàng không sử dụng năng lượng mới. Thường mất từ ​​5 đến 8 năm từ khi bắt đầu thiết kế đến khi giao chiếc máy bay đầu tiên, trong khi chu kỳ cho vay dài nhất của các ngân hàng truyền thống chỉ là 5 năm, và chu kỳ cấp vốn rất lệch nhau; tài sản cốt lõi của việc sản xuất máy bay năng lượng mới là sở hữu trí tuệ, công nghệ độc quyền và các đơn đặt hàng trước khi sản xuất. Các ngân hàng truyền thống không thể định giá và không chấp nhận những tài sản vô hình đó làm tài sản thế chấp; ở các thị trường mới nổi như Pakistan, xếp hạng tín dụng của các công ty sản xuất địa phương trên thị trường vốn quốc tế thường thấp hơn mức đầu tư và chi phí tài chính cao tới 15% đến 22%, làm giảm đáng kể tỷ suất lợi nhuận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Đây chính xác là vấn đề cốt lõi mà giải pháp nâng cấp kỹ thuật số SkyHorizon Initiative Web3 hướng tới giải quyết. Nhưng chúng tôi đã chọn một con đường mạnh mẽ hơn: trước tiên hãy sử dụng NAEC để thiết lập các cổng quản trị và đồng thuận của cộng đồng, để giá trị thực của ngành trở thành hỗ trợ cơ bản cho mã thông báo và sau đó giải phóng dần giá trị của mô-đun nghiên cứu khi các điều kiện đã trưởng thành."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chúng tôi tin rằng công nghệ Web3 cung cấp một con đường thực tế và khả thi để giải quyết vấn đề nan giải về tài chính cho ngành sản xuất hàng không sử dụng năng lượng mới, đồng thời việc phát triển theo từng giai đoạn một cách thận trọng và minh bạch là điều kiện tiên quyết để con đường này thành công."
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "title": "Cơ hội thị trường và lựa chọn vị trí chiến lược",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "market-01",
+          "text": "Cửa sổ chuyển đổi thế kỷ cho ngành hàng không năng lượng mới toàn cầu"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ngành hàng không là một trong những lĩnh vực khó giảm lượng khí thải carbon toàn cầu nhất, chiếm khoảng 2,5% tổng lượng khí thải nhà kính toàn cầu. Nếu tính cả các hiệu ứng cưỡng bức bức xạ ở độ cao lớn thì tác động thực tế đến khí hậu tương đương với 3,5% lượng khí thải carbon toàn cầu từ các hoạt động của con người. Tổ chức Hàng không Dân dụng Quốc tế (ICAO) đã yêu cầu rõ ràng ngành hàng không toàn cầu phải đạt được lượng khí thải carbon bằng 0 vào năm 2050, điều đó có nghĩa là trong 27 năm tới, ngành sản xuất máy bay toàn cầu phải hoàn thành quá trình chuyển đổi hoàn toàn từ sử dụng nhiên liệu hóa thạch sang sử dụng năng lượng mới."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sự chuyển đổi này đang diễn ra với tốc độ nhanh chóng. Quy mô thị trường máy bay điện và máy bay hydro toàn cầu sẽ đạt khoảng 8,2 tỷ USD vào năm 2025 và dự kiến ​​sẽ đạt 38 tỷ USD vào năm 2035, với tốc độ tăng trưởng kép hàng năm khoảng 16,5%, cao hơn nhiều so với tốc độ tăng trưởng trung bình 4,2% của ngành sản xuất hàng không truyền thống. Bị phá sản, máy bay điện chặng ngắn trong khu vực (19 chỗ trở xuống) là lực lượng chủ lực trên thị trường hiện nay, đồng thời cũng là chiến trường chính để chúng ta vào cuộc trước; máy bay hybrid cỡ trung (20 đến 100 chỗ) là thời điểm tăng trưởng chính từ 2028 đến 2032; máy bay thân rộng chạy bằng hydro (trên 100 chỗ) là lộ trình dài hạn sau năm 2033; cất cánh và hạ cánh thẳng đứng bằng điện (eVTOL, Khối 4 đến 9) đã bước vào giai đoạn thương mại hóa và sẽ tiếp tục tăng về số lượng từ năm 2025 đến năm 2032."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong việc mở rộng thị trường này, các thị trường mới nổi trên toàn cầu thường được coi là những khu vực có nhu cầu gia tăng lớn nhất. Cơ sở hạ tầng hàng không ở Nam Á, Đông Nam Á, Trung Đông và Châu Phi rất thiếu hụt, đồng thời có nhu cầu rất lớn về máy bay năng lượng mới, chi phí thấp, bảo trì thấp, tầm ngắn. Tuy nhiên, năng lực sản xuất nội địa ở các khu vực này gần như bằng 0 và hoàn toàn phụ thuộc vào nguồn cung nhập khẩu từ Châu Âu, Hoa Kỳ và Trung Quốc, đồng thời sự mất cân đối giữa cung và cầu là nghiêm trọng. Chúng tôi đã xác định được khoảng cách này và sử dụng Pakistan làm điểm tựa để cung cấp các giải pháp hàng không năng lượng mới được sản xuất trong nước cho toàn bộ thị trường mới nổi."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "market-02",
+          "text": "Danh mục lợi thế chiến lược của Pakistan"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong số nhiều thị trường mới nổi, Pakistan có một loạt lợi thế chiến lược độc đáo cho các dự án sản xuất hàng không năng lượng mới vốn bị thị trường vốn toàn cầu đánh giá thấp nghiêm trọng. Hiểu được những lợi thế này là điều kiện tiên quyết để hiểu tại sao Pakistan được chọn cho dự án này."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "market-03",
+          "text": "Nguồn tài nguyên năng lượng mới"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pakistan có một trong những điều kiện tự nhiên tốt nhất cho năng lượng mới ở Nam Á. Thời gian bức xạ mặt trời trung bình hàng năm ở các tỉnh Sindh và Punjab vượt quá 5,5 giờ/ngày, ngang bằng với Ả Rập Saudi và cao hơn nhiều so với 3,1 giờ ở Đức; tốc độ gió trung bình hàng năm ở sa mạc Thar và vùng ven biển Tây Nam đạt 7 - 9 mét/giây, đáp ứng ngưỡng tối thiểu cho điện gió thương mại. Chính phủ đã triển khai hơn 17GW các dự án sản xuất điện năng mới trong khuôn khổ CPEC và cơ sở hạ tầng điện đang được cải thiện nhanh chóng. Điều này có nghĩa là chúng ta có thể xây dựng một hệ thống tự phát năng lượng mới quy mô lớn ở Pakistan với chi phí năng lượng khoảng 0,03 đến 0,05 USD mỗi kilowatt giờ, cung cấp năng lượng xanh và giá rẻ có tính cạnh tranh cao cho các doanh nghiệp sản xuất và điện toán."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "market-04",
+          "text": "Lợi thế về chi phí lao động và sản xuất"
+        },
+        {
+          "type": "paragraph",
+          "text": "Với dân số hơn 230 triệu người và độ tuổi trung bình chỉ 22,8 tuổi, Pakistan có một trong những thị trường lao động lớn trẻ nhất thế giới. Các trung tâm công nghiệp như Karachi và Lahore có chuỗi công nghiệp chế biến kim loại và sản xuất chính xác hoàn chỉnh. Chi phí nhân công tạo hình hợp kim nhôm, cán vật liệu composite, gia công chính xác và các quy trình khác cần thiết cho sản xuất hàng không thấp hơn khoảng 15% đến 20% so với trình độ kỹ thuật tương tự ở Châu Âu và thấp hơn 30% đến 40% so với các khu vực ven biển của Trung Quốc. Điều này cho phép chúng tôi duy trì lợi thế chi phí đơn vị đáng kể trong khi vẫn duy trì chất lượng sản xuất."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "market-05",
+          "text": "Cơ hội hội nhập chiến lược CPEC"
+        },
+        {
+          "type": "paragraph",
+          "text": "Là dự án hàng đầu của sáng kiến “Một vành đai, Một con đường”, Hành lang Kinh tế Trung Quốc-Pakistan đã đầu tư tổng cộng khoảng 65 tỷ USD vào quỹ xây dựng cơ sở hạ tầng ở Pakistan, bao gồm đường bộ, đường sắt, bến cảng, năng lượng điện và khu công nghiệp. Với sự trợ giúp của khuôn khổ CPEC, chúng ta có thể được hưởng các quyền ưu tiên trong hợp tác chuyển giao năng lực với các doanh nghiệp sản xuất Trung Quốc, các kênh cho vay ưu đãi từ Ngân hàng Xuất nhập khẩu Trung Quốc và Ngân hàng Phát triển Trung Quốc, được bảo vệ pháp lý theo thỏa thuận bảo hộ đầu tư \"Một vành đai, Một con đường\" và đủ điều kiện tham gia chương trình thí điểm các kênh thanh toán xuyên biên giới kỹ thuật số bằng Nhân dân tệ. Về mặt tổng hợp năng lượng, chứng chỉ năng lượng xanh có thể được thay thế bằng chứng chỉ năng lượng truyền thống trong các dự án điện CPEC, làm tăng tỷ lệ năng lượng xanh tổng thể; về mặt sức mạnh tổng hợp trong sản xuất, chúng tôi đang tìm kiếm AVIC và COMAC làm đối tác chuyển giao công nghệ; Về cơ sở hạ tầng kỹ thuật số, mạng đường trục cáp quang CPEC có thể giảm đáng kể chi phí mạng của các dịch vụ dữ liệu trên chuỗi."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "market-06",
+          "text": "Chuyển đổi chiến lược của môi trường pháp lý"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ủy ban Chứng khoán và Giao dịch Pakistan (SECP) đã ban hành \"Nguyên tắc giám sát tài sản kỹ thuật số\" vào năm 2024, lần đầu tiên cung cấp khung pháp lý rõ ràng cho việc phát hành mã thông báo, giao dịch tài sản kỹ thuật số và kinh doanh chuỗi khối, đưa Pakistan trở thành một trong những thị trường có sự giám sát rõ ràng nhất đối với tài sản kỹ thuật số ở Nam Á và cung cấp cơ sở chính sách cho dự án này để thực hiện hợp pháp các hoạt động mã hóa ở Pakistan. Cơ quan quản lý điện lực (NEPRA) đã đưa ra lộ trình cấp phép rõ ràng cho việc tự tiêu thụ và bán điện bằng năng lượng tái tạo, hỗ trợ các nhà máy điện ảo được kết nối với lưới điện quốc gia. Chúng tôi dự định đăng ký chứng nhận sandbox quy định từ SECP trong tháng đầu tiên khởi động dự án, mời các thành viên SECP tham gia ủy ban cố vấn dự án và cung cấp ý kiến ​​pháp lý đầy đủ để đảm bảo tuân thủ trước tiên."
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "title": "Cấu trúc công nghệ và sản phẩm",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "technology-01",
+          "text": "Kiến trúc lõi chuỗi đơn BSC"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "technology-02",
+          "text": "Thông lượng cao và chi phí thấp của chuỗi chính BSC"
+        },
+        {
+          "type": "paragraph",
+          "text": "SkyHorizon Initiative chọn BSC (Chuỗi thông minh BNB) làm chuỗi công khai cơ bản duy nhất và tất cả các hợp đồng mã thông báo và logic kinh doanh đều được triển khai trên mạng chính BSC. Chúng tôi cố tình không áp dụng các giải pháp mở rộng đa chuỗi hoặc hai lớp. Lý do rất đơn giản: trong giai đoạn đầu tiên, một chuỗi chính duy nhất có thể giảm thiểu độ phức tạp của hệ thống và rủi ro bảo mật, cho phép việc phát hành, đăng ký, quản trị và hủy NAEC hoạt động trong một môi trường rõ ràng và có thể kiểm toán được. BSC hoàn toàn tương thích với Ethereum EVM, có thời gian tạo khối khoảng 3 giây, phí gas cực thấp và hệ sinh thái trưởng thành. Nó có một trong những cơ sở người dùng mã hóa lớn nhất thế giới và chuỗi công cụ hoàn chỉnh, cung cấp cho NAEC khả năng truy cập tự nhiên của người tham gia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phí gas được thiết kế thân thiện với người dùng và phí chuyển khoản thông thường trên mạng chính BSC ổn định dưới 0,01 USD. Chúng tôi đã điều chỉnh hoàn toàn việc trừu tượng hóa tài khoản (EIP-4337). Người dùng không cần phải trả tiền gas trong quá trình đăng ký và quản trị. Phí gas được dự án trợ cấp thông qua Paymaster, điều này giúp giảm đáng kể ngưỡng tham gia đối với những người tham gia thông thường. Khi các mô-đun nghiên cứu tiếp theo được triển khai dần dần và quy trình quản trị cộng đồng xác nhận rằng việc mở rộng là cần thiết, chúng tôi sẽ đánh giá khả năng triển khai đa chuỗi sau khi trình diễn đầy đủ, nhưng đó không phải là một phần của giai đoạn lập kế hoạch đầu tiên."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "technology-03",
+          "text": "Hệ thống bảo mật phiên bản cố định cho hợp đồng thông minh"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tất cả các hợp đồng thông minh cốt lõi của SkyHorizon Initiative đều áp dụng thiết kế phiên bản cố định - sau khi hợp đồng được triển khai, nó sẽ bị khóa hoàn toàn và không thể nâng cấp, thay thế hoặc giả mạo. Chúng tôi tự nguyện từ bỏ các giải pháp linh hoạt như \"tác nhân có thể nâng cấp\" vì chúng tôi tin rằng bản thân \"tính bất biến\" là mức cam kết bảo mật cao nhất đối với các hợp đồng mang tiền của người tham gia. Các hợp đồng có thể nâng cấp có nghĩa là nhóm dự án có thể sửa đổi logic bất kỳ lúc nào, trong khi các hợp đồng cố định sẽ loại bỏ quyền này khỏi nhóm dự án, khiến các quy tắc mã trở thành một ràng buộc cứng nhắc mà không ai có thể đơn phương thay đổi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Để đảm bảo độ tin cậy tuyệt đối của các hợp đồng phiên bản cố định, chúng tôi đã thiết lập một hệ thống bảo mật vượt xa các tiêu chuẩn ngành: thư viện tiêu chuẩn hợp đồng dựa trên Hợp đồng OpenZeppelin v5. Việc biên dịch được điều chỉnh thủ công để giảm chi phí tương tác trên chuỗi; Đa chữ ký ngưỡng 4 trên 7 của Gnosis Safe được sử dụng để quản lý và kiểm soát quỹ và mọi giao dịch chuyển tiền đều yêu cầu xác nhận chữ ký từ ít nhất 4 trong 7 nút tổ chức; giám sát và cảnh báo được kết nối với OpenZeppelin Defender, tự động giám sát các giao dịch bất thường và cung cấp cảnh báo theo thời gian thực."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tất cả các hợp đồng cốt lõi sẽ vượt qua ba vòng kiểm toán độc lập - Trail of Bits, CertiK và PeckShield - trước khi chúng được đưa lên mạng. Chúng chỉ có thể được triển khai khi không có lỗ hổng Cao và Nghiêm trọng và sẽ được hỗ trợ bởi chương trình tiền thưởng lỗi trị giá 1 triệu USD. Vì hợp đồng là cố định và không thể nâng cấp nên chúng tôi đã thực hiện kiểm tra và xác minh đến mức tối đa: một khi được triển khai, hợp đồng này sẽ hoạt động theo nguyên tắc bất biến trong thời gian dài, là cơ sở cho sự tin tưởng của người tham gia."
+        },
+        {
+          "type": "figure",
+          "src": "/whitepaper/contract-security.webp",
+          "title": "Hệ thống bảo mật hợp đồng thông minh phiên bản cố định BSC",
+          "caption": "Sử dụng BSC làm lớp dưới cùng, nó kết hợp việc trừu tượng hóa tài khoản, xác minh chính thức, đa chữ ký, giám sát, kiểm toán độc lập và tiền thưởng phát hiện lỗi.",
+          "alt": "Hệ thống bảo mật hợp đồng thông minh phiên bản cố định BSC"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "technology-04",
+          "text": "Thu thập dữ liệu IoT và lưu trữ chứng chỉ trên chuỗi"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lớp IoT là nguồn giá trị cho việc số hóa tài sản vật chất của SkyHorizon Initiative. Chất lượng dữ liệu của nó trực tiếp xác định độ tin cậy của các mô-đun nghiên cứu trong tương lai như PWR và CARB. Chúng tôi đã thiết kế quy trình tải lên dữ liệu được tiêu chuẩn hóa gồm bảy bước để đảm bảo rằng mọi liên kết từ cảm biến đến dây chuyền đều có thể theo dõi được và không thể bị giả mạo."
+        },
+        {
+          "type": "step",
+          "text": "Bước đầu tiên, nhà máy đã triển khai hơn 500 công tơ thông minh cấp công nghiệp (độ chính xác cộng trừ 0,5%, tuân thủ tiêu chuẩn IEC 62053) để thu thập dữ liệu phát điện và tiêu thụ điện cứ 5 giây một lần và hệ thống SCADA tổng hợp về trung tâm dữ liệu cục bộ."
+        },
+        {
+          "type": "step",
+          "text": "Ở bước thứ hai, trung tâm dữ liệu thực hiện lọc ngoại lệ trên dữ liệu gốc—dữ liệu có độ lệch vượt quá cộng hoặc trừ 15% sẽ bị loại bỏ và cảnh báo—đồng thời, quá trình chuyển đổi đơn vị và căn chỉnh múi giờ được hoàn tất và gói dữ liệu JSON được tiêu chuẩn hóa sẽ được tạo."
+        },
+        {
+          "type": "step",
+          "text": "Ở bước thứ ba, gói dữ liệu đi vào Môi trường thực thi tin cậy (TEE) dựa trên Intel SGX. TEE tạo nội bộ hàm băm thời gian (SHA-256) và ký nó bằng khóa riêng của thiết bị để tạo chứng chỉ dữ liệu không thể giả mạo."
+        },
+        {
+          "type": "step",
+          "text": "Ở bước thứ tư, gói dữ liệu gốc được tải lên IPFS để lấy hàm băm nội dung (CID) và được sao lưu vào bộ lưu trữ riêng của dự án."
+        },
+        {
+          "type": "step",
+          "text": "Ở bước thứ năm, nút bộ điều hợp bên ngoài Chainlink (3 nút độc lập) đọc dữ liệu chữ ký TEE, thực hiện tổng hợp ngoài chuỗi để lấy giá trị trung bình và tạo báo cáo Oracle."
+        },
+        {
+          "type": "step",
+          "text": "Ở bước thứ sáu, hợp đồng Oracle ghi kết quả tổng hợp và hàm băm IPFS-CID vào chuỗi BSC làm cơ sở dữ liệu cho các mô-đun nghiên cứu tiếp theo."
+        },
+        {
+          "type": "step",
+          "text": "Ở bước thứ bảy, các cơ quan quản lý và cơ quan kiểm toán bên thứ ba có thể truy vấn dữ liệu gốc bằng CID thông qua API mở, đồng thời so sánh và xác minh độc lập dữ liệu đó với các bản ghi trên chuỗi."
+        },
+        {
+          "type": "figure",
+          "src": "/whitepaper/iot-pipeline.webp",
+          "title": "Quy trình tải lên bảy bước dữ liệu IoT",
+          "caption": "Từ đồng hồ đo thông minh, làm sạch SCADA, chữ ký TEE, lưu trữ IPFS, tổng hợp Oracle đến chứng nhận BSC và API kiểm tra.",
+          "alt": "Quy trình tải lên bảy bước dữ liệu IoT"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "technology-05",
+          "text": "Hệ thống sản xuất tích hợp với blockchain"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dự án sử dụng hệ thống MES trong nước, giao diện với API nền tảng AVIC MES và tích hợp với lớp ứng dụng blockchain thông qua giao diện sự kiện Webhook được tiêu chuẩn hóa. Các điểm tích hợp chính bao gồm: mốc sản xuất Các bản cập nhật của Oracle được kích hoạt khi đơn đặt hàng sản xuất được hoàn thành; Bản ghi DNA carbon một phần được tạo ra khi kết quả kiểm tra chất lượng được tải lên và sổ cái carbon cấp độ máy bay được cập nhật; hồ sơ tiêu thụ vật liệu cập nhật lượng khí thải carbon của chuỗi cung ứng. Toàn bộ quá trình tích hợp áp dụng kiến ​​trúc không đồng bộ hướng sự kiện. Hệ thống MES không cần chờ xác nhận blockchain ngay lập tức, tránh gián đoạn quá trình sản xuất do tắc nghẽn trên chuỗi. Thiết kế này cho phép blockchain trở thành “lớp ghi giá trị” của quy trình sản xuất thay vì “điểm chặn quy trình”, đây là lựa chọn kỹ thuật quan trọng để thực hiện các kịch bản công nghiệp."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "technology-06",
+          "text": "Giao thức DNA carbon quy mô phân tử cho sản xuất máy bay"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chúng tôi chỉ định từng bộ phận cấu trúc quan trọng của mỗi máy bay - ốc vít titan, vỏ bằng sợi carbon, giá treo động cơ, v.v. - một số nhận dạng \"DNA DNA\" duy nhất trên dây chuyền, dựa trên việc tạo DID xác định của số sê-ri của bộ phận. DNA carbon ghi lại sự đóng góp phát thải carbon của các bộ phận trong toàn bộ quá trình từ nấu chảy nguyên liệu thô, xử lý tạo hình đến lắp ráp và lắp đặt cuối cùng, tạo thành một sổ cái carbon không thể giả mạo ở cấp độ bộ phận. Người mua hoặc cơ quan quản lý máy bay trong tương lai có thể quét mã QR của bất kỳ bộ phận nào để ngay lập tức có được lịch sử carbon hoàn chỉnh của bộ phận đó, trực tiếp tạo ra dữ liệu khai báo tuân thủ CBAM của EU và cung cấp cho khách hàng mua ESG cao cấp cơ sở phí bảo hiểm xanh có thể định lượng được. Giao thức này cung cấp các khả năng dữ liệu cơ bản quan trọng cho các mô-đun nghiên cứu CARB."
+        }
+      ]
+    },
+    {
+      "id": "naec",
+      "title": "Kinh tế mã thông báo NAEC và quy hoạch sinh thái",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "naec-01",
+          "text": "Tổng quan về sinh thái"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hệ sinh thái tài sản kỹ thuật số của SkyHorizon Initiative tập trung vào mã thông báo ban đầu NAEC và bốn mô-đun nghiên cứu chính là PWR, COMP, CARB và ORDR sẽ được mở rộng trong tương lai. Trong giai đoạn đầu tiên, những người tham gia nắm giữ NAEC, nắm giữ quyền quản trị và quyền tổng hợp giá trị của toàn bộ hệ sinh thái, trong khi bốn mô-đun nghiên cứu chính là các lựa chọn giá trị chuyển tiếp dựa trên tài sản công nghiệp thực sự của SkyHorizon Initiative. Chúng tôi hy vọng rằng những người tham gia có thể hiểu rõ ràng: Những gì bạn nhận được trong giai đoạn đầu tiên là lối vào quản trị với sự chứng thực thực sự về hoạt động kinh doanh sản xuất và lộ trình giảm phát rõ ràng, thay vì một loạt những lời hứa chức năng non nớt."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "naec-02",
+          "text": "Mã thông báo quản trị NAEC"
+        },
+        {
+          "type": "paragraph",
+          "text": "NAEC (Đồng tiền năng lượng hàng không mới) là mã thông báo duy nhất được phát hành trong giai đoạn đầu tiên của SkyHorizon Initiative. Nó được phát hành trên mạng chính BSC. Tổng số lượng phát hành khi tạo là 1 tỷ và sẽ không bao giờ được phát hành lại. Nó sẽ giảm dần dần xuống mức cung cấp cuối cùng là 210 triệu thông qua cơ chế tiêu hủy có hệ thống trong ít nhất 10 năm. Những người nắm giữ NAEC được hưởng ba quyền và lợi ích cốt lõi: bỏ phiếu quản trị mang tính gợi ý, kỳ vọng cổ tức có giá trị sinh thái và ưu tiên tham gia vào các mô-đun nghiên cứu tiếp theo. Giá trị của NAEC đến từ hoạt động kinh doanh thực sự của toàn bộ hệ sinh thái: tỷ lệ thu nhập kinh doanh thực tế đã thỏa thuận của dự án sẽ được sử dụng để mua lại và phá hủy NAEC, cung cấp hỗ trợ lâu dài cho giá token."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mô hình kinh tế mã thông báo dự đoán rằng NAEC sẽ đi theo đường cong giảm phát giảm dần theo cấp số nhân, giảm dần từ việc tạo ra 1 tỷ xu xuống còn 210 triệu xu trong 10 năm và tổng cộng 790 triệu xu sẽ bị tiêu hủy vĩnh viễn, chiếm 79% tổng nguồn cung. Giảm phát không phải là tuyến tính, mà giảm dần một cách tự nhiên khi lượng lưu thông giảm - trong ba năm đầu tiên của thời kỳ phát triển kinh doanh, trung bình có khoảng 110 đến 150 triệu đồng tiền bị tiêu hủy hàng năm, trong giai đoạn mở rộng quy mô kinh doanh trung hạn, trung bình khoảng 0,7 đến 90 triệu đồng tiền bị tiêu hủy hàng năm và trong giai đoạn sau, khi trạng thái cuối cùng đang đến gần, trung bình khoảng 0,35 đến 50 triệu đồng tiền bị tiêu hủy. Vào cuối năm thứ ba, nguồn cung NAEC còn lại là khoảng 626 triệu và tỷ lệ khóa cam kết là khoảng 22%, hỗ trợ mạnh mẽ cho giá mã thông báo."
+        },
+        {
+          "type": "figure",
+          "src": "/whitepaper/naec-burn-path.webp",
+          "title": "Con đường giảm phát kéo dài 10 năm và mua lại và phá hủy doanh nghiệp của NAEC",
+          "caption": "Nó được lên kế hoạch giảm dần nguồn cung cấp ban đầu từ 1 tỷ xu xuống còn 210 triệu xu, đồng thời việc mua lại và tiêu hủy sẽ được hỗ trợ bởi thu nhập kinh doanh thực tế.",
+          "alt": "Con đường giảm phát kéo dài 10 năm và mua lại và phá hủy doanh nghiệp của NAEC"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "naec-03",
+          "text": "Cơ chế phân phối token"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tổng số NAEC đã phát hành là 1 tỷ, được tạo một lần và phân phối theo tỷ lệ sau và sẽ không bao giờ được phát hành lại. Kế hoạch phân phối cố tình xóa cam kết tạo lập thị trường DEX công khai trong giai đoạn đầu và chuyển số cổ phần có liên quan sang kho dự trữ sinh thái. Thời điểm kích hoạt sẽ do quản trị cộng đồng quyết định sau giai đoạn xác minh sinh thái, như được trình bày trong bảng bên dưới."
+        },
+        {
+          "type": "table",
+          "caption": "Phân phối mã thông báo NAEC",
+          "headers": [
+            "Gán đối tượng",
+            "Tỷ lệ",
+            "Số lượng (100 triệu chiếc)",
+            "Hướng dẫn sử dụng"
+          ],
+          "rows": [
+            [
+              "Khuyến khích cộng tác viên cộng đồng",
+              "40%",
+              "4 giờ 00",
+              "Chứa các ưu đãi đặt cược và phần thưởng cho thành viên cộng đồng, được phát hành theo từng giai đoạn"
+            ],
+            [
+              "Quỹ hợp tác sinh thái",
+              "20%",
+              "2,00",
+              "Dành riêng cho việc giới thiệu đối tác chiến lược và mở rộng hệ sinh thái"
+            ],
+            [
+              "Nhóm dự án cốt lõi",
+              "10%",
+              "1,00",
+              "Phát hành tuyến tính trong 3 năm, gắn liền với sự phát triển lâu dài của dự án"
+            ],
+            [
+              "đăng ký công khai ban đầu",
+              "20%",
+              "2,00",
+              "Trong giai đoạn đăng ký đầu tiên, bạn có thể đăng ký thông qua DApp của dự án trên chuỗi."
+            ],
+            [
+              "Dự trữ sinh thái và tính thanh khoản",
+              "10%",
+              "1,00",
+              "Sau khi xác minh sinh thái, quản trị cộng đồng sẽ quyết định thời điểm kích hoạt."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "naec-04",
+          "text": "Cơ chế phát hành và giảm phát NAEC"
+        },
+        {
+          "type": "paragraph",
+          "text": "NAEC được ban hành để tạo ra. Tổng cộng có 1 tỷ mảnh được tạo ra cùng một lúc và phát hành theo bảng phân bổ. Sẽ không bao giờ có đợt phát hành nào nữa, nguồn cung chỉ giảm chứ không tăng. Việc phát hành mã thông báo của bốn mô-đun nghiên cứu chính đều tuân theo nguyên tắc \"đúc dựa trên tài sản thực\" và chỉ được tạo dựa trên xác nhận hoặc đầu ra của tài sản vật chất cố định sau khi mô-đun được triển khai:"
+        },
+        {
+          "type": "paragraph",
+          "text": "PWR được đúc theo lượng điện xanh được tạo ra và tiêu hủy khi tiêu thụ."
+        },
+        {
+          "type": "paragraph",
+          "text": "COMP được khai thác theo công suất tính toán và có giới hạn trên hàng năm."
+        },
+        {
+          "type": "paragraph",
+          "text": "CARB được đúc tại Chứng nhận Giảm phát thải và bị phá hủy khi lượng carbon được bù đắp,"
+        },
+        {
+          "type": "paragraph",
+          "text": "ORDR được phát hành theo hợp đồng mua bán máy bay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các cơ chế này tồn tại ở dạng nghiên cứu ở giai đoạn đầu và sẽ không chính thức có hiệu lực cho đến khi mô-đun này được triển khai."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "naec-05",
+          "text": "Đốt token và con đường giảm phát 10 năm"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mục tiêu giảm phát của NAEC là: từ việc tạo ra 1 tỷ xu đến phá hủy có hệ thống trong ít nhất 10 năm, nó sẽ dần hội tụ về nguồn cung cuối cùng là 210 triệu xu và tổng cộng 790 triệu xu sẽ bị tiêu hủy vĩnh viễn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chúng tôi đã thiết kế năm động cơ hủy diệt để đảm bảo rằng mục tiêu giảm phát là có thể đạt được, có thể kiểm chứng và không thể đảo ngược. Trong giai đoạn đầu, Động cơ 1 và Động cơ 2 là động lực chính, các động cơ khác sẽ lần lượt được khởi động khi các mô-đun nghiên cứu dần dần được triển khai."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "naec-06",
+          "text": "Năm động cơ hủy diệt"
+        },
+        {
+          "type": "paragraph",
+          "text": "Động cơ 1, hủy phí giao dịch trên chuỗi (động cơ chính, đóng góp khoảng 50% số tiền hủy). 50% phí giao dịch liên quan đến NAEC trong hệ sinh thái sẽ tự động bị hủy NAEC. Khi hoạt động sinh thái tăng lên, số lượng giao dịch bị phá hủy cũng tăng lên, hình thành phản hồi tích cực rằng “sinh thái càng thịnh vượng thì giảm phát càng nhanh”."
+        },
+        {
+          "type": "paragraph",
+          "text": "Động cơ 2: Thu nhập ròng kinh doanh được mua lại và tiêu hủy (đóng góp khoảng 35%). Tỷ lệ thu nhập ròng đã thỏa thuận từ hoạt động kinh doanh thực tế của dự án (sản xuất và bán hàng, điện, năng lượng tính toán, tín dụng carbon, v.v.) được mua lại và tiêu hủy hàng quý. NAEC được mua lại và thực hiện thông qua giá trung bình theo thời gian (TWAP) trên chuỗi. Kết quả và hàm băm giao dịch được cung cấp công khai. Đây là sự hỗ trợ cốt lõi cho giá trị lâu dài của NAEC."
+        },
+        {
+          "type": "paragraph",
+          "text": "Động cơ thứ ba, phát hành ORDR và phá hủy các mốc quan trọng (có hiệu lực sau khi mô-đun nghiên cứu được triển khai, mức đóng góp dự kiến là khoảng 8%). Sau khi mô-đun ORDR được khởi chạy, 10.000 NAEC sẽ bị hủy cho mỗi ORDR NFT chính được phát hành và thêm 5.000 NAEC sẽ bị hủy khi đạt đến cột mốc giao máy bay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Động cơ 4, khả năng phá hủy bù đắp carbon CARB (có hiệu lực sau khi mô-đun nghiên cứu được đưa ra, mức đóng góp dự kiến là khoảng 5%). Sau khi mô-đun CARB được triển khai, 100 NAEC trên mỗi tấn bù đắp carbon sẽ bị đốt cháy và thêm 50 NAEC mỗi tấn sẽ được đốt khi tạo tín dụng thuế carbon."
+        },
+        {
+          "type": "paragraph",
+          "text": "Động cơ năm, phá hủy hình phạt quản trị (đóng góp khoảng 2%). Các cam kết của các đề xuất độc hại sẽ bị hủy và các mã thông báo bị mất của các nút vi phạm sẽ bị hủy. Mặc dù công cụ này có quy mô nhỏ nhưng nó củng cố tính nghiêm túc trong quản trị và sự khan hiếm của token."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "naec-07",
+          "text": "Con đường giảm phát mười năm"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nguồn cung NAEC tuân theo đường cong phân rã theo cấp số nhân, từ việc tạo ra 1 tỷ xu đến 210 triệu xu sau 10 năm giảm phát. Lượng cung cấp và tiêu hủy hàng năm được thể hiện trong bảng dưới đây. Lượng tiêu hủy sẽ giảm dần một cách tự nhiên khi lượng tuần hoàn giảm, đảm bảo quá trình giảm phát diễn ra suôn sẻ và có thể kiểm soát được."
+        },
+        {
+          "type": "table",
+          "caption": "Con đường giảm phát 10 năm của NAEC",
+          "headers": [
+            "hàng năm",
+            "Nguồn cung đầu năm (100 triệu chiếc)",
+            "Lượng tiêu hủy hàng năm (100 triệu chiếc)",
+            "Nguồn cung cuối năm (100 triệu xu)",
+            "Tỷ lệ phá hủy tích lũy"
+          ],
+          "rows": [
+            [
+              "Năm 1",
+              "10 giờ 00",
+              "1,45",
+              "8,55",
+              "14,5%"
+            ],
+            [
+              "Năm 2",
+              "8,55",
+              "1,24",
+              "7,32",
+              "26,8%"
+            ],
+            [
+              "Năm 3",
+              "7,32",
+              "1,06",
+              "6,26",
+              "37,4%"
+            ],
+            [
+              "năm thứ 4",
+              "6,26",
+              "0,91",
+              "5,36",
+              "46,5%"
+            ],
+            [
+              "Năm 5",
+              "5,36",
+              "0,77",
+              "4,58",
+              "54,2%"
+            ],
+            [
+              "Năm 6",
+              "4,58",
+              "0,66",
+              "3,92",
+              "60,8%"
+            ],
+            [
+              "Năm 7",
+              "3,92",
+              "0,57",
+              "3,35",
+              "66,5%"
+            ],
+            [
+              "Năm 8",
+              "3,35",
+              "0,49",
+              "2,87",
+              "71,3%"
+            ],
+            [
+              "Năm 9",
+              "2,87",
+              "0,41",
+              "2,46",
+              "75,4%"
+            ],
+            [
+              "Năm 10",
+              "2,46",
+              "0,36",
+              "2.10",
+              "79,0%"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Về mặt đảm bảo quản trị giảm phát, mục tiêu giảm phát hàng năm được ghi vào hợp đồng thông minh và cộng đồng sẽ kiểm tra trạng thái thực hiện hủy diệt hàng quý và thông báo cho tất cả các chủ sở hữu. Nếu mức đốt thực tế thấp hơn đường cong mục tiêu, cộng đồng có thể đề xuất tăng tỷ lệ mua lại doanh nghiệp thông qua bỏ phiếu tư vấn để đẩy nhanh giảm phát; nếu mức đốt thực tế cao hơn đường cong mục tiêu, cộng đồng có thể đề xuất giảm tỷ lệ đốt phí để ngăn chặn tình trạng giảm phát quá mức gây tổn hại đến thanh khoản sinh thái. Việc điều chỉnh cuối cùng được nhóm nòng cốt thực hiện một cách thận trọng kết hợp với các đề xuất của cộng đồng để đảm bảo giảm phát luôn tiến dọc theo đường cong mục tiêu, không tụt hậu cũng không tăng mạnh."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "naec-08",
+          "text": "Mô tả chi tiết về bốn mô-đun nghiên cứu tiếp theo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bốn mô-đun nghiên cứu chính là nền tảng cốt lõi của giá trị kỳ hạn của SkyHorizon Initiative, mỗi mô-đun tương ứng với một loại tài sản vật chất thực và có thể xác minh được. Chúng tồn tại dưới dạng nghiên cứu trong giai đoạn đầu và sẽ chỉ được ra mắt chính thức khi cơ sở hạ tầng kỹ thuật và điều kiện pháp lý đã hoàn thiện và được xác nhận bởi quy trình quản trị cộng đồng."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "naec-09",
+          "text": "PWR · Mô-đun nghiên cứu tài sản năng lượng xanh"
+        },
+        {
+          "type": "paragraph",
+          "text": "PWR tuân thủ nghiêm ngặt mối quan hệ neo “1 PWR = 1 độ quyền sản xuất năng lượng xanh”. Việc đúc PWR hoàn toàn được điều khiển bởi dữ liệu phát điện xanh có thể kiểm chứng trên chuỗi: Cảm biến IoT ngay lập tức thu thập dữ liệu phát điện của bộ biến tần quang điện và PPA năng lượng gió, đồng thời ghi dữ liệu đó vào chuỗi BSC sau chữ ký TEE và tổng hợp Oracle. Một PWR được tạo ra cho mỗi 1 kilowatt giờ phát điện. Theo mục tiêu M36, chúng tôi dự kiến ​​có công suất lắp đặt quang điện mặt trời 50MW, công suất thỏa thuận PPA năng lượng gió 20MW, hệ thống lưu trữ năng lượng hydro 5MW và hệ thống lưu trữ năng lượng pin lithium 30MWh. Những tài sản sản xuất năng lượng mới phân tán này sẽ được tổng hợp thành các nhà máy điện ảo trên chuỗi. Mô-đun này dự kiến ​​sẽ được triển khai thí điểm sau khi hoàn thành giai đoạn đầu tiên của quá trình xác minh sinh thái và tốc độ thực hiện sẽ tùy thuộc vào thông báo tại thời điểm đó."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "naec-10",
+          "text": "COMP · Mô-đun nghiên cứu tài sản năng lượng máy tính"
+        },
+        {
+          "type": "paragraph",
+          "text": "COMP có quyền sử dụng sức mạnh tính toán GPU, ASIC và FPGA. Chúng tôi triển khai nhiều loại nút sức mạnh điện toán trong cơ sở sản xuất, không chỉ phục vụ các nhu cầu nội bộ như thiết kế mô phỏng CFD máy bay và kiểm tra chất lượng hình ảnh AI mà còn cung cấp dịch vụ sức mạnh điện toán cho thế giới bên ngoài. Quy mô nút mục tiêu tới M36 bao gồm 500 nút GPU NVIDIA H100/H200, 200 nút A100, 300 máy khai thác ASIC, 50 nút FPGA và 100 nút điện toán biên. Mô-đun COMP sẽ khám phá đường dẫn mã thông báo được tiêu chuẩn hóa cho quyền sử dụng năng lượng tính toán. Nó hiện đang trong giai đoạn nghiên cứu và tốc độ triển khai phụ thuộc vào tiến độ xây dựng cơ sở hạ tầng điện toán và việc xác minh nhu cầu thị trường."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "naec-11",
+          "text": "CARB · Mô-đun nghiên cứu tài sản carbon"
+        },
+        {
+          "type": "paragraph",
+          "text": "CARB đảm bảo mức giảm phát thải CO2 đã được bên thứ ba xác minh và tuân thủ nghiêm ngặt các phương pháp Verra VCS v4.5 và Gold Standard GS4GGs. Quá trình đúc tiền được chia thành ba bước: thu thập dữ liệu, xác minh hàng quý và đúc mã thông báo. Mỗi tín chỉ carbon có thể chịu được kiểm toán độc lập. Với chứng nhận Verra VCS, dự án dự kiến ​​sẽ tạo ra khoảng 40.000 tín chỉ carbon mỗi năm. Mô-đun CARB hiện đang trong giai đoạn nghiên cứu và sẽ được ra mắt sau khi hệ thống theo dõi lượng khí thải carbon được bên thứ ba hoàn thành và xác minh."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "id": "naec-12",
+          "text": "ORDR · Mô-đun nghiên cứu quyền doanh thu đặt hàng máy bay"
+        },
+        {
+          "type": "paragraph",
+          "text": "ORDR nắm giữ quyền thu nhập của các hợp đồng mua bán máy bay và là mô-đun giàu trí tưởng tượng nhất của SkyHorizon Initiative trong tương lai. Chúng tôi dự định mã hóa các tài khoản phải thu trong tương lai của hợp đồng bán máy bay thành mã thông báo RWA. Mỗi hợp đồng tương ứng với một ORDR NFT chính, có thể được chia thành các mã thông báo phụ, cho phép các nhà đầu tư toàn cầu tham gia chia sẻ doanh thu của các dự án sản xuất máy bay thực với ngưỡng thấp. Cần nhấn mạnh rằng ORDR không được phát hành trong giai đoạn đầu và cũng không được sử dụng làm tài sản đăng ký trong giai đoạn đầu. Lộ trình ra mắt của nó là: sau khi công nghệ và các điều kiện tuân thủ hoàn thiện, nó sẽ được đăng ký trực tiếp trên chuỗi thông qua DApp của dự án, sau đó nó sẽ được liệt kê và lưu hành trên các sàn giao dịch tuân thủ toàn cầu ở giai đoạn sau. Sự ra mắt chính thức của mô-đun này sẽ được thông báo thêm vào thời điểm đó."
+        },
+        {
+          "type": "figure",
+          "src": "/whitepaper/asset-loop.webp",
+          "title": "Vòng khép kín sinh thái tài sản kỹ thuật số",
+          "caption": "Điện xanh, sức mạnh tính toán, tài sản carbon, quyền thu nhập đặt hàng và cổng quản trị cùng nhau tạo thành một chu kỳ giá trị có thể kiểm chứng được.",
+          "alt": "Vòng khép kín sinh thái tài sản kỹ thuật số"
+        }
+      ]
+    },
+    {
+      "id": "carbon",
+      "title": "Mô-đun nghiên cứu tính trung hòa carbon và tài sản carbon",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "carbon-01",
+          "text": "Theo dõi dấu chân carbon toàn bộ vòng đời"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chúng tôi nâng cấp việc quản lý tài sản carbon từ gánh nặng tuân thủ truyền thống thành trung tâm giá trị kinh doanh cốt lõi. Thông qua công nghệ blockchain, chúng tôi chuyển đổi kết quả giảm phát thải carbon của toàn bộ vòng đời sản xuất máy bay thành tài sản kỹ thuật số có thể kiểm chứng, giao dịch và cầm cố, hiện thực hóa mô hình kinh doanh đổi mới “sản xuất máy bay là tạo ra tài sản carbon”. Khả năng này là cơ sở giá trị của mô-đun nghiên cứu CARB."
+        },
+        {
+          "type": "paragraph",
+          "text": "Việc theo dõi dấu chân carbon của chúng tôi bao gồm toàn bộ vòng đời của máy bay từ nguyên liệu thô đến giao hàng và chuyến bay thử nghiệm. Trong giai đoạn thu mua nguyên liệu thô, lượng khí thải sản xuất và vận chuyển của hợp kim nhôm, sợi carbon và hợp kim titan được ghi lại thông qua Oracle khai báo sản phẩm môi trường EPD và theo dõi hậu cần của nhà cung cấp. Mỗi lô được tính khi đến nơi. Một chiếc máy bay thải ra tương đương khoảng 85 tấn carbon dioxide ở giai đoạn này. Trong giai đoạn sản xuất và chế biến, khí thải từ việc tiêu thụ điện của máy công cụ, phun VOC và chất làm lạnh điều hòa không khí được thu thập theo thời gian thực cứ sau 5 phút bằng đồng hồ đo thông minh và cảm biến khí (giám sát TVOC) của nhà máy. Mỗi máy nặng khoảng 120 tấn. Mức tiêu thụ nhiên liệu của băng thử động cơ trong giai đoạn thử nghiệm các bộ phận được ghi lại bằng đồng hồ đo lưu lượng, máy phân tích quá trình đốt cháy và giám sát khí thải. Mỗi chiếc nặng khoảng 30 tấn. Trong giai đoạn lắp ráp cuối cùng của máy hoàn chỉnh, mức tiêu thụ năng lượng toàn diện của dây chuyền vận chuyển và lắp ráp AGV trong nhà máy được ghi lại cho mỗi ca thông qua API hệ thống AGV và hệ thống giám sát mức tiêu thụ năng lượng. Một đơn vị duy nhất là khoảng 25 tấn. Mức tiêu thụ nhiên liệu của chuyến bay thử nghiệm trong giai đoạn bay thử nghiệm giao hàng (các mẫu xe điện sử dụng điện để sạc) được máy ghi dữ liệu chuyến bay ghi lại, khoảng 15 tấn/máy bay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Việc giảm phát thải quan trọng nhất đến từ liên kết khấu trừ năng lượng năng lượng mới. Mức giảm phát thải đạt được bằng cách thay thế năng lượng hóa thạch bằng quang điện và năng lượng gió được tích lũy ngay lập tức bằng cách nhân sản lượng điện IoT với hệ số phát thải của lưới NEPRA (tương đương 0,478 kg carbon dioxide mỗi kilowatt giờ). Phần đóng góp khấu trừ điện xanh của một chiếc máy bay là khoảng âm 180 tấn. Tổng hợp tất cả các giai đoạn, trong điều kiện sản xuất điện hoàn toàn xanh, lượng khí thải carbon ròng trong giai đoạn sản xuất của mỗi máy bay điện NEAM-E19 tương đương khoảng 95 tấn carbon dioxide, so với khoảng 275 tấn của sản xuất lưới truyền thống - đây là kết quả giảm 65% lượng khí thải carbon."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "carbon-02",
+          "text": "Xác minh ba bước về việc tạo tín chỉ carbon"
+        },
+        {
+          "type": "paragraph",
+          "text": "Việc phân bổ tín chỉ carbon của mô-đun nghiên cứu CARB sẽ tuân thủ nghiêm ngặt quy trình chuẩn hóa gồm ba bước là \"thu thập dữ liệu - xác minh hàng quý - đúc mã thông báo\" để đảm bảo rằng mỗi tín chỉ carbon có thể chịu được các cuộc kiểm toán độc lập. Ở bước đầu tiên, mạng cảm biến IoT sẽ thu thập tất cả dữ liệu nguồn carbon theo thời gian thực, cứ 5 phút một lần. Dữ liệu được TEE ký và tải lên chuỗi để lưu trữ giá trị băm. IPFS lưu trữ dữ liệu gốc để cơ quan kiểm toán truy cập độc lập. Ở bước thứ hai, SGS hoặc Bureau Veritas (chọn một trong hai để xác minh chéo) truy cập từ xa vào dữ liệu chứng chỉ trên chuỗi và tệp gốc IPFS mỗi quý, kiểm tra tính toán giảm phát thải thực tế, đưa ra tuyên bố xác minh, tải báo cáo xác minh lên IPFS và tải hàm băm lên chuỗi để hoàn tất việc lưu trữ chứng chỉ kép. Ở bước thứ ba, hợp đồng đúc sẽ đọc hàm băm của báo cáo xác minh trên chuỗi, xác minh tính hợp lệ của chữ ký và đúc nó theo tỷ lệ 1 tấn tương đương 1 xu."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "carbon-03",
+          "text": "Lộ trình tiếp cận thị trường carbon quốc tế"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chúng tôi đã lên kế hoạch năm lộ trình tiếp cận thị trường carbon quốc tế cho mô-đun CARB, sẽ được xúc tiến theo từng giai đoạn theo mức độ ưu tiên và sẽ được triển khai dần dần sau khi mô-đun nghiên cứu ra mắt chính thức. Nhóm carbon cơ bản của Giao thức Toucan có mức ưu tiên cao nhất và đăng ký Cơ quan đăng ký Verra sẽ được hoàn thành trước tiên; sau đó nó sẽ được kết nối với thị trường Tiêu chuẩn Vàng để nhận phần thưởng doanh thu chung SDG; trong trung hạn, nó sẽ được kết nối với thị trường carbon của các quốc gia Hồi giáo OIC và thị trường carbon tự nguyện NCCP của Pakistan. Nhịp độ tiến bộ của các lộ trình này phù hợp với kế hoạch triển khai tổng thể của mô-đun CARB."
+        }
+      ]
+    },
+    {
+      "id": "energy-compute",
+      "title": "Mô-đun nghiên cứu hợp tác năng lượng và năng lượng tính toán",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "energy-compute-01",
+          "text": "Logic kinh doanh vòng kín hợp tác"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vòng khép kín hợp tác năng lượng tính toán năng lượng là một trong những hướng đi sáng tạo nhất trong tương lai của SkyHorizon Initiative. Trong khi đáp ứng nhu cầu điện của ngành sản xuất máy bay, chúng tôi có thể chuyển đổi năng lượng xanh dư thừa thành doanh thu dịch vụ điện toán một cách thông minh, tạo thành lợi thế cạnh tranh độc đáo là \"tự trợ cấp chi phí sản xuất\". Vòng khép kín này mang lại cho các tài sản năng lượng xanh một lối thoát bổ sung có giá trị gia tăng cao bên cạnh việc “bán cho lưới điện” - chuyển đổi chúng thành các dịch vụ điện toán. Hai mô-đun nghiên cứu PWR và COMP là các phương tiện mang mã thông báo của vòng khép kín này và chúng sẽ dần dần được ra mắt sau giai đoạn xác minh sinh thái đầu tiên."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "energy-compute-02",
+          "text": "Triển khai trên chuỗi nhà máy điện ảo VPP"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chúng tôi có kế hoạch tổng hợp tất cả các tài sản sản xuất năng lượng mới phi tập trung - PPA quang điện, năng lượng gió, lưu trữ năng lượng - vào một nhà máy điện ảo trên chuỗi để đạt được điều phối tự động, phân phối doanh thu và các dịch vụ lưới điện thông qua hợp đồng thông minh. Ở lớp tổng hợp tài sản, hơn 500 bộ biến tần quang điện, hệ thống lưu trữ năng lượng 30MWh và năng lượng PPA năng lượng gió được tổng hợp vào trung tâm dữ liệu thông qua SCADA, sau đó được ghi vào chuỗi BSC thông qua Oracle. Ưu tiên lập kế hoạch tuân theo nguyên tắc \"sản xuất điện trước, nút điện toán thứ hai và thặng dư bán lưới điện\". Về mặt tương tác với lưới điện, chúng tôi đã đăng ký chứng chỉ dịch vụ điều chỉnh tần số NEPRA VPP và tham gia đấu thầu thị trường điện ngày tới và thời gian thực. Khả năng này cung cấp nền tảng vật lý vững chắc cho mô-đun nghiên cứu PWR."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "energy-compute-03",
+          "text": "Bốn con đường lưu thông giá trị"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vòng khép kín hợp tác năng lượng tính toán chứa bốn đường tuần hoàn giá trị đan xen. Đường dẫn A là dòng giá trị điện: sản xuất năng lượng mới tạo ra token PWR và điện được thanh lý trên thị trường giao dịch hoặc kiếm được thông qua VPP. Đường dẫn B là luồng giá trị năng lượng tính toán: điện xanh thúc đẩy hoạt động của các nút GPU và ASIC, đồng thời mã thông báo COMP thể hiện quyền sử dụng sức mạnh tính toán. Đường dẫn C là dòng giá trị carbon: Điện xanh thay thế năng lượng hóa thạch để tạo ra token CARB và hiện thực hóa chúng trên thị trường carbon quốc tế. Đường dẫn D là dòng giá trị sản xuất: sức mạnh tính toán hỗ trợ thiết kế mô phỏng CFD máy bay, nâng cao hiệu quả sản xuất và giao nhiều máy bay hơn mang lại nhiều đơn đặt hàng hơn, cuối cùng thúc đẩy sự tăng trưởng giá trị sinh thái của NAEC. Bốn đường dẫn này sẽ tạo thành một vòng khép kín có giá trị hoàn chỉnh sau khi mô-đun nghiên cứu được triển khai và NAEC đóng vai trò là lối vào quản trị xuyên suốt."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "energy-compute-04",
+          "text": "Tương lai tài chính của vòng lặp hợp tác khép kín"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dựa trên cơ chế tổng hợp nêu trên, hoạt động kinh doanh năng lượng và điện toán dự kiến sẽ đóng góp doanh thu gia tăng đáng kể trong dài hạn của dự án. Số tiền thu được này sẽ được mua lại và tiêu hủy theo tỷ lệ đã thỏa thuận, tạo thành một chu kỳ tích cực “tăng trưởng kinh doanh thực tế - thực hiện các mô-đun nghiên cứu - tăng tốc giảm phát NAEC”. Cần lưu ý rằng những dữ liệu này là mục tiêu lập kế hoạch dài hạn và việc thực hiện chúng phụ thuộc nhiều vào tiến độ thực hiện và điều kiện thị trường của bốn mô-đun nghiên cứu chính và không cấu thành cam kết về lợi nhuận ngắn hạn."
+        }
+      ]
+    },
+    {
+      "id": "ecosystem",
+      "title": "Kế hoạch hợp tác sinh thái",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "ecosystem-01",
+          "text": "Đối tác sản xuất và công nghệ"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chúng ta sẽ thiết lập hợp tác chuyển giao công nghệ và năng lực sản xuất với các công ty sản xuất hàng không như AVIC và COMAC, đồng thời được hưởng sự bảo vệ pháp lý của Hiệp định bảo hộ đầu tư song phương (BIT) trong khuôn khổ CPEC. Bằng cách kết nối với API của nền tảng AVIC MES, hệ thống thực thi sản xuất của chúng tôi có thể kết nối trực tiếp với cơ sở dữ liệu quy trình sản xuất hàng không hoàn thiện, rút ​​ngắn đáng kể chu kỳ tăng cường dây chuyền sản xuất. Chúng tôi cũng sẽ hợp tác với các tổ chức tài chính để phát triển các dịch vụ tài chính trong chuỗi cung ứng như tín dụng xanh và cho thuê tài chính, đồng thời xây dựng nền tảng vận hành và bảo trì kỹ thuật số bao gồm hệ thống giám sát thông minh, thuật toán đánh giá tình trạng pin và cơ chế bảo trì dự đoán để tạo thành một vòng khép kín sinh thái của các dịch vụ sản xuất hàng không với các tiêu chuẩn kỹ thuật thống nhất và phân bổ nguồn lực hiệu quả."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "ecosystem-02",
+          "text": "Đối tác cơ sở hạ tầng Blockchain"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chúng tôi đã thiết lập hợp tác kỹ thuật với các bên cơ sở hạ tầng blockchain cốt lõi như BNB Chain Foundation và Chainlink để đảm bảo sự ổn định và bảo mật của kiến trúc chuỗi đơn BSC. Mạng oracle Chainlink xây dựng một hệ thống hợp đồng thông minh lai cho chúng tôi để đảm bảo rằng dữ liệu IoT như sản xuất năng lượng tái tạo và trạng thái vận hành thiết bị lưu trữ năng lượng có thể đạt được xác minh đáng tin cậy trên chuỗi. Chúng tôi tích hợp với các giao thức lưu trữ phân tán như IPFS và Arweave để đạt được khả năng lưu trữ vĩnh viễn các tệp kiểm tra chính và dữ liệu gốc. Các đối tác cơ sở hạ tầng này cung cấp cơ sở kỹ thuật vững chắc cho các hợp đồng phiên bản cố định và lưu trữ chứng chỉ trên chuỗi của SkyHorizon Initiative."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "ecosystem-03",
+          "text": "Hợp tác xây dựng sinh thái kinh doanh carbon"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chúng tôi đã thiết lập cầu nối trao đổi dữ liệu với các tổ chức giảm phát thải được chứng nhận quốc tế như Verra và Gold Standard, đồng thời lập kế hoạch đóng gói tín chỉ carbon cho các mô-đun nghiên cứu CARB. Hệ thống tài khoản carbon cấp doanh nghiệp được xây dựng thông qua DID, hỗ trợ người dùng cam kết điểm carbon để tham gia vào các ưu đãi sinh thái và thực hiện trao đổi hai chiều về quyền môi trường và các công cụ tài chính trên chuỗi. Chúng tôi cũng đang hợp tác với Toucan Protocol để lập kế hoạch thanh khoản cho bể chứa carbon trên chuỗi và kết nối với Sàn giao dịch phát thải carbon Thâm Quyến và Sàn giao dịch năng lượng châu Âu (EEX) với thị trường giao dịch carbon toàn cầu, đặt nền tảng cho việc triển khai lâu dài mô-đun CARB."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "ecosystem-04",
+          "text": "Sức mạnh tính toán và hợp tác sinh thái AI"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chúng tôi làm việc với các nhà cung cấp GPU, nhà phát triển mô hình AI và các tổ chức nghiên cứu khoa học để xây dựng hệ sinh thái dịch vụ năng lượng điện toán và lên kế hoạch lộ trình giao dịch tiêu chuẩn hóa cho quyền sử dụng năng lượng điện toán cho các mô-đun nghiên cứu COMP. Cho thuê sức mạnh điện toán bên ngoài nhắm đến ba kịch bản chính: suy luận AI, gia công đào tạo mô hình lớn và hợp tác với các tổ chức nghiên cứu khoa học. Chúng tôi dự định thành lập quỹ hỗ trợ nhà phát triển để khuyến khích các bên thứ ba xây dựng các ứng dụng phái sinh như tối ưu hóa lập lịch sức mạnh tính toán và tăng tốc tạo bằng chứng ZK dựa trên COMP, nhằm phát triển một hệ sinh thái để triển khai lâu dài các mô-đun nghiên cứu."
+        }
+      ]
+    },
+    {
+      "id": "governance",
+      "title": "quản trị cộng đồng",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "governance-01",
+          "text": "Định vị Quản trị: Biểu quyết Gợi ý và Hiển thị Kết quả"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quản trị cộng đồng của SkyHorizon Initiative áp dụng mô hình \"bỏ phiếu gợi ý + hiển thị kết quả\" thay vì thực hiện hoàn toàn tự động trên chuỗi. Chúng tôi cố tình không cho phép bỏ phiếu quản trị trực tiếp kích hoạt việc thực hiện tự động các hợp đồng thông minh. Lý do là: trong giai đoạn đầu, hệ sinh thái vẫn còn ở giai đoạn đầu. Các quyết định quan trọng đòi hỏi phải có đủ khả năng tranh luận chuyên nghiệp và phán đoán thận trọng. Quản trị hoàn toàn tự động dễ bị ảnh hưởng bởi những cảm xúc ngắn hạn hoặc thao tác ác ý. Vì vậy, kết quả bình chọn của cộng đồng sẽ là tài liệu tham khảo quan trọng cho việc ra quyết định của nhóm dự án. Nhóm nòng cốt sẽ thực hiện một cách cẩn thận dựa trên ý kiến ​​chuyên môn và yêu cầu tuân thủ, đồng thời kết quả thực hiện sẽ được công bố công khai cho toàn thể cộng đồng. Mô hình này không chỉ duy trì được ý thức tham gia và tiếng nói của cộng đồng mà còn duy trì được tính chuyên nghiệp và mạnh mẽ trong việc ra quyết định."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "governance-02",
+          "text": "quyền đề xuất"
+        },
+        {
+          "type": "paragraph",
+          "text": "Các thành viên cộng đồng nắm giữ NAEC có đủ điều kiện để gửi đề xuất cải thiện sinh thái. Phạm vi của các đề xuất bao gồm các vấn đề chính như đề xuất tỷ lệ phân bổ doanh thu, đề xuất giới thiệu dự án hợp tác, đề xuất về thời gian khởi động mô-đun nghiên cứu và đề xuất chiến lược phân bổ tài nguyên sinh thái. Các đề xuất phải vượt qua đánh giá sơ bộ trước khi bước vào giai đoạn biểu quyết. Tất cả các đề xuất hợp lệ phải bao gồm phân tích khả thi về mặt kỹ thuật và tính toán mô hình kinh tế, đồng thời được công bố trên nền tảng quản trị sau khi được quản trị viên cộng đồng xem xét chính thức. Đề xuất này không có tính thực thi nhưng đóng vai trò như một phương tiện để bày tỏ ý kiến ​​tập thể của cộng đồng để nhóm dự án tham khảo khi ra quyết định."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "governance-03",
+          "text": "cơ chế bỏ phiếu"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chúng tôi áp dụng cơ chế bỏ phiếu có trọng số linh hoạt, trong đó trọng số biểu quyết bằng số lượng mã thông báo nhân với hệ số thời lượng đặt cược - mã thông báo được cam kết trong hơn 180 ngày có thể nhận được gấp 1,5 lần trọng lượng biểu quyết để khuyến khích những người nắm giữ dài hạn tham gia quản trị. Thời gian bình chọn được ấn định là 7 ngày. Sau khi cuộc bình chọn kết thúc, kết quả sẽ được hiển thị công khai trên nền tảng quản trị, bao gồm sự tham gia, tỷ lệ tán thành và phân phối ý kiến ​​cộng đồng. Nhóm nòng cốt sẽ đưa ra ý kiến ​​thực hiện bằng văn bản hoặc lý do tạm dừng từng đề xuất có tỷ lệ bỏ phiếu cao để đảm bảo rằng “mọi phiếu bầu đều có phản hồi”. Cơ chế này cho phép ý kiến ​​của cộng đồng thực sự tác động đến hướng ra quyết định, đồng thời tránh những rủi ro không thể khắc phục được do việc thực thi tự động trên chuỗi gây ra."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "governance-04",
+          "text": "Kho bạc quản trị"
+        },
+        {
+          "type": "paragraph",
+          "text": "Phần doanh thu sinh thái của nền tảng đã được thỏa thuận sẽ được đưa vào kho bạc quản trị một cách thường xuyên. Các thành viên cộng đồng có thể đưa ra đề xuất về phương hướng sử dụng quỹ thông qua việc bỏ phiếu gợi ý. Đơn đăng ký sử dụng quỹ được nhóm nòng cốt triển khai cẩn thận dựa trên ý kiến ​​của cộng đồng và đánh giá tuân thủ, đồng thời báo cáo sử dụng quỹ được phát hành thường xuyên cho toàn bộ cộng đồng và chịu sự giám sát của tất cả chủ sở hữu. Sự tồn tại của kho quản trị cho phép hệ sinh thái SkyHorizon Initiative có khả năng tự phát triển - khi cộng đồng xác định các cơ hội hoặc rủi ro thị trường mới, cộng đồng có thể hướng dẫn nhóm dự án huy động các nguồn lực để phản hồi thông qua bỏ phiếu gợi ý và việc thực hiện quyết định cuối cùng luôn phải chịu sự kiểm tra kép về tính chuyên nghiệp và tuân thủ."
+        }
+      ]
+    },
+    {
+      "id": "roadmap",
+      "title": "Lộ trình dự án",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "roadmap-01",
+          "text": "Kế hoạch tổng thể bốn giai đoạn"
+        },
+        {
+          "type": "paragraph",
+          "text": "SkyHorizon Initiative áp dụng lộ trình thăng tiến gồm bốn giai đoạn thận trọng. Mỗi giai đoạn đều có mục tiêu và ranh giới rõ ràng và sẽ không bao giờ mở rộng một cách mù quáng khi điều kiện chưa trưởng thành. Bốn giai đoạn này là: chuẩn bị phát hành, đăng ký lần đầu, xác minh sinh thái và mở rộng điều kiện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giai đoạn đầu tiên là giai đoạn chuẩn bị phát hành. Cốt lõi là hoàn thành việc xây dựng tuân thủ và bảo mật cơ bản, bao gồm phát triển hợp đồng thông minh phiên bản cố định BSC và ba vòng kiểm toán, xác minh chính thức, ứng dụng tuân thủ và chứng nhận hộp cát SECP, phát hành nguồn gốc NAEC và chuẩn bị kỹ thuật cho DApp và ví của dự án. Giai đoạn này sẽ không được bán ra công chúng mà chỉ đặt nền tảng vững chắc về sự an toàn và tuân thủ cho lần đăng ký đầu tiên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giai đoạn thứ hai là giai đoạn đăng ký ban đầu, cốt lõi là giai đoạn đăng ký công khai đầu tiên của NAEC. Những người tham gia đăng ký trực tiếp trên chuỗi thông qua DApp của dự án, hỗ trợ thanh toán USDT và BNB và mã thông báo sẽ được nhận ngay sau khi đăng ký. Giai đoạn này tập trung vào sự khởi đầu ban đầu của cộng đồng và xây dựng những người tham gia sớm. Nó không cam kết ra mắt DEX công khai và tạo thị trường thanh khoản, cho phép NAEC hoàn thành bước đầu tiên khám phá giá trị trong một môi trường được kiểm soát."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giai đoạn thứ ba là giai đoạn xác minh sinh thái, cốt lõi là xác minh hoạt động thực tế của cơ chế quản lý và giảm phát NAEC. Quản trị bỏ phiếu đề xuất được thực hiện trực tuyến, cơ chế mua lại và phá hủy doanh nghiệp được triển khai và bốn mô-đun nghiên cứu chính (PWR, COMP, CARB, ORDR) tham gia R&D và thí điểm. Giai đoạn này là một thử nghiệm thực sự của toàn bộ mô hình kinh tế. Chỉ khi cơ chế cốt lõi được xác minh là có hiệu quả thì dự án mới đủ điều kiện để mở rộng hơn nữa."
+        },
+        {
+          "type": "paragraph",
+          "text": "Giai đoạn thứ tư là giai đoạn mở rộng điều kiện. Cốt lõi là giải phóng dần giá trị của mô-đun nghiên cứu sau khi các điều kiện nói trên đã trưởng thành. PWR, COMP, CARB và ORDR sẽ được triển khai lần lượt sau khi các điều kiện kỹ thuật và tuân thủ hoàn thiện và được xác nhận bởi quy trình quản trị cộng đồng. ORDR sẽ được đăng ký trực tiếp trên chuỗi thông qua DApp của dự án và sẽ được liệt kê trên các sàn giao dịch tuân thủ toàn cầu ở giai đoạn sau. Giai đoạn này được mở và tốc độ của nó được xác định bởi cả điều kiện thực tế và sự đồng thuận của cộng đồng."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "roadmap-02",
+          "text": "cột mốc quan trọng"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chúng tôi đặt ra những cột mốc quan trọng tương ứng với từng giai đoạn. Các sản phẩm cốt lõi trong giai đoạn chuẩn bị phát hành bao gồm:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quá trình triển khai và kiểm tra hợp đồng thông minh phiên bản cố định BSC đã được thông qua (không có lỗ hổng Cao/Nghiêm trọng), hoàn tất xác minh chính thức của Certora, thư phê duyệt hộp cát SECP và ý kiến pháp lý về tuân thủ, phát hành NAEC, dự án DApp và ví phổ thông (ví tương thích BSC như MetaMask, Trust Wallet, v.v.) đã hoàn tất."
+        },
+        {
+          "type": "paragraph",
+          "text": "Việc phân phối cốt lõi của giai đoạn đăng ký đầu tiên bao gồm: mở kênh đăng ký DApp của dự án, tích hợp thanh toán USDT và BNB, xác minh cơ chế đăng ký tức thì và thành lập lứa người tham gia cộng đồng đầu tiên."
+        },
+        {
+          "type": "paragraph",
+          "text": "Việc thực hiện cốt lõi của giai đoạn xác minh sinh thái bao gồm: khởi động quản trị bỏ phiếu mang tính gợi ý, thực hiện và thông báo công khai về việc mua lại và phá hủy doanh nghiệp đầu tiên cũng như các nguyên mẫu kỹ thuật và thí điểm của bốn mô-đun nghiên cứu chính."
+        },
+        {
+          "type": "paragraph",
+          "text": "Việc phân phối cốt lõi của giai đoạn mở rộng có điều kiện bao gồm: triển khai liên tiếp các mô-đun nghiên cứu, đăng ký ORDR thông qua chuỗi DApp và liệt kê các sàn giao dịch tuân thủ khi điều kiện đã hoàn thiện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chúng tôi không bỏ qua các cuộc kiểm tra bảo mật, phê duyệt tuân thủ hoặc xác minh cơ chế chỉ để đáp ứng thời hạn. Nếu điều kiện ở một giai đoạn nhất định không được đáp ứng, chúng tôi sẽ chủ động hoãn lại cho đến khi điều kiện chín muồi. Phương thức khuyến mãi “theo điều kiện” chứ không phải “theo thời gian” này là cam kết long trọng nhất của chúng tôi đối với người tham gia."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "roadmap-03",
+          "text": "Lập kế hoạch nguồn lực nhóm"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quy mô nhóm dần dần mở rộng qua bốn giai đoạn, bắt đầu từ nhóm kỹ thuật cốt lõi trong giai đoạn chuẩn bị phát hành đến hình thành ma trận công nghệ, tuân thủ, sản phẩm và cộng đồng hoàn chỉnh trong giai đoạn mở rộng có điều kiện. Nhóm blockchain và hợp đồng thông minh tập trung vào tính bảo mật và tính ổn định của hợp đồng phiên bản cố định BSC; nhóm cơ sở hạ tầng phụ trợ đảm bảo hoạt động đáng tin cậy của DApps và dịch vụ dữ liệu; nhóm số hóa sản xuất và IoT công nghiệp thúc đẩy việc tải dữ liệu tài sản vật chất lên chuỗi; đội ngũ tuân thủ tài chính và pháp lý đảm bảo rằng mọi bước đều tuân thủ các quy định của địa phương; nhóm sản phẩm và cộng đồng chịu trách nhiệm về trải nghiệm của người tham gia và xây dựng cộng đồng."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "roadmap-04",
+          "text": "ngân sách theo từng giai đoạn"
+        },
+        {
+          "type": "paragraph",
+          "text": "Phân bổ ngân sách tuân theo nguyên tắc “bảo mật và tuân thủ là trên hết”. Kiểm tra hợp đồng và các ứng dụng tuân thủ trong giai đoạn chuẩn bị phát hành chiếm tỷ lệ cao nhất, tiếp theo là phát triển DApp và tích hợp thanh toán trong giai đoạn đăng ký đầu tiên, tiếp theo là vận hành cơ chế và phát triển mô-đun nghiên cứu trong giai đoạn xác minh sinh thái, triển khai mô-đun và mở rộng thị trường trong giai đoạn mở rộng có điều kiện như các khoản đầu tư dài hạn. Ngân sách cụ thể sẽ được điều chỉnh linh hoạt dựa trên tiến độ thực tế của từng giai đoạn và sẽ được công bố tới cộng đồng thông qua các báo cáo quản trị."
+        }
+      ]
+    },
+    {
+      "id": "compliance",
+      "title": "Thiết kế khung tuân thủ",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "compliance-01",
+          "text": "Tổng quan về cơ cấu pháp lý"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chúng tôi đã thiết lập cấu trúc pháp lý ba bên gồm tổ chức phát hành mã thông báo BVI, một công ty sản xuất của Pakistan và một công ty điều hành ở Hồng Kông để đạt được sự tách biệt rõ ràng giữa việc cách ly tài sản, hoạt động của tổ chức và thu lợi nhuận."
+        },
+        {
+          "type": "paragraph",
+          "text": "Với tư cách là nhà phát hành mã thông báo và bên nhận chuyển nhượng các tài khoản phải thu, tổ chức BVI (SkyHorizon Aviation Limited) dựa vào hệ thống pháp lý hoàn thiện ở nước ngoài và khung pháp lý VASP của Quần đảo Virgin thuộc Anh để đạt được sự tách biệt về việc bán tài sản thực sự, để các quyền và lợi ích trên chuỗi của nhà đầu tư không bị tổn hại do rủi ro hoạt động của các tổ chức sản xuất ở Pakistan;"
+        },
+        {
+          "type": "paragraph",
+          "text": "Công ty Sản xuất Pakistan (NEAM Manufacturing Pvt. Ltd.) chịu trách nhiệm về các hoạt động sản xuất máy bay và ký kết hợp đồng mua bán, chịu sự điều chỉnh của Luật Công ty SECP và PCAA, đồng thời thực hiện chia cổ tức về thuế Khu kinh tế đặc biệt CPEC;"
+        },
+        {
+          "type": "paragraph",
+          "text": "Là trung tâm vận hành dự án tổng thể, thanh toán quốc tế và thu lợi nhuận, công ty điều hành Hồng Kông (SkyHorizon Operations HK Ltd.) tận dụng hệ thống thuế đơn giản của Hồng Kông (thuế lợi nhuận 16,5%), không có kiểm soát ngoại hối và là trung tâm tài chính quốc tế để điều phối việc phân bổ vốn tuân thủ giữa các tổ chức phát hành BVI và các công ty sản xuất Pakistan."
+        },
+        {
+          "type": "paragraph",
+          "text": "Các quỹ đi theo dòng khép kín của \"nhà đầu tư - tổ chức BVI (tài trợ bằng token) - Công ty điều hành Hồng Kông (phân bổ quỹ) - Công ty sản xuất Pakistan (đầu tư sản xuất) - biên lai bán máy bay - Công ty điều hành Hồng Kông (thu lợi nhuận) - Tổ chức BVI (cổ tức bằng token) - nhà đầu tư\" và mọi liên kết đều được chứng kiến ​​bởi các công ty luật và tổ chức kiểm toán độc lập. Cấu trúc này đảm bảo rằng bất kể biến động chính trị hoặc quy định nào xảy ra ở Pakistan, lợi ích của nhà đầu tư đối với tài sản trên chuỗi đều được các pháp nhân nước ngoài của BVI bảo vệ độc lập."
+        },
+        {
+          "type": "figure",
+          "src": "/whitepaper/legal-structure.webp",
+          "title": "Cơ cấu pháp lý và chuyển giao tài sản giữa ba nơi",
+          "caption": "Cơ quan phát hành BVI, lớp sản xuất ở Pakistan và lớp vận hành ở Hồng Kông phân chia lao động của họ và kết nối tài sản trên chuỗi với thị trường tuân thủ thông qua các mối quan hệ hợp đồng.",
+          "alt": "Cơ cấu pháp lý và chuyển giao tài sản giữa ba nơi"
+        }
+      ]
+    },
+    {
+      "id": "risk",
+      "title": "Phân tích rủi ro và ứng phó",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "risk-01",
+          "text": "Rủi ro cốt lõi và biện pháp giảm thiểu"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chúng tôi trung thực về các rủi ro khác nhau mà dự án gặp phải và thiết kế các biện pháp giảm thiểu cụ thể cho từng loại rủi ro. Về rủi ro chính sách pháp lý, nếu SECP đột nhiên cấm phát hành tài sản kỹ thuật số hoặc Pakistan thực hiện lệnh cấm toàn diện đối với tiền điện tử, chúng tôi sẽ phản ứng bằng cách tách biệt tài sản ở nước ngoài của các thực thể BVI, kích hoạt cơ cấu hoạt động dự phòng của Hồng Kông trong vòng 48 giờ, tiếp tục liên lạc với ban quản lý cấp cao của SECP và đăng ký chứng chỉ sandbox vào ngày đầu tiên. Về rủi ro bảo mật hợp đồng thông minh, nếu một lỗ hổng lớn bị tấn công và dẫn đến mất tiền, chúng tôi sẽ phản hồi thông qua ba vòng kiểm toán độc lập (Trail of Bits, CertiK, PeckShield), xác minh chính thức của Certora, tiền thưởng trị giá 1 triệu đô la cho lỗi và bảo hiểm trên chuỗi Nexus Mutual. Vì hợp đồng áp dụng thiết kế phiên bản cố định nên nó không thể bị giả mạo sau khi triển khai, điều này giúp loại bỏ một cách máy móc nguy cơ \"bên dự án thực hiện các sửa đổi có ác ý đối với hợp đồng sau này\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "Về rủi ro tuân thủ FATF, nếu Pakistan quay trở lại danh sách xám của FATF và các đối tác quốc tế từ chối giao dịch, chúng tôi sẽ phản hồi thông qua một bộ đầy đủ các hệ thống AML/KYC, giám sát trên chuỗi nền tảng kép Chainalysis và Elliptic, chủ động báo cáo cho FMU và bảo vệ cách ly tài sản ở nước ngoài. Về rủi ro thao túng dữ liệu của Oracle, nếu dữ liệu IoT bị giả mạo và dữ liệu sai được tải lên chuỗi, chúng tôi sẽ xử lý thông qua sự đồng thuận của Oracle 3 nút, chống giả mạo phần cứng TEE, cộng hoặc trừ 15% lọc bất thường và kiểm tra tại chỗ ngẫu nhiên thường xuyên của bên thứ ba. Về nguy cơ leo thang kiểm soát ngoại hối, nếu SBP thắt chặt toàn diện dòng ngoại hối chảy ra và khiến các quỹ mã thông báo xuyên biên giới bị chặn, chúng tôi sẽ ứng phó thông qua kế hoạch phản ứng ngoại hối ba cấp và chuyển tài sản ra nước ngoài. Về rủi ro trì hoãn lịch trình sản xuất, nếu sự chậm trễ trong sản xuất máy bay ảnh hưởng đến tốc độ triển khai mô-đun nghiên cứu, chúng tôi sẽ công bố rõ ràng rủi ro chậm trễ trong các tài liệu liên quan và sử dụng phương pháp cải tiến \"theo điều kiện\" để đảm bảo rằng mô-đun sẽ chỉ được triển khai khi các điều kiện đã hoàn thiện."
+        },
+        {
+          "type": "paragraph",
+          "text": "Về rủi ro khi triển khai mô-đun nghiên cứu, PWR, COMP, CARB và ORDR là các mô-đun nghiên cứu tiếp theo và việc triển khai chúng là không chắc chắn. Chúng tôi quản lý rủi ro này bằng cách đánh dấu rõ ràng bản chất nghiên cứu của mình, không đưa ra cam kết ban đầu và xác nhận thời điểm ra mắt thông qua các thủ tục quản trị cộng đồng. Những người tham gia phải hiểu đầy đủ rằng khoản nắm giữ ban đầu là mã thông báo quản trị NAEC và việc phát hành giá trị của mô-đun nghiên cứu là có tính chất chuyển tiếp và có điều kiện, đồng thời không cấu thành bất kỳ cam kết doanh thu nào."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "risk-02",
+          "text": "giá trị doanh nghiệp dự kiến"
+        },
+        {
+          "type": "paragraph",
+          "text": "Giá trị thương mại của SkyHorizon Initiative dựa trên hoạt động kinh doanh sản xuất máy bay năng lượng mới thực sự."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong giai đoạn đầu, hỗ trợ giá trị của NAEC đến từ cam kết mua lại và tiêu hủy của doanh nghiệp sản xuất dự án và sự tham gia quản trị của cộng đồng. Với việc xác minh sinh thái và mở rộng điều kiện, bốn mô-đun nghiên cứu chính sẽ dần giải phóng giá trị, hình thành một chu kỳ tích cực \"triển khai mô-đun nghiên cứu-tăng trưởng kinh doanh vật chất-tăng tốc giảm phát NAEC\". Cần phải nhấn mạnh rằng chúng tôi không đưa ra bất kỳ cam kết nào về lợi nhuận ngắn hạn mà tập trung vào việc xây dựng một hệ sinh thái tài sản kỹ thuật số bền vững lâu dài với sự hỗ trợ của ngành thực sự. Mọi kỳ vọng về doanh thu phải dựa trên tiến độ kinh doanh thực tế của dự án và sự đồng thuận của cộng đồng."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Câu hỏi thường gặp",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "faq-01",
+          "text": "1. Làm thế nào để tham gia đăng ký NAEC? Tôi cần chuẩn bị loại ví nào?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Việc tham gia đăng ký lần đầu tiên của NAEC thật dễ dàng. Bạn chỉ cần chuẩn bị một ví tương thích với chuỗi BSC, chẳng hạn như MetaMask (Ví Little Fox) hoặc Ví Trust và thêm BSC Mainnet (Chuỗi thông minh BNB) vào ví. Khi bạn đã sẵn sàng, hãy mở DApp của dự án SkyHorizon Initiative, kết nối ví của bạn và nhập trang đăng ký. Toàn bộ quá trình không yêu cầu đăng ký tài khoản hoặc gửi thông tin phức tạp (ngoại trừ KYC cơ bản). Ví là cổng thông tin nhận dạng và tài sản của bạn. Nếu bạn không quen với các hoạt động ví, DApp sẽ cung cấp hướng dẫn chi tiết cho người mới sử dụng để hướng dẫn bạn từng bước."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "faq-02",
+          "text": "2. Phương thức thanh toán nào được hỗ trợ? Tôi có thể đăng ký bằng USDT hoặc BNB không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vâng. Đăng ký đầu tiên của NAEC hỗ trợ hai phương thức thanh toán là USDT và BNB, cả hai đều được hoàn thành trên mạng chính BSC. Bạn chỉ cần đảm bảo rằng bạn có đủ USDT hoặc BNB trong ví của mình (và một lượng nhỏ BNB làm phí xử lý trên chuỗi, có thể được nhóm dự án trợ cấp), chọn phương thức thanh toán trên trang đăng ký DApp, nhập số tiền đăng ký và xác nhận giao dịch. Giá đăng ký và tỷ giá hối đoái sẽ được hiển thị ngay lập tức trên trang đăng ký, khiến chúng trở nên công khai và minh bạch."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "faq-03",
+          "text": "3. Khi nào mã thông báo sẽ đến sau khi đăng ký?"
+        },
+        {
+          "type": "paragraph",
+          "text": "NAEC áp dụng cơ chế thanh toán tức thời. Khi bạn hoàn tất và xác nhận giao dịch đăng ký trong DApp, hợp đồng thông minh sẽ ngay lập tức gửi NAEC tương ứng đến địa chỉ ví của bạn, thường có thể nhìn thấy trong ví trong vòng vài giây. Toàn bộ quá trình được thực hiện hoàn toàn tự động trên chuỗi, không cần xem xét thủ công, không phải chờ đợi và không bị chậm trễ hoặc bị treo. Bạn có thể kiểm tra hồ sơ giao dịch đăng ký và trạng thái đến của mã thông báo bất kỳ lúc nào trên trình duyệt chuỗi khối BSC (BscScan) và mọi thứ đều công khai và có thể kiểm chứng."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "faq-04",
+          "text": "4. NAEC có được niêm yết trên sàn giao dịch không? Khi nào tôi có thể giao dịch?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong giai đoạn đầu tiên, chúng tôi dự kiến sẽ ra mắt 10 CEX hàng đầu thế giới trong vòng 6 đến 9 tháng, bao gồm ít nhất một nền tảng giao dịch hàng đầu. Thời gian ra mắt cụ thể sẽ phụ thuộc vào tiến độ dự án, đánh giá tuân thủ và lịch trao đổi. Nhóm sẽ nhanh chóng đồng bộ những diễn biến mới nhất thông qua các kênh chính thức. Trước khi ra mắt chính thức, NAEC chỉ có thể được đăng ký thông qua DApp chính thức. Hãy nhớ tham gia thông qua liên kết được công bố trên trang web chính thức và cẩn thận với các trang web lừa đảo và các cặp giao dịch giả mạo."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "faq-05",
+          "text": "5. Hiện tại có thể mua PWR, COMP, CARB và ORDR không?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Không. PWR, COMP, CARB và ORDR là bốn mô-đun nghiên cứu tiếp theo chính. Chỉ mã thông báo quản trị NAEC mới được phát hành trong vấn đề này. Bốn mô-đun này đã hoàn tất thiết kế giải pháp kỹ thuật và trình diễn lộ trình tuân thủ nhưng sẽ không được phát hành trong giai đoạn đầu và cũng sẽ không được sử dụng làm tài sản đăng ký trong giai đoạn đầu. Chỉ khi cơ sở hạ tầng kỹ thuật và các điều kiện pháp lý tương ứng với mô-đun đã hoàn thiện và được xác nhận bởi quy trình quản trị cộng đồng thì nó mới dần dần được triển khai. Trong số đó, ORDR sẽ được đăng ký trực tiếp trên chuỗi thông qua DApp của dự án và sẽ được liệt kê trên các sàn giao dịch tuân thủ toàn cầu ở giai đoạn sau. Với tư cách là chủ sở hữu NAEC, bạn sẽ nhận được quyền truy cập ưu tiên vào các mô-đun nghiên cứu này khi chúng ra mắt."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "faq-06",
+          "text": "6. Rủi ro khi tham gia là gì? Tôi nên xem những rủi ro này như thế nào?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chúng ta phải trung thực về những rủi ro."
+        },
+        {
+          "type": "listItem",
+          "text": "Đầu tiên, rủi ro về chính sách pháp lý: chính sách pháp lý đối với tài sản kỹ thuật số ở các khu vực pháp lý khác nhau có thể thay đổi, điều này có thể ảnh hưởng đến việc phát hành và lưu hành mã thông báo."
+        },
+        {
+          "type": "listItem",
+          "text": "Thứ hai, rủi ro khi thực hiện dự án: Sản xuất máy bay năng lượng mới là một ngành vật chất phức tạp với nhiều yếu tố không chắc chắn như tiến độ, chi phí và thị trường."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hãy đảm bảo chỉ tham gia với số tiền mà bạn có thể đủ khả năng để mất, đồng thời hiểu đầy đủ về dự án và tìm kiếm lời khuyên chuyên nghiệp trước khi tham gia. Những gì chúng tôi hứa là tính minh bạch, thận trọng và sự chứng thực thực sự của ngành chứ không phải sự đảm bảo về thu nhập."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "id": "faq-07",
+          "text": "7. Dự án bảo vệ sự an toàn cho tài sản của tôi như thế nào?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chúng tôi đảm bảo an toàn cho tài sản của người tham gia từ hai cấp độ: cơ cấu pháp lý và cơ cấu kỹ thuật. Ở cấp độ pháp lý, tổ chức phát hành BVI thực hiện cách ly việc bán thực, công ty điều hành ở Hồng Kông điều phối việc phân bổ vốn, tài sản không bị hư hại do rủi ro hoạt động của công ty sản xuất Pakistan và quyền và lợi ích của các hợp đồng thương mại được bảo vệ thông qua trọng tài bởi Trung tâm Trọng tài Quốc tế Hồng Kông (HKIAC). Ở cấp độ kỹ thuật, tất cả các hợp đồng cốt lõi đều áp dụng thiết kế phiên bản cố định và không thể bị giả mạo hoặc nâng cấp sau khi triển khai, điều này giúp loại bỏ một cách máy móc khả năng “nhóm dự án sửa đổi hợp đồng muộn để làm điều ác”; hợp đồng phải vượt qua ba vòng kiểm tra độc lập của Trail of Bits, CertiK và PeckShield cũng như xác minh chính thức của Certora trước khi đưa lên mạng; Gnosis Safe 4-of-7 ngưỡng đa chữ ký được sử dụng để kiểm soát quỹ; nó được trang bị khoản tiền thưởng lỗi trị giá 1 triệu USD và bảo hiểm trên chuỗi Nexus Mutual. Mã thông báo của bạn luôn ở trong ví của riêng bạn và bạn kiểm soát khóa riêng mà dự án không thể chạm vào."
+        }
+      ]
+    },
+    {
+      "id": "patents",
+      "title": "Phụ lục: Sáu đổi mới sáng chế cốt lõi",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Dự án này tập trung vào vòng khép kín giá trị thực của \"công nghiệp vật lý + Web3\" và đưa ra sáu cải tiến cốt lõi về bằng sáng chế, bao gồm sáu hướng chính là quản lý năng lượng, phái sinh tài chính, truy xuất nguồn gốc dữ liệu, tính toàn vẹn dữ liệu, tuân thủ tài sản được mã hóa và số hóa tín dụng có chủ quyền. Những đổi mới này cung cấp một con hào kỹ thuật để triển khai lâu dài bốn mô-đun nghiên cứu chính."
+        },
+        {
+          "type": "listItem",
+          "text": "Một, Cơ chế đốt tự chứng nhận Năng lượng xanh (GPAPB), số phân loại G06Q50/06 chuỗi khối quản lý năng lượng. Tiêu thụ điện xanh kích hoạt các hoạt động nguyên tử gồm ba bước: hủy chứng chỉ điện xanh, đúc chứng chỉ carbon và cập nhật thuộc tính chứng chỉ đơn hàng. Nó không thể bị giả mạo và là cơ sở cho các tiêu chuẩn chứng nhận tính trung hòa carbon và định giá phí bảo hiểm xanh trong ngành sản xuất."
+        },
+        {
+          "type": "listItem",
+          "text": "Thứ hai, tính toán các hợp đồng tương lai liên kết tài sản kép (CPLF), số phân loại USPTO 705/35 và 705/37 phái sinh tài chính. Một hợp đồng duy nhất thực hiện phòng ngừa rủi ro tự động theo thời gian thực giữa hợp đồng tương lai năng lượng và hợp đồng tương lai năng lượng điện toán, phòng ngừa rủi ro biến động năng lượng điện toán năng lượng và cải thiện việc sử dụng nút."
+        },
+        {
+          "type": "listItem",
+          "text": "Thứ ba, Giao thức DNA phân tử carbon sản xuất máy bay (AMCDP), số phân loại G06F16/23 truy xuất nguồn gốc dữ liệu chuỗi khối. Nhận dạng DNA carbon trên chuỗi cấp độ một phần cộng với sổ cái carbon đầy đủ của vòng đời cùng với việc khai báo tự động CBAM tạo thành một rào cản tuân thủ xuất khẩu và là cơ sở để định giá ưu đãi ESG."
+        },
+        {
+          "type": "listItem",
+          "text": "Thứ tư, Giao thức xác minh bất biến dữ liệu nhiều lớp (CLDIP), số phân loại G06F21/64 bảo vệ tính toàn vẹn dữ liệu. Khả năng thực thi đáng tin cậy của TEE cộng với chuỗi băm định thời cùng với cơ chế chống giả mạo ba lần bằng chứng không có kiến ​​thức cho phép dữ liệu IoT đạt mức độ tin cậy cao nhất và có thể thay thế một số hoạt động kiểm tra của bên thứ ba."
+        },
+        {
+          "type": "listItem",
+          "text": "Thứ năm, mã thông báo quyền thu nhập tuân thủ Hồi giáo (Sukuk-DRT), số phân loại G06Q40/02 tuân thủ tài sản tiền điện tử. Mã hóa cấu trúc Musharakah cộng với trình kiểm tra tuân thủ Sharia trên chuỗi cùng với tính năng tự động chuyển Waqf, quyền truy cập độc quyền vào thị trường vốn Hồi giáo trị giá 2,8 nghìn tỷ đô la, có thể nhân rộng sang các dự án RWA khác."
+        },
+        {
+          "type": "listItem",
+          "text": "Thứ sáu, Giao thức trực tuyến trái phiếu sản xuất có chủ quyền (SMBTP), số phân loại G06Q40/06 Số hóa tín dụng có chủ quyền. Thư bảo lãnh có chủ quyền của chính phủ được chuyển đổi thành chứng chỉ tăng cường tín dụng có chủ quyền trên chuỗi, được đính kèm với việc tăng cường tín dụng của mã thông báo RWA, giảm chi phí tài chính và có thể được mở rộng đến hơn 17 quốc gia “Vành đai và Con đường”."
+        }
+      ]
+    }
+  ]
+}
