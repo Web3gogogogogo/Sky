@@ -84,7 +84,7 @@ function ContentBlocks({
     const block = blocks[index];
     if (block.type === "step" || block.type === "listItem") {
       const type = block.type;
-      const items = [];
+      const items: Array<{ text: string }> = [];
       while (index < blocks.length && blocks[index].type === type) {
         items.push(blocks[index] as Extract<WhitepaperBlock, { type: "step" | "listItem" }>);
         index += 1;

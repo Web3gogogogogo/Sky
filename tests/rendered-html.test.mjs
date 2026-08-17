@@ -50,6 +50,12 @@ test("server-renders the SkyHorizon Initiative cinematic landing page", async ()
   assert.match(html, /條件擴展/);
   assert.match(html, /從水面起航，讓下一代航空進入真實世界/);
   assert.match(html, /REAL-WORLD AIRCRAFT \/ AMPHIBIOUS PLATFORM/);
+  assert.match(html, /href="https:\/\/x\.com\/SkyHorizon_web3"/);
+  assert.match(html, /href="https:\/\/discord\.gg\/UAGmCbrEr"/);
+  assert.match(html, /href="mailto:SkyHorizon\.web3@outlook\.com"/);
+  assert.match(html, /target="_blank"/);
+  assert.match(html, /rel="noopener noreferrer"/);
+  assert.match(html, /<button[^>]*class="community-card"[^>]*>[\s\S]*?Telegram[\s\S]*?<\/button>/);
   assert.match(html, /首期唯一代幣/);
   assert.doesNotMatch(html, new RegExp(["N", "EAM"].join(""), "i"));
   assert.doesNotMatch(html, /99\.98%|THE THESIS|LIVE ASSET TELEMETRY/);
@@ -77,13 +83,14 @@ test("server-renders the complete public whitepaper", async () => {
 });
 
 test("keeps the required architecture, brand boundary and optimized visual assets", async () => {
-  const [page, hero, header, amphibious, flywheel, subscription, layout, locales, v2, whitepaper] = await Promise.all([
+  const [page, hero, header, amphibious, flywheel, subscription, community, layout, locales, v2, whitepaper] = await Promise.all([
     readFile(new URL("../app/page.tsx", import.meta.url), "utf8"),
     readFile(new URL("../app/components/HeroMotion.tsx", import.meta.url), "utf8"),
     readFile(new URL("../app/components/SiteHeader.tsx", import.meta.url), "utf8"),
     readFile(new URL("../app/components/AmphibiousShowcase.tsx", import.meta.url), "utf8"),
     readFile(new URL("../app/components/AssetFlywheel.tsx", import.meta.url), "utf8"),
     readFile(new URL("../app/components/SubscriptionDemo.tsx", import.meta.url), "utf8"),
+    readFile(new URL("../app/components/CommunityFooter.tsx", import.meta.url), "utf8"),
     readFile(new URL("../app/layout.tsx", import.meta.url), "utf8"),
     readFile(new URL("../app/components/LocaleProvider.tsx", import.meta.url), "utf8"),
     readFile(new URL("../app/content/v2.ts", import.meta.url), "utf8"),
@@ -119,6 +126,13 @@ test("keeps the required architecture, brand boundary and optimized visual asset
   );
   assert.match(layout, /SkyHorizon Initiative \| NAEC 治理入口與新能源航空 RWA 生態/);
   assert.match(subscription, /SKY-DEMO-/);
+  assert.match(community, /https:\/\/x\.com\/SkyHorizon_web3/);
+  assert.match(community, /https:\/\/discord\.gg\/UAGmCbrEr/);
+  assert.match(community, /mailto:/);
+  assert.match(community, /SkyHorizon\.web3@outlook\.com/);
+  assert.match(community, /rel="noopener noreferrer"/);
+  assert.equal((community.match(/\n    open:/g) ?? []).length, 7);
+  assert.equal((community.match(/\n    emailAction:/g) ?? []).length, 7);
   assert.equal((v2.match(/\n    hero: \{ label:/g) ?? []).length, 7);
   assert.match(v2, /Research module \/ Not issued/);
   assert.match(whitepaper, /\/whitepaper|whitepaper-page/);
@@ -128,7 +142,7 @@ test("keeps the required architecture, brand boundary and optimized visual asset
   assert.doesNotMatch(whitepaper, /whitepaper-header/);
   assert.match(layout, /<SiteHeader \/>/);
   assert.equal((locales.match(/"nav\.primaryLabel"/g) ?? []).length, 7);
-  assert.doesNotMatch(`${page}${hero}${header}${subscription}${layout}${locales}${v2}${whitepaper}`, new RegExp(["N", "EAM"].join(""), "i"));
+  assert.doesNotMatch(`${page}${hero}${header}${subscription}${community}${layout}${locales}${v2}${whitepaper}`, new RegExp(["N", "EAM"].join(""), "i"));
 
   await Promise.all([
     access(new URL("../public/skyhorizon-aircraft-cutout.webp", import.meta.url)),
